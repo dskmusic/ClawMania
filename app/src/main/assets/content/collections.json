@@ -1,0 +1,74 @@
+[
+ {
+  "id": "plush",
+  "name_es": "Peluches",
+  "name_en": "Plushies",
+  "color": "#FF8FB1"
+ },
+ {
+  "id": "space",
+  "name_es": "Espacio",
+  "name_en": "Space",
+  "color": "#7C4DFF"
+ },
+ {
+  "id": "ocean",
+  "name_es": "Océano",
+  "name_en": "Ocean",
+  "color": "#00B8D4"
+ },
+ {
+  "id": "kawaii",
+  "name_es": "Comida kawaii",
+  "name_en": "Kawaii food",
+  "color": "#FFB74D"
+ },
+ {
+  "id": "robots",
+  "name_es": "Robots",
+  "name_en": "Robots",
+  "color": "#90A4AE"
+ },
+ {
+  "id": "dino",
+  "name_es": "Dinosaurios",
+  "name_en": "Dinosaurs",
+  "color": "#8BC34A"
+ },
+ {
+  "id": "music",
+  "name_es": "Música y sintes",
+  "name_en": "Music and synths",
+  "color": "#E040FB"
+ },
+ {
+  "id": "retro",
+  "name_es": "Retro 8 bits",
+  "name_en": "Retro 8-bit",
+  "color": "#69F0AE"
+ },
+ {
+  "id": "fantasy",
+  "name_es": "Fantasia",
+  "name_en": "Fantasy",
+  "color": "#B388FF"
+ },
+ {
+  "id": "vehicles",
+  "name_es": "Vehículos",
+  "name_en": "Vehicles",
+  "color": "#FF5252"
+ },
+ {
+  "id": "pets",
+  "name_es": "Mascotas",
+  "name_en": "Pets",
+  "color": "#FFD54F"
+ },
+ {
+  "id": "festive",
+  "name_es": "Festivos",
+  "name_en": "Festive",
+  "color": "#FF6E40"
+ }
+]

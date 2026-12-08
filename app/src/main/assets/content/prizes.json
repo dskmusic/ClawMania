@@ -1,0 +1,6672 @@
+[
+ {
+  "id": "plush_01",
+  "c": "plush",
+  "r": 0,
+  "shape": "bear",
+  "col": [
+   "#C98B5B",
+   "#F2D2A9",
+   "#E85D75"
+  ],
+  "f": [
+   "ears_round",
+   "eyes",
+   "smile",
+   "bow"
+  ],
+  "size": 1.0,
+  "w": 1.0,
+  "name_es": "Osito Caramelo",
+  "name_en": "Caramel Bear",
+  "desc_es": "Huele a galleta recien hecha.",
+  "desc_en": "Smells like fresh cookies."
+ },
+ {
+  "id": "plush_02",
+  "c": "plush",
+  "r": 0,
+  "shape": "bear",
+  "col": [
+   "#F5F5FA",
+   "#FFC1D6",
+   "#8EC5FF"
+  ],
+  "f": [
+   "ears_long",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 0.95,
+  "w": 0.8,
+  "name_es": "Conejito Nube",
+  "name_en": "Cloud Bunny",
+  "desc_es": "Suave como una nube de verano.",
+  "desc_en": "Soft as a summer cloud."
+ },
+ {
+  "id": "plush_03",
+  "c": "plush",
+  "r": 0,
+  "shape": "bear",
+  "col": [
+   "#9DB4FF",
+   "#FFFFFF",
+   "#FFD54F"
+  ],
+  "f": [
+   "ears_point",
+   "eyes",
+   "smile",
+   "stripes",
+   "whiskers"
+  ],
+  "size": 1.0,
+  "w": 1.0,
+  "name_es": "Gatito Pijama",
+  "name_en": "Pajama Kitten",
+  "desc_es": "Siempre lleva su pijama de rayas.",
+  "desc_en": "Always wears striped pajamas."
+ },
+ {
+  "id": "plush_04",
+  "c": "plush",
+  "r": 0,
+  "shape": "bear",
+  "col": [
+   "#FFFFFF",
+   "#2B2B33",
+   "#7ED957"
+  ],
+  "f": [
+   "ears_round",
+   "eyes_patch",
+   "smile",
+   "leaf"
+  ],
+  "size": 1.05,
+  "w": 1.1,
+  "name_es": "Pandita Bambú",
+  "name_en": "Bamboo Panda",
+  "desc_es": "Duerme abrazada a su hoja favorita.",
+  "desc_en": "Sleeps hugging her favorite leaf."
+ },
+ {
+  "id": "plush_05",
+  "c": "plush",
+  "r": 0,
+  "shape": "bear",
+  "col": [
+   "#FF8A3D",
+   "#FFF1DC",
+   "#4B2E2A"
+  ],
+  "f": [
+   "ears_point",
+   "eyes",
+   "smile",
+   "tail",
+   "cheeks"
+  ],
+  "size": 1.0,
+  "w": 1.0,
+  "name_es": "Zorrito Naranja",
+  "name_en": "Orange Fox",
+  "desc_es": "Su cola esponjosa nunca pasa desapercibida.",
+  "desc_en": "His fluffy tail never goes unnoticed."
+ },
+ {
+  "id": "plush_06",
+  "c": "plush",
+  "r": 1,
+  "shape": "bear",
+  "col": [
+   "#B0B7C3",
+   "#E8EBF0",
+   "#5C6370"
+  ],
+  "f": [
+   "ears_round",
+   "eyes",
+   "smile",
+   "snout"
+  ],
+  "size": 1.1,
+  "w": 1.2,
+  "name_es": "Koala Dormilón",
+  "name_en": "Sleepy Koala",
+  "desc_es": "Se echa una siesta cada cinco minutos.",
+  "desc_en": "Takes a nap every five minutes."
+ },
+ {
+  "id": "plush_07",
+  "c": "plush",
+  "r": 1,
+  "shape": "bear",
+  "col": [
+   "#7FB3FF",
+   "#CFE3FF",
+   "#3D6FD1"
+  ],
+  "f": [
+   "ears_round",
+   "eyes",
+   "smile",
+   "snout",
+   "cheeks"
+  ],
+  "size": 1.2,
+  "w": 1.4,
+  "name_es": "Elefantito Azul",
+  "name_en": "Little Blue Elephant",
+  "desc_es": "Nunca olvida un abrazo.",
+  "desc_en": "Never forgets a hug."
+ },
+ {
+  "id": "plush_08",
+  "c": "plush",
+  "r": 1,
+  "shape": "bear",
+  "col": [
+   "#F2B84B",
+   "#FFE9B0",
+   "#B5651D"
+  ],
+  "f": [
+   "mane",
+   "eyes",
+   "smile",
+   "snout"
+  ],
+  "size": 1.1,
+  "w": 1.0,
+  "name_es": "Leoncito Melena",
+  "name_en": "Little Lion",
+  "desc_es": "Ruge muy bajito para no despertar a nadie.",
+  "desc_en": "Roars very softly so as not to wake anyone."
+ },
+ {
+  "id": "plush_09",
+  "c": "plush",
+  "r": 1,
+  "shape": "cloud",
+  "col": [
+   "#FFFFFF",
+   "#F4E7D3",
+   "#2B2B33"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.1,
+  "w": 0.8,
+  "name_es": "Ovejita Rizos",
+  "name_en": "Curly Sheep",
+  "desc_es": "Cuenta ovejas y se cuenta a si misma.",
+  "desc_en": "Counts sheep and counts herself too."
+ },
+ {
+  "id": "plush_10",
+  "c": "plush",
+  "r": 2,
+  "shape": "bear",
+  "col": [
+   "#FFFFFF",
+   "#FFC6F0",
+   "#B388FF"
+  ],
+  "f": [
+   "horns",
+   "mane",
+   "ears_point",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.1,
+  "w": 1.0,
+  "name_es": "Unicornio Algodón",
+  "name_en": "Cotton Unicorn",
+  "desc_es": "Su cuerno huele a algodon de azucar.",
+  "desc_en": "Its horn smells of cotton candy."
+ },
+ {
+  "id": "plush_11",
+  "c": "plush",
+  "r": 2,
+  "shape": "bear",
+  "col": [
+   "#3DDC97",
+   "#C8FFE6",
+   "#FF6E6E"
+  ],
+  "f": [
+   "horns",
+   "wings",
+   "tail",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.15,
+  "w": 1.2,
+  "name_es": "Dragoncito Pelusa",
+  "name_en": "Fluffy Dragon",
+  "desc_es": "Solo escupe purpurina.",
+  "desc_en": "Only breathes glitter."
+ },
+ {
+  "id": "plush_12",
+  "c": "plush",
+  "r": 3,
+  "shape": "bear",
+  "col": [
+   "#FFE082",
+   "#FFFFFF",
+   "#FF5252"
+  ],
+  "f": [
+   "rainbow",
+   "ears_round",
+   "eyes",
+   "smile",
+   "cheeks",
+   "halo"
+  ],
+  "size": 1.25,
+  "w": 1.3,
+  "name_es": "Oso Arcoiris",
+  "name_en": "Rainbow Bear",
+  "desc_es": "Dicen que el final del arcoiris es su barriga.",
+  "desc_en": "They say the end of the rainbow is his belly."
+ },
+ {
+  "id": "plush_13",
+  "c": "plush",
+  "r": 4,
+  "shape": "blob",
+  "col": [
+   "#E0F7FA",
+   "#B2EBF2",
+   "#7C4DFF"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "gloss"
+  ],
+  "size": 1.1,
+  "w": 0.6,
+  "name_es": "Peluche Fantasma",
+  "name_en": "Ghost Plush",
+  "desc_es": "Aparece solo cuando nadie mira.",
+  "desc_en": "Only appears when nobody is looking."
+ },
+ {
+  "id": "space_01",
+  "c": "space",
+  "r": 0,
+  "shape": "rocket",
+  "col": [
+   "#E0E6F0",
+   "#FF5252",
+   "#4FC3F7"
+  ],
+  "f": [
+   "flame",
+   "star_mark"
+  ],
+  "size": 1.0,
+  "w": 0.9,
+  "name_es": "Cohete Mini",
+  "name_en": "Mini Rocket",
+  "desc_es": "Pequeno pero con muchas ganas.",
+  "desc_en": "Small but full of drive."
+ },
+ {
+  "id": "space_02",
+  "c": "space",
+  "r": 0,
+  "shape": "moon",
+  "col": [
+   "#FFE9A8",
+   "#F2C96B",
+   "#B58B2A"
+  ],
+  "f": [
+   "eyes",
+   "smile"
+  ],
+  "size": 1.0,
+  "w": 0.8,
+  "name_es": "Luna Sonriente",
+  "name_en": "Smiling Moon",
+  "desc_es": "Siempre te sigue desde el cielo.",
+  "desc_en": "Always follows you from the sky."
+ },
+ {
+  "id": "space_03",
+  "c": "space",
+  "r": 0,
+  "shape": "star",
+  "col": [
+   "#FFEB3B",
+   "#FFF59D",
+   "#FF9800"
+  ],
+  "f": [
+   "eyes",
+   "smile"
+  ],
+  "size": 1.0,
+  "w": 0.7,
+  "name_es": "Estrella Fugaz",
+  "name_en": "Shooting Star",
+  "desc_es": "Pide un deseo antes de que se apague.",
+  "desc_en": "Make a wish before it fades."
+ },
+ {
+  "id": "space_04",
+  "c": "space",
+  "r": 0,
+  "shape": "ball",
+  "col": [
+   "#FF8A65",
+   "#FFCCBC",
+   "#6D4C41"
+  ],
+  "f": [
+   "ring",
+   "stripes"
+  ],
+  "size": 1.1,
+  "w": 1.0,
+  "name_es": "Planeta Anillos",
+  "name_en": "Ringed Planet",
+  "desc_es": "Presume de anillos mas grandes que su cabeza.",
+  "desc_en": "Shows off rings bigger than its head."
+ },
+ {
+  "id": "space_05",
+  "c": "space",
+  "r": 0,
+  "shape": "box",
+  "col": [
+   "#B0BEC5",
+   "#FFD54F",
+   "#455A64"
+  ],
+  "f": [
+   "antenna",
+   "panels"
+  ],
+  "size": 0.95,
+  "w": 0.9,
+  "name_es": "Satélite Chispa",
+  "name_en": "Spark Satellite",
+  "desc_es": "Da vueltas sin marearse.",
+  "desc_en": "Spins around without getting dizzy."
+ },
+ {
+  "id": "space_06",
+  "c": "space",
+  "r": 1,
+  "shape": "blob",
+  "col": [
+   "#76FF03",
+   "#CCFF90",
+   "#33691E"
+  ],
+  "f": [
+   "antenna",
+   "eyes_big",
+   "smile"
+  ],
+  "size": 1.0,
+  "w": 0.9,
+  "name_es": "Alienito Verde",
+  "name_en": "Little Green Alien",
+  "desc_es": "Viene en son de paz y con hambre.",
+  "desc_en": "Comes in peace and hungry."
+ },
+ {
+  "id": "space_07",
+  "c": "space",
+  "r": 1,
+  "shape": "ball",
+  "col": [
+   "#ECEFF1",
+   "#B3E5FC",
+   "#FF7043"
+  ],
+  "f": [
+   "visor",
+   "star_mark"
+  ],
+  "size": 1.1,
+  "w": 1.1,
+  "name_es": "Astronauta Pompon",
+  "name_en": "Pompom Astronaut",
+  "desc_es": "Flota hasta cuando esta quieto.",
+  "desc_en": "Floats even when standing still."
+ },
+ {
+  "id": "space_08",
+  "c": "space",
+  "r": 1,
+  "shape": "drop",
+  "col": [
+   "#80D8FF",
+   "#E1F5FE",
+   "#0091EA"
+  ],
+  "f": [
+   "flame",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.0,
+  "w": 0.8,
+  "name_es": "Cometa Helado",
+  "name_en": "Frozen Comet",
+  "desc_es": "Deja una estela de escarcha.",
+  "desc_en": "Leaves a trail of frost."
+ },
+ {
+  "id": "space_09",
+  "c": "space",
+  "r": 1,
+  "shape": "cloud",
+  "col": [
+   "#B388FF",
+   "#E1BEE7",
+   "#4A148C"
+  ],
+  "f": [
+   "stars",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.2,
+  "w": 0.7,
+  "name_es": "Nebulosa Pelusa",
+  "name_en": "Fluffy Nebula",
+  "desc_es": "Una nube con millones de estrellas dentro.",
+  "desc_en": "A cloud with millions of stars inside."
+ },
+ {
+  "id": "space_10",
+  "c": "space",
+  "r": 2,
+  "shape": "disc",
+  "col": [
+   "#9E9E9E",
+   "#69F0AE",
+   "#212121"
+  ],
+  "f": [
+   "dome",
+   "antenna",
+   "lights"
+  ],
+  "size": 1.3,
+  "w": 1.3,
+  "name_es": "Nave Nodriza",
+  "name_en": "Mothership",
+  "desc_es": "Aterriza donde hay premios.",
+  "desc_en": "Lands wherever there are prizes."
+ },
+ {
+  "id": "space_11",
+  "c": "space",
+  "r": 2,
+  "shape": "ball",
+  "col": [
+   "#1A1033",
+   "#7C4DFF",
+   "#FF4081"
+  ],
+  "f": [
+   "ring",
+   "eyes",
+   "smile",
+   "gloss"
+  ],
+  "size": 1.2,
+  "w": 1.5,
+  "name_es": "Agujero Negro Juguetón",
+  "name_en": "Playful Black Hole",
+  "desc_es": "Se traga calcetines y calcetines.",
+  "desc_en": "Swallows socks and more socks."
+ },
+ {
+  "id": "space_12",
+  "c": "space",
+  "r": 3,
+  "shape": "ball",
+  "col": [
+   "#FFC107",
+   "#FFEB3B",
+   "#FF6F00"
+  ],
+  "f": [
+   "rays",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.3,
+  "w": 1.2,
+  "name_es": "Sol Dorado",
+  "name_en": "Golden Sun",
+  "desc_es": "El mejor premio de toda la galaxia.",
+  "desc_en": "The best prize in the whole galaxy."
+ },
+ {
+  "id": "space_13",
+  "c": "space",
+  "r": 4,
+  "shape": "star",
+  "col": [
+   "#311B92",
+   "#B388FF",
+   "#FFFFFF"
+  ],
+  "f": [
+   "star_mark",
+   "gloss"
+  ],
+  "size": 1.2,
+  "w": 0.9,
+  "name_es": "Constelación Perdida",
+  "name_en": "Lost Constellation",
+  "desc_es": "Nadie sabe donde estaba escondida.",
+  "desc_en": "Nobody knows where it was hiding."
+ },
+ {
+  "id": "ocean_01",
+  "c": "ocean",
+  "r": 0,
+  "shape": "fish",
+  "col": [
+   "#FF9800",
+   "#FFE0B2",
+   "#FFFFFF"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "fins",
+   "stripes"
+  ],
+  "size": 0.95,
+  "w": 0.8,
+  "name_es": "Pececito Naranja",
+  "name_en": "Little Orange Fish",
+  "desc_es": "Nada en circulos felices.",
+  "desc_en": "Swims in happy circles."
+ },
+ {
+  "id": "ocean_02",
+  "c": "ocean",
+  "r": 0,
+  "shape": "blob",
+  "col": [
+   "#F48FB1",
+   "#FCE4EC",
+   "#AD1457"
+  ],
+  "f": [
+   "tentacles",
+   "eyes",
+   "smile",
+   "glow"
+  ],
+  "size": 1.05,
+  "w": 0.6,
+  "name_es": "Medusa Neon",
+  "name_en": "Neon Jellyfish",
+  "desc_es": "Brilla cuando se emociona.",
+  "desc_en": "Glows when excited."
+ },
+ {
+  "id": "ocean_03",
+  "c": "ocean",
+  "r": 0,
+  "shape": "star",
+  "col": [
+   "#FF7043",
+   "#FFAB91",
+   "#BF360C"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "spots"
+  ],
+  "size": 1.0,
+  "w": 0.8,
+  "name_es": "Estrella de Mar",
+  "name_en": "Starfish",
+  "desc_es": "Cinco brazos para cinco abrazos.",
+  "desc_en": "Five arms for five hugs."
+ },
+ {
+  "id": "ocean_04",
+  "c": "ocean",
+  "r": 0,
+  "shape": "disc",
+  "col": [
+   "#FFCCBC",
+   "#FFF3E0",
+   "#F48FB1"
+  ],
+  "f": [
+   "shellmark"
+  ],
+  "size": 0.9,
+  "w": 0.9,
+  "name_es": "Concha Perlada",
+  "name_en": "Pearly Shell",
+  "desc_es": "Si la acercas al oido, susurra.",
+  "desc_en": "Hold it to your ear and it whispers."
+ },
+ {
+  "id": "ocean_05",
+  "c": "ocean",
+  "r": 0,
+  "shape": "blob",
+  "col": [
+   "#E53935",
+   "#FF8A80",
+   "#B71C1C"
+  ],
+  "f": [
+   "claws",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.0,
+  "w": 0.9,
+  "name_es": "Cangrejito Pellizco",
+  "name_en": "Little Pinch Crab",
+  "desc_es": "Camina de lado para evitar discusiones.",
+  "desc_en": "Walks sideways to avoid arguments."
+ },
+ {
+  "id": "ocean_06",
+  "c": "ocean",
+  "r": 1,
+  "shape": "blob",
+  "col": [
+   "#9575CD",
+   "#D1C4E9",
+   "#4527A0"
+  ],
+  "f": [
+   "tentacles",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.15,
+  "w": 1.0,
+  "name_es": "Pulpo Violeta",
+  "name_en": "Violet Octopus",
+  "desc_es": "Ocho brazos y ninguna prisa.",
+  "desc_en": "Eight arms and no rush."
+ },
+ {
+  "id": "ocean_07",
+  "c": "ocean",
+  "r": 1,
+  "shape": "ball",
+  "col": [
+   "#66BB6A",
+   "#C8E6C9",
+   "#2E7D32"
+  ],
+  "f": [
+   "shellmark",
+   "eyes",
+   "smile",
+   "fins"
+  ],
+  "size": 1.15,
+  "w": 1.3,
+  "name_es": "Tortuga Marina",
+  "name_en": "Sea Turtle",
+  "desc_es": "Lleva su casa y su sonrisa.",
+  "desc_en": "Carries her home and her smile."
+ },
+ {
+  "id": "ocean_08",
+  "c": "ocean",
+  "r": 1,
+  "shape": "ball",
+  "col": [
+   "#FFEE58",
+   "#FFF9C4",
+   "#F9A825"
+  ],
+  "f": [
+   "spikes",
+   "eyes_big",
+   "smile",
+   "fins"
+  ],
+  "size": 1.15,
+  "w": 1.0,
+  "name_es": "Pez Globo",
+  "name_en": "Pufferfish",
+  "desc_es": "Se hincha de orgullo.",
+  "desc_en": "Puffs up with pride."
+ },
+ {
+  "id": "ocean_09",
+  "c": "ocean",
+  "r": 1,
+  "shape": "fish",
+  "col": [
+   "#4FC3F7",
+   "#E1F5FE",
+   "#0277A1"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "fins",
+   "beak"
+  ],
+  "size": 1.2,
+  "w": 1.1,
+  "name_es": "Delfín Saltarín",
+  "name_en": "Jumping Dolphin",
+  "desc_es": "Salta las olas por diversion.",
+  "desc_en": "Jumps over waves for fun."
+ },
+ {
+  "id": "ocean_10",
+  "c": "ocean",
+  "r": 2,
+  "shape": "fish",
+  "col": [
+   "#1565C0",
+   "#90CAF9",
+   "#E3F2FD"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "fins",
+   "spots"
+  ],
+  "size": 1.4,
+  "w": 1.6,
+  "name_es": "Ballenita Azul",
+  "name_en": "Little Blue Whale",
+  "desc_es": "Canta canciones que dan sueno.",
+  "desc_en": "Sings sleepy songs."
+ },
+ {
+  "id": "ocean_11",
+  "c": "ocean",
+  "r": 2,
+  "shape": "drop",
+  "col": [
+   "#FFD54F",
+   "#FFF8E1",
+   "#F57F17"
+  ],
+  "f": [
+   "crown",
+   "fins",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.1,
+  "w": 1.0,
+  "name_es": "Caballito de Mar Real",
+  "name_en": "Royal Seahorse",
+  "desc_es": "Gobierna el reino de las burbujas.",
+  "desc_en": "Rules the kingdom of bubbles."
+ },
+ {
+  "id": "ocean_12",
+  "c": "ocean",
+  "r": 3,
+  "shape": "blob",
+  "col": [
+   "#00897B",
+   "#80CBC4",
+   "#00332E"
+  ],
+  "f": [
+   "tentacles",
+   "crown",
+   "eyes",
+   "smile",
+   "glow"
+  ],
+  "size": 1.4,
+  "w": 1.5,
+  "name_es": "Kraken Bebé",
+  "name_en": "Baby Kraken",
+  "desc_es": "Aun no sabe hundir barcos, solo abrazarlos.",
+  "desc_en": "Can't sink ships yet, only hug them."
+ },
+ {
+  "id": "ocean_13",
+  "c": "ocean",
+  "r": 4,
+  "shape": "ball",
+  "col": [
+   "#E0F7FA",
+   "#B2EBF2",
+   "#7C4DFF"
+  ],
+  "f": [
+   "gloss",
+   "glow"
+  ],
+  "size": 1.0,
+  "w": 1.0,
+  "name_es": "Perla Abisal",
+  "name_en": "Abyssal Pearl",
+  "desc_es": "Solo se ve en lo mas profundo.",
+  "desc_en": "Only seen in the deepest depths."
+ },
+ {
+  "id": "kawaii_01",
+  "c": "kawaii",
+  "r": 0,
+  "shape": "tri",
+  "col": [
+   "#FFFFFF",
+   "#212121",
+   "#FF8A80"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.0,
+  "w": 0.9,
+  "name_es": "Onigiri Feliz",
+  "name_en": "Happy Rice Ball",
+  "desc_es": "Relleno de buen humor.",
+  "desc_en": "Stuffed with good mood."
+ },
+ {
+  "id": "kawaii_02",
+  "c": "kawaii",
+  "r": 0,
+  "shape": "disc",
+  "col": [
+   "#F8BBD0",
+   "#FFE0B2",
+   "#FFFFFF"
+  ],
+  "f": [
+   "sprinkles",
+   "hole",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.05,
+  "w": 0.9,
+  "name_es": "Dona Rosa",
+  "name_en": "Pink Donut",
+  "desc_es": "Con un agujero y mucha ilusion.",
+  "desc_en": "With a hole and lots of hope."
+ },
+ {
+  "id": "kawaii_03",
+  "c": "kawaii",
+  "r": 0,
+  "shape": "cup",
+  "col": [
+   "#F06292",
+   "#FFE0B2",
+   "#D32F2F"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks",
+   "sprinkles"
+  ],
+  "size": 1.0,
+  "w": 0.9,
+  "name_es": "Cupcake Fresa",
+  "name_en": "Strawberry Cupcake",
+  "desc_es": "Tiene una cereza muy presumida.",
+  "desc_en": "Has a very vain cherry on top."
+ },
+ {
+  "id": "kawaii_04",
+  "c": "kawaii",
+  "r": 0,
+  "shape": "box",
+  "col": [
+   "#FFE0B2",
+   "#FFB74D",
+   "#795548"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks",
+   "bite"
+  ],
+  "size": 1.0,
+  "w": 0.8,
+  "name_es": "Tostada Sonriente",
+  "name_en": "Smiling Toast",
+  "desc_es": "Crujiente por fuera, tierna por dentro.",
+  "desc_en": "Crispy outside, tender inside."
+ },
+ {
+  "id": "kawaii_05",
+  "c": "kawaii",
+  "r": 0,
+  "shape": "drop",
+  "col": [
+   "#FFAB40",
+   "#FFE0B2",
+   "#E65100"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks",
+   "leaf"
+  ],
+  "size": 0.95,
+  "w": 0.8,
+  "name_es": "Gota de Zumo",
+  "name_en": "Juice Drop",
+  "desc_es": "Naranja y refrescante.",
+  "desc_en": "Orange and refreshing."
+ },
+ {
+  "id": "kawaii_06",
+  "c": "kawaii",
+  "r": 1,
+  "shape": "capsule",
+  "col": [
+   "#FFFFFF",
+   "#212121",
+   "#FF7043"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks",
+   "stripes"
+  ],
+  "size": 1.0,
+  "w": 1.0,
+  "name_es": "Sushi Rollito",
+  "name_en": "Little Sushi Roll",
+  "desc_es": "Rueda cuesta abajo con estilo.",
+  "desc_en": "Rolls downhill in style."
+ },
+ {
+  "id": "kawaii_07",
+  "c": "kawaii",
+  "r": 1,
+  "shape": "cone",
+  "col": [
+   "#FFCC80",
+   "#F8BBD0",
+   "#FFFFFF"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks",
+   "sprinkles"
+  ],
+  "size": 1.05,
+  "w": 0.9,
+  "name_es": "Helado Cono",
+  "name_en": "Ice Cream Cone",
+  "desc_es": "Nunca se derrite si lo abrazas fuerte.",
+  "desc_en": "Never melts if you hug it tight."
+ },
+ {
+  "id": "kawaii_08",
+  "c": "kawaii",
+  "r": 1,
+  "shape": "cup",
+  "col": [
+   "#D7B899",
+   "#FFF3E0",
+   "#4E342E"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks",
+   "pearls"
+  ],
+  "size": 1.1,
+  "w": 1.1,
+  "name_es": "Boba Té",
+  "name_en": "Boba Tea",
+  "desc_es": "Perlitas de tapioca con mucha personalidad.",
+  "desc_en": "Tapioca pearls with lots of personality."
+ },
+ {
+  "id": "kawaii_09",
+  "c": "kawaii",
+  "r": 1,
+  "shape": "tri",
+  "col": [
+   "#FFCA28",
+   "#EF5350",
+   "#FFF59D"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks",
+   "spots"
+  ],
+  "size": 1.0,
+  "w": 1.0,
+  "name_es": "Pizza Triangulito",
+  "name_en": "Little Pizza Slice",
+  "desc_es": "Siempre es la ultima porcion.",
+  "desc_en": "Always the last slice."
+ },
+ {
+  "id": "kawaii_10",
+  "c": "kawaii",
+  "r": 2,
+  "shape": "blob",
+  "col": [
+   "#FFFFFF",
+   "#F5F5F5",
+   "#FF8A80"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks",
+   "bow"
+  ],
+  "size": 1.15,
+  "w": 1.0,
+  "name_es": "Dumpling Panda",
+  "name_en": "Panda Dumpling",
+  "desc_es": "Envuelto en cariño y masa.",
+  "desc_en": "Wrapped in love and dough."
+ },
+ {
+  "id": "kawaii_11",
+  "c": "kawaii",
+  "r": 2,
+  "shape": "cup",
+  "col": [
+   "#FF8A80",
+   "#FFE082",
+   "#80DEEA"
+  ],
+  "f": [
+   "rainbow",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.25,
+  "w": 1.2,
+  "name_es": "Tarta Arcoiris",
+  "name_en": "Rainbow Cake",
+  "desc_es": "Cada capa es de un color.",
+  "desc_en": "Every layer is a different color."
+ },
+ {
+  "id": "kawaii_12",
+  "c": "kawaii",
+  "r": 3,
+  "shape": "cup",
+  "col": [
+   "#FFB74D",
+   "#FFF3E0",
+   "#D84315"
+  ],
+  "f": [
+   "crown",
+   "eyes",
+   "smile",
+   "cheeks",
+   "steam"
+  ],
+  "size": 1.3,
+  "w": 1.3,
+  "name_es": "Ramen Rey",
+  "name_en": "Ramen King",
+  "desc_es": "Gobierna con fideos de oro.",
+  "desc_en": "Rules with golden noodles."
+ },
+ {
+  "id": "kawaii_13",
+  "c": "kawaii",
+  "r": 4,
+  "shape": "drop",
+  "col": [
+   "#7CB342",
+   "#C5E1A5",
+   "#3E2723"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks",
+   "stars"
+  ],
+  "size": 1.1,
+  "w": 1.0,
+  "name_es": "Aguacate Cósmico",
+  "name_en": "Cosmic Avocado",
+  "desc_es": "Su hueso guarda una galaxia.",
+  "desc_en": "Its pit hides a galaxy."
+ },
+ {
+  "id": "robots_01",
+  "c": "robots",
+  "r": 0,
+  "shape": "robot",
+  "col": [
+   "#90A4AE",
+   "#CFD8DC",
+   "#FFD54F"
+  ],
+  "f": [
+   "antenna",
+   "eyes_big",
+   "screen"
+  ],
+  "size": 1.0,
+  "w": 1.0,
+  "name_es": "Robotín Cubo",
+  "name_en": "Cube Bot",
+  "desc_es": "Hace bip cuando esta contento.",
+  "desc_en": "Beeps when happy."
+ },
+ {
+  "id": "robots_02",
+  "c": "robots",
+  "r": 0,
+  "shape": "capsule",
+  "col": [
+   "#80CBC4",
+   "#E0F2F1",
+   "#00695C"
+  ],
+  "f": [
+   "antenna",
+   "eyes_big",
+   "smile"
+  ],
+  "size": 1.0,
+  "w": 0.9,
+  "name_es": "Robotín Capsula",
+  "name_en": "Capsule Bot",
+  "desc_es": "Compacto y portatil.",
+  "desc_en": "Compact and portable."
+ },
+ {
+  "id": "robots_03",
+  "c": "robots",
+  "r": 0,
+  "shape": "disc",
+  "col": [
+   "#FF8A65",
+   "#FFCCBC",
+   "#37474F"
+  ],
+  "f": [
+   "propellers",
+   "eyes_big"
+  ],
+  "size": 1.0,
+  "w": 0.7,
+  "name_es": "Dron Mini",
+  "name_en": "Mini Drone",
+  "desc_es": "Vuela bajito para no asustar.",
+  "desc_en": "Flies low so as not to scare."
+ },
+ {
+  "id": "robots_04",
+  "c": "robots",
+  "r": 0,
+  "shape": "box",
+  "col": [
+   "#B0BEC5",
+   "#FFAB91",
+   "#546E7A"
+  ],
+  "f": [
+   "slots",
+   "eyes_big",
+   "smile"
+  ],
+  "size": 1.05,
+  "w": 1.1,
+  "name_es": "Tostadorbot",
+  "name_en": "Toasterbot",
+  "desc_es": "Prepara el desayuno y los chistes.",
+  "desc_en": "Makes breakfast and jokes."
+ },
+ {
+  "id": "robots_05",
+  "c": "robots",
+  "r": 0,
+  "shape": "disc",
+  "col": [
+   "#42A5F5",
+   "#BBDEFB",
+   "#1565C0"
+  ],
+  "f": [
+   "eyes_big",
+   "lights"
+  ],
+  "size": 1.1,
+  "w": 1.0,
+  "name_es": "Robot Aspiradora",
+  "name_en": "Vacuum Bot",
+  "desc_es": "Se pierde, pero con mucho entusiasmo.",
+  "desc_en": "Gets lost, but with great enthusiasm."
+ },
+ {
+  "id": "robots_06",
+  "c": "robots",
+  "r": 1,
+  "shape": "robot",
+  "col": [
+   "#A1887F",
+   "#D7CCC8",
+   "#5D4037"
+  ],
+  "f": [
+   "ears_point",
+   "tail",
+   "eyes_big"
+  ],
+  "size": 1.05,
+  "w": 1.1,
+  "name_es": "Robo-Perro",
+  "name_en": "Robo-Dog",
+  "desc_es": "Trae la pelota y la bateria.",
+  "desc_en": "Fetches the ball and the battery."
+ },
+ {
+  "id": "robots_07",
+  "c": "robots",
+  "r": 1,
+  "shape": "robot",
+  "col": [
+   "#B39DDB",
+   "#EDE7F6",
+   "#4527A0"
+  ],
+  "f": [
+   "ears_point",
+   "tail",
+   "eyes_big",
+   "whiskers"
+  ],
+  "size": 1.0,
+  "w": 0.9,
+  "name_es": "Robo-Gato",
+  "name_en": "Robo-Cat",
+  "desc_es": "Ronronea a 440 Hz.",
+  "desc_en": "Purrs at 440 Hz."
+ },
+ {
+  "id": "robots_08",
+  "c": "robots",
+  "r": 1,
+  "shape": "robot",
+  "col": [
+   "#FFB74D",
+   "#FFE0B2",
+   "#E65100"
+  ],
+  "f": [
+   "visor",
+   "antenna",
+   "gears"
+  ],
+  "size": 1.1,
+  "w": 1.3,
+  "name_es": "Mecánico Bot",
+  "name_en": "Mechanic Bot",
+  "desc_es": "Arregla todo menos su mala suerte.",
+  "desc_en": "Fixes everything but its bad luck."
+ },
+ {
+  "id": "robots_09",
+  "c": "robots",
+  "r": 1,
+  "shape": "robot",
+  "col": [
+   "#FFEE58",
+   "#FFF9C4",
+   "#F57F17"
+  ],
+  "f": [
+   "bolt",
+   "eyes_big",
+   "screen"
+  ],
+  "size": 1.0,
+  "w": 1.0,
+  "name_es": "Rayo Bot",
+  "name_en": "Lightning Bot",
+  "desc_es": "Va tan rapido que no se le ve.",
+  "desc_en": "So fast you can't see it."
+ },
+ {
+  "id": "robots_10",
+  "c": "robots",
+  "r": 2,
+  "shape": "robot",
+  "col": [
+   "#EF5350",
+   "#FFCDD2",
+   "#212121"
+  ],
+  "f": [
+   "horns",
+   "visor",
+   "gears",
+   "antenna"
+  ],
+  "size": 1.4,
+  "w": 1.8,
+  "name_es": "Mega Mecha",
+  "name_en": "Mega Mecha",
+  "desc_es": "Pesa mucho y presume de ello.",
+  "desc_en": "Heavy and proud of it."
+ },
+ {
+  "id": "robots_11",
+  "c": "robots",
+  "r": 2,
+  "shape": "robot",
+  "col": [
+   "#80DEEA",
+   "#E0F7FA",
+   "#00ACC1"
+  ],
+  "f": [
+   "gloss",
+   "eyes_big",
+   "halo",
+   "screen"
+  ],
+  "size": 1.15,
+  "w": 1.1,
+  "name_es": "Androide Cristal",
+  "name_en": "Crystal Android",
+  "desc_es": "Transparente en sus intenciones.",
+  "desc_en": "Transparent in its intentions."
+ },
+ {
+  "id": "robots_12",
+  "c": "robots",
+  "r": 3,
+  "shape": "robot",
+  "col": [
+   "#FFD54F",
+   "#FFF8E1",
+   "#FF6F00"
+  ],
+  "f": [
+   "crown",
+   "visor",
+   "antenna",
+   "gears",
+   "gloss"
+  ],
+  "size": 1.4,
+  "w": 1.7,
+  "name_es": "Robot Emperador",
+  "name_en": "Emperor Robot",
+  "desc_es": "Ordena apagar las luces a las diez.",
+  "desc_en": "Orders lights out at ten."
+ },
+ {
+  "id": "robots_13",
+  "c": "robots",
+  "r": 4,
+  "shape": "robot",
+  "col": [
+   "#212121",
+   "#69F0AE",
+   "#00E676"
+  ],
+  "f": [
+   "glitch",
+   "screen",
+   "eyes_big",
+   "antenna"
+  ],
+  "size": 1.15,
+  "w": 1.2,
+  "name_es": "Prototipo Cero",
+  "name_en": "Prototype Zero",
+  "desc_es": "Nadie recuerda quien lo construyo.",
+  "desc_en": "Nobody remembers who built it."
+ },
+ {
+  "id": "dino_01",
+  "c": "dino",
+  "r": 0,
+  "shape": "dino",
+  "col": [
+   "#66BB6A",
+   "#C8E6C9",
+   "#2E7D32"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "tail",
+   "spikes"
+  ],
+  "size": 1.05,
+  "w": 1.0,
+  "name_es": "T-Rexito",
+  "name_en": "Little T-Rex",
+  "desc_es": "Sus bracitos no llegan, pero lo intenta.",
+  "desc_en": "His tiny arms can't reach, but he tries."
+ },
+ {
+  "id": "dino_02",
+  "c": "dino",
+  "r": 0,
+  "shape": "dino",
+  "col": [
+   "#FFB74D",
+   "#FFE0B2",
+   "#E65100"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "horns",
+   "tail"
+  ],
+  "size": 1.05,
+  "w": 1.1,
+  "name_es": "Tricera Pelota",
+  "name_en": "Tricera Ball",
+  "desc_es": "Embiste con cariño.",
+  "desc_en": "Charges with affection."
+ },
+ {
+  "id": "dino_03",
+  "c": "dino",
+  "r": 0,
+  "shape": "dino",
+  "col": [
+   "#4DB6AC",
+   "#B2DFDB",
+   "#00695C"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "tail",
+   "longneck"
+  ],
+  "size": 1.1,
+  "w": 1.0,
+  "name_es": "Brontito",
+  "name_en": "Little Bronto",
+  "desc_es": "El mas alto de la clase.",
+  "desc_en": "The tallest in the class."
+ },
+ {
+  "id": "dino_04",
+  "c": "dino",
+  "r": 0,
+  "shape": "drop",
+  "col": [
+   "#E0E0E0",
+   "#A5D6A7",
+   "#2E7D32"
+  ],
+  "f": [
+   "spots"
+  ],
+  "size": 0.95,
+  "w": 0.9,
+  "name_es": "Huevo Moteado",
+  "name_en": "Spotted Egg",
+  "desc_es": "Algo se mueve ahi dentro.",
+  "desc_en": "Something is moving inside."
+ },
+ {
+  "id": "dino_05",
+  "c": "dino",
+  "r": 0,
+  "shape": "dino",
+  "col": [
+   "#F48FB1",
+   "#FCE4EC",
+   "#880E4F"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "tail",
+   "feathers"
+  ],
+  "size": 1.0,
+  "w": 0.9,
+  "name_es": "Raptor Pluma",
+  "name_en": "Feather Raptor",
+  "desc_es": "Veloz, listo y muy esponjoso.",
+  "desc_en": "Fast, clever, and very fluffy."
+ },
+ {
+  "id": "dino_06",
+  "c": "dino",
+  "r": 1,
+  "shape": "dino",
+  "col": [
+   "#8D6E63",
+   "#D7CCC8",
+   "#3E2723"
+  ],
+  "f": [
+   "eyes",
+   "spikes",
+   "tail",
+   "armor"
+  ],
+  "size": 1.2,
+  "w": 1.6,
+  "name_es": "Anquilosaurio Coraza",
+  "name_en": "Armor Ankylosaur",
+  "desc_es": "Una armadura, dos mazas.",
+  "desc_en": "One armor, two clubs."
+ },
+ {
+  "id": "dino_07",
+  "c": "dino",
+  "r": 1,
+  "shape": "dino",
+  "col": [
+   "#29B6F6",
+   "#B3E5FC",
+   "#01579B"
+  ],
+  "f": [
+   "wings",
+   "beak",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.1,
+  "w": 0.8,
+  "name_es": "Pterodáctilo",
+  "name_en": "Pterodactyl",
+  "desc_es": "Planea sobre la pila de premios.",
+  "desc_en": "Glides over the prize pile."
+ },
+ {
+  "id": "dino_08",
+  "c": "dino",
+  "r": 1,
+  "shape": "dino",
+  "col": [
+   "#EF5350",
+   "#FFCDD2",
+   "#B71C1C"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "tail",
+   "sail"
+  ],
+  "size": 1.2,
+  "w": 1.3,
+  "name_es": "Espinosaurio Vela",
+  "name_en": "Sail Spinosaur",
+  "desc_es": "Su vela le sirve de abanico.",
+  "desc_en": "His sail doubles as a fan."
+ },
+ {
+  "id": "dino_09",
+  "c": "dino",
+  "r": 1,
+  "shape": "ball",
+  "col": [
+   "#FFF8E1",
+   "#AED581",
+   "#558B2F"
+  ],
+  "f": [
+   "shellmark",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.0,
+  "w": 0.9,
+  "name_es": "Dino Bebé",
+  "name_en": "Baby Dino",
+  "desc_es": "Acaba de romper el cascaron.",
+  "desc_en": "Just hatched from the shell."
+ },
+ {
+  "id": "dino_10",
+  "c": "dino",
+  "r": 2,
+  "shape": "dino",
+  "col": [
+   "#FFA000",
+   "#FFE082",
+   "#BF360C"
+  ],
+  "f": [
+   "crown",
+   "eyes",
+   "smile",
+   "tail",
+   "spikes"
+  ],
+  "size": 1.4,
+  "w": 1.7,
+  "name_es": "T-Rex Rey",
+  "name_en": "T-Rex King",
+  "desc_es": "Reina sobre todas las cajas.",
+  "desc_en": "Rules over all the crates."
+ },
+ {
+  "id": "dino_11",
+  "c": "dino",
+  "r": 2,
+  "shape": "dino",
+  "col": [
+   "#80DEEA",
+   "#E0F7FA",
+   "#00ACC1"
+  ],
+  "f": [
+   "gloss",
+   "eyes",
+   "smile",
+   "tail",
+   "spikes"
+  ],
+  "size": 1.2,
+  "w": 1.2,
+  "name_es": "Dino Cristal",
+  "name_en": "Crystal Dino",
+  "desc_es": "Brilla como un diamante fosil.",
+  "desc_en": "Shines like a fossil diamond."
+ },
+ {
+  "id": "dino_12",
+  "c": "dino",
+  "r": 3,
+  "shape": "dino",
+  "col": [
+   "#FFD54F",
+   "#FFF8E1",
+   "#FF6F00"
+  ],
+  "f": [
+   "bones",
+   "gloss",
+   "eyes",
+   "tail",
+   "spikes",
+   "crown"
+  ],
+  "size": 1.45,
+  "w": 1.8,
+  "name_es": "Dino Fosil Dorado",
+  "name_en": "Golden Fossil Dino",
+  "desc_es": "Excavado en la ultima capa del museo.",
+  "desc_en": "Dug up from the museum's deepest layer."
+ },
+ {
+  "id": "dino_13",
+  "c": "dino",
+  "r": 4,
+  "shape": "blob",
+  "col": [
+   "#B2DFDB",
+   "#E0F2F1",
+   "#26A69A"
+  ],
+  "f": [
+   "spikes",
+   "tail",
+   "eyes",
+   "smile",
+   "gloss"
+  ],
+  "size": 1.2,
+  "w": 0.6,
+  "name_es": "Dino Fantasma",
+  "name_en": "Ghost Dino",
+  "desc_es": "Su rugido es un susurro antiguo.",
+  "desc_en": "His roar is an ancient whisper."
+ },
+ {
+  "id": "music_01",
+  "c": "music",
+  "r": 0,
+  "shape": "ball",
+  "col": [
+   "#E040FB",
+   "#F8BBD0",
+   "#6A1B9A"
+  ],
+  "f": [
+   "note",
+   "eyes",
+   "smile"
+  ],
+  "size": 0.95,
+  "w": 0.8,
+  "name_es": "Nota Saltarina",
+  "name_en": "Bouncing Note",
+  "desc_es": "Rebota al ritmo de la musica.",
+  "desc_en": "Bounces to the beat."
+ },
+ {
+  "id": "music_02",
+  "c": "music",
+  "r": 0,
+  "shape": "disc",
+  "col": [
+   "#EF5350",
+   "#FFCDD2",
+   "#B71C1C"
+  ],
+  "f": [
+   "drumhead",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.1,
+  "w": 1.1,
+  "name_es": "Tambor Redondo",
+  "name_en": "Round Drum",
+  "desc_es": "Siempre marca el compas.",
+  "desc_en": "Always keeps the beat."
+ },
+ {
+  "id": "music_03",
+  "c": "music",
+  "r": 0,
+  "shape": "capsule",
+  "col": [
+   "#FFB74D",
+   "#FFE0B2",
+   "#E65100"
+  ],
+  "f": [
+   "stripes",
+   "eyes",
+   "smile"
+  ],
+  "size": 0.95,
+  "w": 0.8,
+  "name_es": "Maraca Alegre",
+  "name_en": "Happy Maraca",
+  "desc_es": "Suena aunque no la muevas.",
+  "desc_en": "Rattles even when still."
+ },
+ {
+  "id": "music_04",
+  "c": "music",
+  "r": 0,
+  "shape": "box",
+  "col": [
+   "#7E57C2",
+   "#D1C4E9",
+   "#FFEB3B"
+  ],
+  "f": [
+   "knobs",
+   "keys"
+  ],
+  "size": 1.0,
+  "w": 1.0,
+  "name_es": "Sintetizador Mini",
+  "name_en": "Mini Synth",
+  "desc_es": "Tres perillas y mucho carácter.",
+  "desc_en": "Three knobs and lots of character."
+ },
+ {
+  "id": "music_05",
+  "c": "music",
+  "r": 0,
+  "shape": "ball",
+  "col": [
+   "#26C6DA",
+   "#B2EBF2",
+   "#006064"
+  ],
+  "f": [
+   "headphones",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.0,
+  "w": 0.9,
+  "name_es": "Auricular Feliz",
+  "name_en": "Happy Headphones",
+  "desc_es": "Solo escucha lo bueno.",
+  "desc_en": "Only listens to the good stuff."
+ },
+ {
+  "id": "music_06",
+  "c": "music",
+  "r": 1,
+  "shape": "capsule",
+  "col": [
+   "#FF7043",
+   "#FFCCBC",
+   "#3E2723"
+  ],
+  "f": [
+   "strings",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.1,
+  "w": 1.1,
+  "name_es": "Guitarra Eléctrica Pop",
+  "name_en": "Pop Electric Guitar",
+  "desc_es": "Siempre en tono mayor.",
+  "desc_en": "Always in a major key."
+ },
+ {
+  "id": "music_07",
+  "c": "music",
+  "r": 1,
+  "shape": "box",
+  "col": [
+   "#FFFFFF",
+   "#212121",
+   "#FF4081"
+  ],
+  "f": [
+   "keys",
+   "rainbow"
+  ],
+  "size": 1.2,
+  "w": 1.2,
+  "name_es": "Teclado Arcoiris",
+  "name_en": "Rainbow Keyboard",
+  "desc_es": "Cada tecla suena a color.",
+  "desc_en": "Every key sounds like a color."
+ },
+ {
+  "id": "music_08",
+  "c": "music",
+  "r": 1,
+  "shape": "disc",
+  "col": [
+   "#212121",
+   "#E040FB",
+   "#FFFFFF"
+  ],
+  "f": [
+   "grooves",
+   "gloss"
+  ],
+  "size": 1.1,
+  "w": 1.0,
+  "name_es": "Vinilo Brillante",
+  "name_en": "Shiny Vinyl",
+  "desc_es": "Gira a 33 vueltas de alegria.",
+  "desc_en": "Spins at 33 turns of joy."
+ },
+ {
+  "id": "music_09",
+  "c": "music",
+  "r": 1,
+  "shape": "box",
+  "col": [
+   "#546E7A",
+   "#FF4081",
+   "#FFEB3B"
+  ],
+  "f": [
+   "pads",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.1,
+  "w": 1.1,
+  "name_es": "Cajita de Ritmos",
+  "name_en": "Rhythm Box",
+  "desc_es": "Dieciseis pasos, cero descanso.",
+  "desc_en": "Sixteen steps, zero rest."
+ },
+ {
+  "id": "music_10",
+  "c": "music",
+  "r": 2,
+  "shape": "box",
+  "col": [
+   "#37474F",
+   "#69F0AE",
+   "#FF5252"
+  ],
+  "f": [
+   "knobs",
+   "cables",
+   "keys"
+  ],
+  "size": 1.3,
+  "w": 1.5,
+  "name_es": "Sinte Modular",
+  "name_en": "Modular Synth",
+  "desc_es": "Un enredo de cables que suena genial.",
+  "desc_en": "A tangle of cables that sounds great."
+ },
+ {
+  "id": "music_11",
+  "c": "music",
+  "r": 2,
+  "shape": "blob",
+  "col": [
+   "#AB47BC",
+   "#E1BEE7",
+   "#4A148C"
+  ],
+  "f": [
+   "tentacles",
+   "headphones",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.3,
+  "w": 1.2,
+  "name_es": "DJ Pulpo Bass",
+  "name_en": "DJ Octo Bass",
+  "desc_es": "Ocho brazos, ocho platos.",
+  "desc_en": "Eight arms, eight decks."
+ },
+ {
+  "id": "music_12",
+  "c": "music",
+  "r": 3,
+  "shape": "box",
+  "col": [
+   "#FFD54F",
+   "#FFF8E1",
+   "#FF6F00"
+  ],
+  "f": [
+   "knobs",
+   "keys",
+   "crown",
+   "gloss"
+  ],
+  "size": 1.4,
+  "w": 1.6,
+  "name_es": "Teclado Dorado",
+  "name_en": "Golden Keyboard",
+  "desc_es": "Cada nota vale su peso en oro.",
+  "desc_en": "Every note is worth its weight in gold."
+ },
+ {
+  "id": "music_13",
+  "c": "music",
+  "r": 4,
+  "shape": "cloud",
+  "col": [
+   "#B39DDB",
+   "#EDE7F6",
+   "#7C4DFF"
+  ],
+  "f": [
+   "waves",
+   "eyes",
+   "smile",
+   "gloss"
+  ],
+  "size": 1.2,
+  "w": 0.6,
+  "name_es": "Onda Fantasma",
+  "name_en": "Ghost Wave",
+  "desc_es": "Es un eco que nadie ha grabado.",
+  "desc_en": "An echo nobody has recorded."
+ },
+ {
+  "id": "retro_01",
+  "c": "retro",
+  "r": 0,
+  "shape": "pixel",
+  "col": [
+   "#FF1744",
+   "#FF8A80",
+   "#FFFFFF"
+  ],
+  "f": [],
+  "size": 1.0,
+  "w": 0.8,
+  "name_es": "Corazón Pixel",
+  "name_en": "Pixel Heart",
+  "desc_es": "Una vida extra para ti.",
+  "desc_en": "An extra life for you.",
+  "px": ".11..11./12211111/12111111/11111111/.111111./..1111../...11.../........"
+ },
+ {
+  "id": "retro_02",
+  "c": "retro",
+  "r": 0,
+  "shape": "pixel",
+  "col": [
+   "#FFD600",
+   "#FFF59D",
+   "#FF6F00"
+  ],
+  "f": [],
+  "size": 0.95,
+  "w": 0.9,
+  "name_es": "Moneda Pixel",
+  "name_en": "Pixel Coin",
+  "desc_es": "Suena ding al tocarla.",
+  "desc_en": "Goes ding when touched.",
+  "px": "..1111../.122221./12233221/12233221/12233221/12233221/.122221./..1111.."
+ },
+ {
+  "id": "retro_03",
+  "c": "retro",
+  "r": 0,
+  "shape": "pixel",
+  "col": [
+   "#D50000",
+   "#FF8A80",
+   "#2E7D32"
+  ],
+  "f": [],
+  "size": 1.0,
+  "w": 0.8,
+  "name_es": "Cerezas Pixel",
+  "name_en": "Pixel Cherries",
+  "desc_es": "Dos puntos por pareja.",
+  "desc_en": "Two points per pair.",
+  "px": "....3.../...3.3../..3...3./.11..11./1211.121/1111.111/.11...11/........"
+ },
+ {
+  "id": "retro_04",
+  "c": "retro",
+  "r": 0,
+  "shape": "pixel",
+  "col": [
+   "#76FF03",
+   "#CCFF90",
+   "#1B5E20"
+  ],
+  "f": [],
+  "size": 1.0,
+  "w": 0.9,
+  "name_es": "Slime Pixel",
+  "name_en": "Pixel Slime",
+  "desc_es": "Blandito y pegajoso.",
+  "desc_en": "Soft and sticky.",
+  "px": "......../...11.../..1111../.111111./.131131./11111111/11111111/.111111."
+ },
+ {
+  "id": "retro_05",
+  "c": "retro",
+  "r": 0,
+  "shape": "pixel",
+  "col": [
+   "#FFEB3B",
+   "#FFF9C4",
+   "#FF9800"
+  ],
+  "f": [],
+  "size": 1.0,
+  "w": 0.8,
+  "name_es": "Estrella Pixel",
+  "name_en": "Pixel Star",
+  "desc_es": "Té hace invencible durante diez segundos.",
+  "desc_en": "Makes you invincible for ten seconds.",
+  "px": "...11.../...11.../11111111/.111111./..1111../.11..11./.1....1./........"
+ },
+ {
+  "id": "retro_06",
+  "c": "retro",
+  "r": 1,
+  "shape": "pixel",
+  "col": [
+   "#00E676",
+   "#B9F6CA",
+   "#FF1744"
+  ],
+  "f": [],
+  "size": 1.05,
+  "w": 1.0,
+  "name_es": "Invasor Pixel",
+  "name_en": "Pixel Invader",
+  "desc_es": "Baja una fila cada vez.",
+  "desc_en": "Drops down one row at a time.",
+  "px": "..1..1../...11.../..1111../.11..11./11111111/1.1111.1/1.1..1.1/...11..."
+ },
+ {
+  "id": "retro_07",
+  "c": "retro",
+  "r": 1,
+  "shape": "pixel",
+  "col": [
+   "#40C4FF",
+   "#E1F5FE",
+   "#212121"
+  ],
+  "f": [],
+  "size": 1.05,
+  "w": 0.9,
+  "name_es": "Fantasmita Pixel",
+  "name_en": "Pixel Ghost",
+  "desc_es": "Persigue a quien no mira.",
+  "desc_en": "Chases whoever isn't looking.",
+  "px": "..1111../.111111./12311231/12311231/11111111/11111111/11111111/11.11.11"
+ },
+ {
+  "id": "retro_08",
+  "c": "retro",
+  "r": 1,
+  "shape": "pixel",
+  "col": [
+   "#FFD54F",
+   "#FFF8E1",
+   "#5D4037"
+  ],
+  "f": [],
+  "size": 1.0,
+  "w": 0.9,
+  "name_es": "Llave Pixel",
+  "name_en": "Pixel Key",
+  "desc_es": "Abre la puerta del siguiente nivel.",
+  "desc_en": "Opens the door to the next level.",
+  "px": ".1111.../12..21../12..21../.1111.../..11..../..1133../..11..../..1133.."
+ },
+ {
+  "id": "retro_09",
+  "c": "retro",
+  "r": 1,
+  "shape": "pixel",
+  "col": [
+   "#B388FF",
+   "#EDE7F6",
+   "#7C4DFF"
+  ],
+  "f": [],
+  "size": 1.0,
+  "w": 0.9,
+  "name_es": "Poción Pixel",
+  "name_en": "Pixel Potion",
+  "desc_es": "Recarga una barra de vida.",
+  "desc_en": "Refills a health bar.",
+  "px": "...33.../...11.../..1221../.122221./12222221/12222221/.111111./........"
+ },
+ {
+  "id": "retro_10",
+  "c": "retro",
+  "r": 2,
+  "shape": "pixel",
+  "col": [
+   "#CFD8DC",
+   "#90A4AE",
+   "#FFB300"
+  ],
+  "f": [],
+  "size": 1.2,
+  "w": 1.2,
+  "name_es": "Espada Pixel",
+  "name_en": "Pixel Sword",
+  "desc_es": "Corta pixeles por la mitad.",
+  "desc_en": "Cuts pixels in half.",
+  "px": ".......1/......11/.....11./1...11../.1.11.../..11..../.3311.../33......"
+ },
+ {
+  "id": "retro_11",
+  "c": "retro",
+  "r": 2,
+  "shape": "pixel",
+  "col": [
+   "#EF5350",
+   "#FFCDD2",
+   "#212121"
+  ],
+  "f": [],
+  "size": 1.2,
+  "w": 1.2,
+  "name_es": "Mando Pixel",
+  "name_en": "Pixel Joystick",
+  "desc_es": "Cinco botones y ninguna instruccion.",
+  "desc_en": "Five buttons and no instructions.",
+  "px": "...11.../..1221../...11.../...11.../...11.../.333333./33333333/33333333"
+ },
+ {
+  "id": "retro_12",
+  "c": "retro",
+  "r": 3,
+  "shape": "pixel",
+  "col": [
+   "#FFC107",
+   "#FFECB3",
+   "#E91E63"
+  ],
+  "f": [],
+  "size": 1.4,
+  "w": 1.4,
+  "name_es": "Corona Pixel",
+  "name_en": "Pixel Crown",
+  "desc_es": "Rey del salon recreativo.",
+  "desc_en": "King of the arcade.",
+  "px": "1..11..1/1.1111.1/11111111/12231322/11111111/22222222/......../........"
+ },
+ {
+  "id": "retro_13",
+  "c": "retro",
+  "r": 4,
+  "shape": "pixel",
+  "col": [
+   "#7C4DFF",
+   "#B388FF",
+   "#00E5FF"
+  ],
+  "f": [
+   "glitch"
+  ],
+  "size": 1.3,
+  "w": 1.2,
+  "name_es": "Cartucho Glitch",
+  "name_en": "Glitch Cartridge",
+  "desc_es": "Cargarlo es una aventura imprevisible.",
+  "desc_en": "Loading it is an unpredictable adventure.",
+  "px": "11111111/12222221/12333321/12333321/12222221/11111111/1.1111.1/1.1111.1"
+ },
+ {
+  "id": "fantasy_01",
+  "c": "fantasy",
+  "r": 0,
+  "shape": "bear",
+  "col": [
+   "#FFFFFF",
+   "#FFC6F0",
+   "#B388FF"
+  ],
+  "f": [
+   "horns",
+   "ears_point",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.0,
+  "w": 1.0,
+  "name_es": "Unicornio Mini",
+  "name_en": "Mini Unicorn",
+  "desc_es": "Su cuerno es solo decorativo.",
+  "desc_en": "Its horn is just for show."
+ },
+ {
+  "id": "fantasy_02",
+  "c": "fantasy",
+  "r": 0,
+  "shape": "drop",
+  "col": [
+   "#7C4DFF",
+   "#B388FF",
+   "#E1BEE7"
+  ],
+  "f": [
+   "bubbles",
+   "gloss"
+  ],
+  "size": 0.95,
+  "w": 0.9,
+  "name_es": "Poción Burbujeante",
+  "name_en": "Bubbling Potion",
+  "desc_es": "No te la bebas, es para mirar.",
+  "desc_en": "Don't drink it, just look."
+ },
+ {
+  "id": "fantasy_03",
+  "c": "fantasy",
+  "r": 0,
+  "shape": "star",
+  "col": [
+   "#CE93D8",
+   "#F3E5F5",
+   "#FFEB3B"
+  ],
+  "f": [
+   "wand",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.0,
+  "w": 0.8,
+  "name_es": "Varita Estelar",
+  "name_en": "Star Wand",
+  "desc_es": "Cumple deseos pequenos.",
+  "desc_en": "Grants small wishes."
+ },
+ {
+  "id": "fantasy_04",
+  "c": "fantasy",
+  "r": 0,
+  "shape": "drop",
+  "col": [
+   "#80CBC4",
+   "#E0F2F1",
+   "#FF7043"
+  ],
+  "f": [
+   "spots",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.0,
+  "w": 1.0,
+  "name_es": "Huevo de Dragón",
+  "name_en": "Dragon Egg",
+  "desc_es": "Esta calentito al tacto.",
+  "desc_en": "Warm to the touch."
+ },
+ {
+  "id": "fantasy_05",
+  "c": "fantasy",
+  "r": 0,
+  "shape": "cone",
+  "col": [
+   "#E53935",
+   "#FFCDD2",
+   "#FFFFFF"
+  ],
+  "f": [
+   "spots",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.0,
+  "w": 0.9,
+  "name_es": "Hongo Mágico",
+  "name_en": "Magic Mushroom",
+  "desc_es": "Crece donde nadie lo espera.",
+  "desc_en": "Grows where nobody expects it."
+ },
+ {
+  "id": "fantasy_06",
+  "c": "fantasy",
+  "r": 1,
+  "shape": "gem",
+  "col": [
+   "#26C6DA",
+   "#B2EBF2",
+   "#006064"
+  ],
+  "f": [
+   "gloss"
+  ],
+  "size": 1.0,
+  "w": 1.2,
+  "name_es": "Gema Encantada",
+  "name_en": "Enchanted Gem",
+  "desc_es": "Guarda un hechizo muy pequeno.",
+  "desc_en": "Holds a very small spell."
+ },
+ {
+  "id": "fantasy_07",
+  "c": "fantasy",
+  "r": 1,
+  "shape": "box",
+  "col": [
+   "#1E88E5",
+   "#BBDEFB",
+   "#FFD54F"
+  ],
+  "f": [
+   "emblem",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.1,
+  "w": 1.4,
+  "name_es": "Escudo Heroico",
+  "name_en": "Heroic Shield",
+  "desc_es": "Detiene golpes y cosquillas.",
+  "desc_en": "Stops blows and tickles."
+ },
+ {
+  "id": "fantasy_08",
+  "c": "fantasy",
+  "r": 1,
+  "shape": "bear",
+  "col": [
+   "#FFCA28",
+   "#FFF8E1",
+   "#6D4C41"
+  ],
+  "f": [
+   "wings",
+   "beak",
+   "ears_point",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.1,
+  "w": 1.0,
+  "name_es": "Grifo Bebé",
+  "name_en": "Baby Griffin",
+  "desc_es": "Medio gato, medio aguila, todo ternura.",
+  "desc_en": "Half cat, half eagle, all sweetness."
+ },
+ {
+  "id": "fantasy_09",
+  "c": "fantasy",
+  "r": 1,
+  "shape": "box",
+  "col": [
+   "#6A1B9A",
+   "#E1BEE7",
+   "#FFD54F"
+  ],
+  "f": [
+   "emblem",
+   "star_mark"
+  ],
+  "size": 1.0,
+  "w": 1.1,
+  "name_es": "Libro Hechizado",
+  "name_en": "Haunted Spellbook",
+  "desc_es": "Se lee solo cuando nadie mira.",
+  "desc_en": "Reads itself when nobody is looking."
+ },
+ {
+  "id": "fantasy_10",
+  "c": "fantasy",
+  "r": 2,
+  "shape": "dino",
+  "col": [
+   "#00C853",
+   "#B9F6CA",
+   "#1B5E20"
+  ],
+  "f": [
+   "wings",
+   "horns",
+   "eyes",
+   "smile",
+   "tail",
+   "spikes"
+  ],
+  "size": 1.4,
+  "w": 1.5,
+  "name_es": "Dragón Esmeralda",
+  "name_en": "Emerald Dragon",
+  "desc_es": "Duerme sobre un monton de tesoros.",
+  "desc_en": "Sleeps on a pile of treasures."
+ },
+ {
+  "id": "fantasy_11",
+  "c": "fantasy",
+  "r": 2,
+  "shape": "blob",
+  "col": [
+   "#F8BBD0",
+   "#FCE4EC",
+   "#EC407A"
+  ],
+  "f": [
+   "wings",
+   "glow",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.0,
+  "w": 0.6,
+  "name_es": "Hada Brillante",
+  "name_en": "Shiny Fairy",
+  "desc_es": "Deja polvo de estrellas.",
+  "desc_en": "Leaves stardust behind."
+ },
+ {
+  "id": "fantasy_12",
+  "c": "fantasy",
+  "r": 3,
+  "shape": "drop",
+  "col": [
+   "#FF6D00",
+   "#FFD180",
+   "#D50000"
+  ],
+  "f": [
+   "flame",
+   "wings",
+   "crown",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.35,
+  "w": 1.1,
+  "name_es": "Fénix Chispa",
+  "name_en": "Spark Phoenix",
+  "desc_es": "Renace cada vez que se pierde.",
+  "desc_en": "Reborn every time it is lost."
+ },
+ {
+  "id": "fantasy_13",
+  "c": "fantasy",
+  "r": 4,
+  "shape": "gem",
+  "col": [
+   "#FFD54F",
+   "#FFFFFF",
+   "#FF4081"
+  ],
+  "f": [
+   "crown",
+   "gloss",
+   "glow"
+  ],
+  "size": 1.3,
+  "w": 1.3,
+  "name_es": "Corona Real",
+  "name_en": "Royal Crown",
+  "desc_es": "Se dice que elige a su portador.",
+  "desc_en": "They say it picks its wearer."
+ },
+ {
+  "id": "vehicles_01",
+  "c": "vehicles",
+  "r": 0,
+  "shape": "car",
+  "col": [
+   "#F44336",
+   "#FFCDD2",
+   "#212121"
+  ],
+  "f": [
+   "wheels",
+   "windows"
+  ],
+  "size": 1.0,
+  "w": 1.0,
+  "name_es": "Cochecito Rojo",
+  "name_en": "Little Red Car",
+  "desc_es": "Siempre llega el primero.",
+  "desc_en": "Always arrives first."
+ },
+ {
+  "id": "vehicles_02",
+  "c": "vehicles",
+  "r": 0,
+  "shape": "car",
+  "col": [
+   "#FFB300",
+   "#FFE082",
+   "#212121"
+  ],
+  "f": [
+   "wheels",
+   "bed"
+  ],
+  "size": 1.1,
+  "w": 1.3,
+  "name_es": "Camión Volquete",
+  "name_en": "Dump Truck",
+  "desc_es": "Carga mas ilusion que arena.",
+  "desc_en": "Carries more joy than sand."
+ },
+ {
+  "id": "vehicles_03",
+  "c": "vehicles",
+  "r": 0,
+  "shape": "car",
+  "col": [
+   "#42A5F5",
+   "#BBDEFB",
+   "#212121"
+  ],
+  "f": [
+   "wheels",
+   "two"
+  ],
+  "size": 0.95,
+  "w": 0.8,
+  "name_es": "Moto Veloz",
+  "name_en": "Speedy Bike",
+  "desc_es": "Hace brum-brum muy bajito.",
+  "desc_en": "Goes vroom-vroom very quietly."
+ },
+ {
+  "id": "vehicles_04",
+  "c": "vehicles",
+  "r": 0,
+  "shape": "tri",
+  "col": [
+   "#FFFFFF",
+   "#E3F2FD",
+   "#90CAF9"
+  ],
+  "f": [
+   "folds"
+  ],
+  "size": 0.95,
+  "w": 0.5,
+  "name_es": "Avión de Papel",
+  "name_en": "Paper Plane",
+  "desc_es": "Vuela hasta donde alcance tu aliento.",
+  "desc_en": "Flies as far as your breath goes."
+ },
+ {
+  "id": "vehicles_05",
+  "c": "vehicles",
+  "r": 0,
+  "shape": "blob",
+  "col": [
+   "#FFEB3B",
+   "#FFF59D",
+   "#FF9800"
+  ],
+  "f": [
+   "beak",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.0,
+  "w": 0.8,
+  "name_es": "Barco Patito",
+  "name_en": "Duck Boat",
+  "desc_es": "Navega por la banera.",
+  "desc_en": "Sails across the bathtub."
+ },
+ {
+  "id": "vehicles_06",
+  "c": "vehicles",
+  "r": 1,
+  "shape": "car",
+  "col": [
+   "#8BC34A",
+   "#DCEDC8",
+   "#212121"
+  ],
+  "f": [
+   "wheels",
+   "windows",
+   "wagon"
+  ],
+  "size": 1.15,
+  "w": 1.3,
+  "name_es": "Tren Pitido",
+  "name_en": "Choo-Choo Train",
+  "desc_es": "Silba antes de cada curva.",
+  "desc_en": "Whistles before every curve."
+ },
+ {
+  "id": "vehicles_07",
+  "c": "vehicles",
+  "r": 1,
+  "shape": "capsule",
+  "col": [
+   "#FFEB3B",
+   "#FFF9C4",
+   "#212121"
+  ],
+  "f": [
+   "windows",
+   "propeller"
+  ],
+  "size": 1.1,
+  "w": 1.2,
+  "name_es": "Submarino Amarillo",
+  "name_en": "Yellow Submarine",
+  "desc_es": "Vive bajo el sofa.",
+  "desc_en": "Lives under the couch."
+ },
+ {
+  "id": "vehicles_08",
+  "c": "vehicles",
+  "r": 1,
+  "shape": "drop",
+  "col": [
+   "#E91E63",
+   "#F8BBD0",
+   "#795548"
+  ],
+  "f": [
+   "basket",
+   "stripes"
+  ],
+  "size": 1.2,
+  "w": 0.7,
+  "name_es": "Globo Aerostático",
+  "name_en": "Hot Air Balloon",
+  "desc_es": "Sube cuando se le acaban los problemas.",
+  "desc_en": "Rises when problems run out."
+ },
+ {
+  "id": "vehicles_09",
+  "c": "vehicles",
+  "r": 1,
+  "shape": "disc",
+  "col": [
+   "#FF7043",
+   "#FFCCBC",
+   "#37474F"
+  ],
+  "f": [
+   "rotor",
+   "windows"
+  ],
+  "size": 1.1,
+  "w": 1.0,
+  "name_es": "Helicóptero Aspas",
+  "name_en": "Whirly Helicopter",
+  "desc_es": "Sus aspas cortan el aire y el aburrimiento.",
+  "desc_en": "Its blades cut the air and boredom."
+ },
+ {
+  "id": "vehicles_10",
+  "c": "vehicles",
+  "r": 2,
+  "shape": "car",
+  "col": [
+   "#7C4DFF",
+   "#D1C4E9",
+   "#212121"
+  ],
+  "f": [
+   "wheels",
+   "windows",
+   "flame",
+   "spoiler"
+  ],
+  "size": 1.25,
+  "w": 1.3,
+  "name_es": "Bolido Turbo",
+  "name_en": "Turbo Racer",
+  "desc_es": "Cero a cien en un suspiro.",
+  "desc_en": "Zero to sixty in a sigh."
+ },
+ {
+  "id": "vehicles_11",
+  "c": "vehicles",
+  "r": 2,
+  "shape": "rocket",
+  "col": [
+   "#FFFFFF",
+   "#29B6F6",
+   "#FF5252"
+  ],
+  "f": [
+   "flame",
+   "wings",
+   "windows"
+  ],
+  "size": 1.3,
+  "w": 1.2,
+  "name_es": "Lanzadera Jet",
+  "name_en": "Jet Shuttle",
+  "desc_es": "Despega sin pedir permiso.",
+  "desc_en": "Takes off without asking permission."
+ },
+ {
+  "id": "vehicles_12",
+  "c": "vehicles",
+  "r": 3,
+  "shape": "car",
+  "col": [
+   "#FFD54F",
+   "#FFF8E1",
+   "#212121"
+  ],
+  "f": [
+   "wheels",
+   "windows",
+   "gloss",
+   "crown"
+  ],
+  "size": 1.45,
+  "w": 1.6,
+  "name_es": "Limusina Dorada",
+  "name_en": "Golden Limo",
+  "desc_es": "Transporta solo premios importantes.",
+  "desc_en": "Carries only important prizes."
+ },
+ {
+  "id": "vehicles_13",
+  "c": "vehicles",
+  "r": 4,
+  "shape": "disc",
+  "col": [
+   "#00E5FF",
+   "#E0F7FA",
+   "#7C4DFF"
+  ],
+  "f": [
+   "dome",
+   "lights",
+   "glow"
+  ],
+  "size": 1.3,
+  "w": 1.0,
+  "name_es": "Platillo Secreto",
+  "name_en": "Secret Saucer",
+  "desc_es": "Nunca ha sido fotografiado.",
+  "desc_en": "Never been photographed."
+ },
+ {
+  "id": "pets_01",
+  "c": "pets",
+  "r": 0,
+  "shape": "bear",
+  "col": [
+   "#D7A86E",
+   "#FFF3E0",
+   "#5D4037"
+  ],
+  "f": [
+   "ears_drop",
+   "eyes",
+   "smile",
+   "tail",
+   "snout"
+  ],
+  "size": 1.0,
+  "w": 1.0,
+  "name_es": "Perrito Chispa",
+  "name_en": "Spark Puppy",
+  "desc_es": "Mueve la cola por cualquier cosa.",
+  "desc_en": "Wags his tail at anything."
+ },
+ {
+  "id": "pets_02",
+  "c": "pets",
+  "r": 0,
+  "shape": "bear",
+  "col": [
+   "#BDBDBD",
+   "#FFFFFF",
+   "#212121"
+  ],
+  "f": [
+   "ears_point",
+   "eyes",
+   "smile",
+   "whiskers",
+   "socks"
+  ],
+  "size": 0.95,
+  "w": 0.8,
+  "name_es": "Gatito Calcetin",
+  "name_en": "Sock Kitten",
+  "desc_es": "Siempre pierde un calcetin.",
+  "desc_en": "Always loses a sock."
+ },
+ {
+  "id": "pets_03",
+  "c": "pets",
+  "r": 0,
+  "shape": "ball",
+  "col": [
+   "#FFCC80",
+   "#FFF3E0",
+   "#E65100"
+  ],
+  "f": [
+   "ears_round",
+   "eyes",
+   "smile",
+   "cheeks",
+   "wheel"
+  ],
+  "size": 0.95,
+  "w": 0.8,
+  "name_es": "Hámster Rueda",
+  "name_en": "Wheel Hamster",
+  "desc_es": "Corre mucho sin ir a ninguna parte.",
+  "desc_en": "Runs a lot, goes nowhere."
+ },
+ {
+  "id": "pets_04",
+  "c": "pets",
+  "r": 0,
+  "shape": "blob",
+  "col": [
+   "#64B5F6",
+   "#BBDEFB",
+   "#FFB300"
+  ],
+  "f": [
+   "beak",
+   "wings",
+   "eyes",
+   "smile"
+  ],
+  "size": 0.95,
+  "w": 0.7,
+  "name_es": "Pajarito Trino",
+  "name_en": "Tweet Bird",
+  "desc_es": "Canta antes del amanecer.",
+  "desc_en": "Sings before dawn."
+ },
+ {
+  "id": "pets_05",
+  "c": "pets",
+  "r": 0,
+  "shape": "fish",
+  "col": [
+   "#FFC107",
+   "#FFECB3",
+   "#FF6F00"
+  ],
+  "f": [
+   "fins",
+   "eyes",
+   "smile"
+  ],
+  "size": 0.95,
+  "w": 0.8,
+  "name_es": "Pececito Dorado",
+  "name_en": "Little Goldfish",
+  "desc_es": "Cada vuelta a la pecera es una aventura.",
+  "desc_en": "Every lap of the bowl is an adventure."
+ },
+ {
+  "id": "pets_06",
+  "c": "pets",
+  "r": 1,
+  "shape": "ball",
+  "col": [
+   "#8BC34A",
+   "#DCEDC8",
+   "#33691E"
+  ],
+  "f": [
+   "shellmark",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.1,
+  "w": 1.2,
+  "name_es": "Tortuguita",
+  "name_en": "Little Tortoise",
+  "desc_es": "Sin prisa, pero sin pausa.",
+  "desc_en": "No rush, no pause."
+ },
+ {
+  "id": "pets_07",
+  "c": "pets",
+  "r": 1,
+  "shape": "bear",
+  "col": [
+   "#FFFFFF",
+   "#FFCDD2",
+   "#F48FB1"
+  ],
+  "f": [
+   "ears_long",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.0,
+  "w": 0.9,
+  "name_es": "Conejillo Orejas",
+  "name_en": "Floppy Bunny",
+  "desc_es": "Sus orejas escuchan hasta los suspiros.",
+  "desc_en": "His ears hear even sighs."
+ },
+ {
+  "id": "pets_08",
+  "c": "pets",
+  "r": 1,
+  "shape": "blob",
+  "col": [
+   "#E53935",
+   "#76FF03",
+   "#FFEB3B"
+  ],
+  "f": [
+   "beak",
+   "wings",
+   "tail",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.1,
+  "w": 0.9,
+  "name_es": "Loro Colores",
+  "name_en": "Rainbow Parrot",
+  "desc_es": "Repite todo lo que escucha, con acento.",
+  "desc_en": "Repeats everything it hears, with an accent."
+ },
+ {
+  "id": "pets_09",
+  "c": "pets",
+  "r": 1,
+  "shape": "ball",
+  "col": [
+   "#8D6E63",
+   "#D7CCC8",
+   "#3E2723"
+  ],
+  "f": [
+   "spikes",
+   "eyes",
+   "smile",
+   "snout"
+  ],
+  "size": 1.05,
+  "w": 1.0,
+  "name_es": "Erizo Pincho",
+  "name_en": "Spike Hedgehog",
+  "desc_es": "Pincha, pero con ternura.",
+  "desc_en": "Prickly, but sweet."
+ },
+ {
+  "id": "pets_10",
+  "c": "pets",
+  "r": 2,
+  "shape": "bear",
+  "col": [
+   "#78909C",
+   "#ECEFF1",
+   "#263238"
+  ],
+  "f": [
+   "ears_round",
+   "eyes_patch",
+   "tail",
+   "smile"
+  ],
+  "size": 1.2,
+  "w": 1.2,
+  "name_es": "Mapache Ladrón",
+  "name_en": "Bandit Raccoon",
+  "desc_es": "Roba abrazos y galletas.",
+  "desc_en": "Steals hugs and cookies."
+ },
+ {
+  "id": "pets_11",
+  "c": "pets",
+  "r": 2,
+  "shape": "blob",
+  "col": [
+   "#FFEB3B",
+   "#FFF59D",
+   "#FF6F00"
+  ],
+  "f": [
+   "beak",
+   "eyes",
+   "smile",
+   "bow"
+  ],
+  "size": 1.2,
+  "w": 0.9,
+  "name_es": "Pato de Goma",
+  "name_en": "Rubber Duck",
+  "desc_es": "Escucha tus problemas y chilla.",
+  "desc_en": "Listens to your problems and squeaks."
+ },
+ {
+  "id": "pets_12",
+  "c": "pets",
+  "r": 3,
+  "shape": "capsule",
+  "col": [
+   "#FFFFFF",
+   "#FFE082",
+   "#FFB300"
+  ],
+  "f": [
+   "bone",
+   "gloss",
+   "crown"
+  ],
+  "size": 1.4,
+  "w": 1.3,
+  "name_es": "Hueso Gigante de Oro",
+  "name_en": "Giant Golden Bone",
+  "desc_es": "El premio que todo perro sueña.",
+  "desc_en": "The prize every dog dreams of."
+ },
+ {
+  "id": "pets_13",
+  "c": "pets",
+  "r": 4,
+  "shape": "bear",
+  "col": [
+   "#B39DDB",
+   "#EDE7F6",
+   "#4527A0"
+  ],
+  "f": [
+   "ears_point",
+   "eyes",
+   "smile",
+   "whiskers",
+   "glow",
+   "tail"
+  ],
+  "size": 1.15,
+  "w": 0.8,
+  "name_es": "Gato de Medianoche",
+  "name_en": "Midnight Cat",
+  "desc_es": "Solo visita a quien duerme profundo.",
+  "desc_en": "Only visits those who sleep deeply."
+ },
+ {
+  "id": "festive_01",
+  "c": "festive",
+  "r": 0,
+  "shape": "ball",
+  "col": [
+   "#FF6D00",
+   "#FFAB40",
+   "#33691E"
+  ],
+  "f": [
+   "jack",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.1,
+  "w": 1.1,
+  "name_es": "Calabaza Sonriente",
+  "name_en": "Smiling Pumpkin",
+  "desc_es": "Solo asusta a las palomitas.",
+  "desc_en": "Only scares the popcorn.",
+  "season": "halloween"
+ },
+ {
+  "id": "festive_02",
+  "c": "festive",
+  "r": 0,
+  "shape": "blob",
+  "col": [
+   "#FFFFFF",
+   "#E0E0E0",
+   "#212121"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.0,
+  "w": 0.6,
+  "name_es": "Fantasma Sabana",
+  "name_en": "Sheet Ghost",
+  "desc_es": "Sus buuus son de risa.",
+  "desc_en": "His boos are laughter.",
+  "season": "halloween"
+ },
+ {
+  "id": "festive_03",
+  "c": "festive",
+  "r": 0,
+  "shape": "tri",
+  "col": [
+   "#2E7D32",
+   "#66BB6A",
+   "#FFD54F"
+  ],
+  "f": [
+   "ornaments",
+   "star_mark"
+  ],
+  "size": 1.1,
+  "w": 0.9,
+  "name_es": "Arbol de Navidad",
+  "name_en": "Christmas Tree",
+  "desc_es": "Brilla con luces diminutas.",
+  "desc_en": "Glows with tiny lights.",
+  "season": "xmas"
+ },
+ {
+  "id": "festive_04",
+  "c": "festive",
+  "r": 0,
+  "shape": "ball",
+  "col": [
+   "#FFFFFF",
+   "#E3F2FD",
+   "#FF7043"
+  ],
+  "f": [
+   "snow",
+   "eyes",
+   "smile",
+   "scarf"
+  ],
+  "size": 1.1,
+  "w": 1.0,
+  "name_es": "Muñeco de Nieve",
+  "name_en": "Snowman",
+  "desc_es": "Odia el verano, ama los abrazos.",
+  "desc_en": "Hates summer, loves hugs.",
+  "season": "xmas"
+ },
+ {
+  "id": "festive_05",
+  "c": "festive",
+  "r": 0,
+  "shape": "box",
+  "col": [
+   "#E53935",
+   "#FFCDD2",
+   "#FFD54F"
+  ],
+  "f": [
+   "ribbon",
+   "bow"
+  ],
+  "size": 1.05,
+  "w": 1.0,
+  "name_es": "Regalo Sorpresa",
+  "name_en": "Surprise Gift",
+  "desc_es": "Dentro hay otro regalo.",
+  "desc_en": "Inside there's another gift."
+ },
+ {
+  "id": "festive_06",
+  "c": "festive",
+  "r": 1,
+  "shape": "heart",
+  "col": [
+   "#FF4081",
+   "#F8BBD0",
+   "#FFFFFF"
+  ],
+  "f": [
+   "wings",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.05,
+  "w": 0.8,
+  "name_es": "Corazón Cupido",
+  "name_en": "Cupid Heart",
+  "desc_es": "Apunta bien y sonrie mejor.",
+  "desc_en": "Aims well and smiles better.",
+  "season": "valentine"
+ },
+ {
+  "id": "festive_07",
+  "c": "festive",
+  "r": 1,
+  "shape": "drop",
+  "col": [
+   "#F48FB1",
+   "#FFF59D",
+   "#81D4FA"
+  ],
+  "f": [
+   "stripes",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.0,
+  "w": 0.9,
+  "name_es": "Huevo de Pascua",
+  "name_en": "Easter Egg",
+  "desc_es": "Escondido en el mejor sitio.",
+  "desc_en": "Hidden in the best spot.",
+  "season": "spring"
+ },
+ {
+  "id": "festive_08",
+  "c": "festive",
+  "r": 1,
+  "shape": "disc",
+  "col": [
+   "#E91E63",
+   "#FFFFFF",
+   "#FFEB3B"
+  ],
+  "f": [
+   "swirl",
+   "stick"
+  ],
+  "size": 1.0,
+  "w": 0.8,
+  "name_es": "Piruleta Espiral",
+  "name_en": "Spiral Lollipop",
+  "desc_es": "Dulce por dentro y por fuera.",
+  "desc_en": "Sweet inside and out."
+ },
+ {
+  "id": "festive_09",
+  "c": "festive",
+  "r": 1,
+  "shape": "blob",
+  "col": [
+   "#6A1B9A",
+   "#CE93D8",
+   "#FFB300"
+  ],
+  "f": [
+   "wings",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.0,
+  "w": 0.7,
+  "name_es": "Murciélago Dulce",
+  "name_en": "Sweet Bat",
+  "desc_es": "Vuela buscando caramelos.",
+  "desc_en": "Flies in search of candy.",
+  "season": "halloween"
+ },
+ {
+  "id": "festive_10",
+  "c": "festive",
+  "r": 2,
+  "shape": "cup",
+  "col": [
+   "#FFAB91",
+   "#FFF3E0",
+   "#E53935"
+  ],
+  "f": [
+   "candles",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.3,
+  "w": 1.2,
+  "name_es": "Pastel de Cumpleaños",
+  "name_en": "Birthday Cake",
+  "desc_es": "Hace falta soplar muy fuerte.",
+  "desc_en": "You have to blow very hard."
+ },
+ {
+  "id": "festive_11",
+  "c": "festive",
+  "r": 2,
+  "shape": "star",
+  "col": [
+   "#FFEB3B",
+   "#FFF59D",
+   "#FF6F00"
+  ],
+  "f": [
+   "gloss",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.2,
+  "w": 0.9,
+  "name_es": "Estrella Navideña",
+  "name_en": "Christmas Star",
+  "desc_es": "Corona el arbol mas alto.",
+  "desc_en": "Crowns the tallest tree.",
+  "season": "xmas"
+ },
+ {
+  "id": "festive_12",
+  "c": "festive",
+  "r": 3,
+  "shape": "cone",
+  "col": [
+   "#E040FB",
+   "#FFEB3B",
+   "#00E5FF"
+  ],
+  "f": [
+   "confetti",
+   "stars",
+   "eyes",
+   "smile",
+   "gloss"
+  ],
+  "size": 1.35,
+  "w": 1.0,
+  "name_es": "Sombrero de Fiesta Dorado",
+  "name_en": "Golden Party Hat",
+  "desc_es": "Convierte cualquier dia en una fiesta.",
+  "desc_en": "Turns any day into a party."
+ },
+ {
+  "id": "festive_13",
+  "c": "festive",
+  "r": 4,
+  "shape": "star",
+  "col": [
+   "#FF1744",
+   "#FFEA00",
+   "#00E5FF"
+  ],
+  "f": [
+   "burst",
+   "glow"
+  ],
+  "size": 1.3,
+  "w": 0.9,
+  "name_es": "Fuegos Artificiales",
+  "name_en": "Fireworks",
+  "desc_es": "Explotan de alegria una sola vez.",
+  "desc_en": "Burst with joy just once."
+ },
+ {
+  "id": "plush_14",
+  "c": "plush",
+  "r": 0,
+  "shape": "bear",
+  "col": [
+   "#C9C25B",
+   "#EEF2B0",
+   "#E8B45D"
+  ],
+  "f": [
+   "ears_round",
+   "eyes",
+   "smile",
+   "bow"
+  ],
+  "size": 0.94,
+  "w": 1.0,
+  "name_es": "Osito Miel",
+  "name_en": "Honey Bear",
+  "desc_es": "Le encanta los abrazos.",
+  "desc_en": "Loves hugs."
+ },
+ {
+  "id": "plush_15",
+  "c": "plush",
+  "r": 0,
+  "shape": "bear",
+  "col": [
+   "#FAF5F9",
+   "#FFF3C7",
+   "#F78EFF"
+  ],
+  "f": [
+   "ears_long",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 0.95,
+  "w": 0.8,
+  "name_es": "Conejo Fresa",
+  "name_en": "Strawberry Bunny",
+  "desc_es": "Siempre aparece cuando hay los abrazos.",
+  "desc_en": "Always shows up when there is hugs."
+ },
+ {
+  "id": "plush_16",
+  "c": "plush",
+  "r": 0,
+  "shape": "bear",
+  "col": [
+   "#FF9DBE",
+   "#FFFFFF",
+   "#4FFFF8"
+  ],
+  "f": [
+   "ears_point",
+   "eyes",
+   "smile",
+   "stripes",
+   "whiskers"
+  ],
+  "size": 1.06,
+  "w": 1.0,
+  "name_es": "Gatita Luna",
+  "name_en": "Moon Kitten",
+  "desc_es": "Un clasico de los abrazos que no te puedes perder.",
+  "desc_en": "A classic of hugs you can't miss."
+ },
+ {
+  "id": "plush_17",
+  "c": "plush",
+  "r": 0,
+  "shape": "bear",
+  "col": [
+   "#FFFFFF",
+   "#332F2C",
+   "#8D57D9"
+  ],
+  "f": [
+   "ears_round",
+   "eyes_patch",
+   "smile",
+   "leaf"
+  ],
+  "size": 1.02,
+  "w": 1.1,
+  "name_es": "Perrito Churro",
+  "name_en": "Churro Pup",
+  "desc_es": "Dicen que trae suerte a quien ama los abrazos.",
+  "desc_en": "They say it brings luck to those who love hugs."
+ },
+ {
+  "id": "plush_18",
+  "c": "plush",
+  "r": 0,
+  "shape": "bear",
+  "col": [
+   "#3D8DFF",
+   "#E0E6FF",
+   "#2A374B"
+  ],
+  "f": [
+   "ears_point",
+   "eyes",
+   "smile",
+   "tail",
+   "cheeks"
+  ],
+  "size": 1.03,
+  "w": 1.0,
+  "name_es": "Panda Perezoso",
+  "name_en": "Lazy Panda",
+  "desc_es": "Es el favorito de quienes aman los abrazos.",
+  "desc_en": "A favorite of anyone who loves hugs."
+ },
+ {
+  "id": "plush_19",
+  "c": "plush",
+  "r": 1,
+  "shape": "bear",
+  "col": [
+   "#CCFF7F",
+   "#EEFFD4",
+   "#5FD13D"
+  ],
+  "f": [
+   "ears_round",
+   "eyes",
+   "smile",
+   "snout",
+   "cheeks"
+  ],
+  "size": 1.13,
+  "w": 1.4,
+  "name_es": "Zorro Canela",
+  "name_en": "Cinnamon Fox",
+  "desc_es": "Nadie sabe de donde viene, solo que adora los abrazos.",
+  "desc_en": "Nobody knows where it comes from, only that it adores hugs."
+ },
+ {
+  "id": "plush_20",
+  "c": "plush",
+  "r": 1,
+  "shape": "bear",
+  "col": [
+   "#F24BEA",
+   "#FFB8F7",
+   "#B51D9C"
+  ],
+  "f": [
+   "mane",
+   "eyes",
+   "smile",
+   "snout"
+  ],
+  "size": 1.1,
+  "w": 1.0,
+  "name_es": "Koala Menta",
+  "name_en": "Mint Koala",
+  "desc_es": "Le encanta los abrazos.",
+  "desc_en": "Loves hugs."
+ },
+ {
+  "id": "plush_21",
+  "c": "plush",
+  "r": 1,
+  "shape": "cloud",
+  "col": [
+   "#FFFFFF",
+   "#F4D6DD",
+   "#2B2F33"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.17,
+  "w": 0.8,
+  "name_es": "Leon Dulce",
+  "name_en": "Sweet Lion",
+  "desc_es": "Siempre aparece cuando hay los abrazos.",
+  "desc_en": "Always shows up when there is hugs."
+ },
+ {
+  "id": "plush_22",
+  "c": "plush",
+  "r": 1,
+  "shape": "bear",
+  "col": [
+   "#B0BDC3",
+   "#E9EEF0",
+   "#5C6370"
+  ],
+  "f": [
+   "ears_round",
+   "eyes",
+   "smile",
+   "snout"
+  ],
+  "size": 1.07,
+  "w": 1.2,
+  "name_es": "Oveja Nube",
+  "name_en": "Cloud Lamb",
+  "desc_es": "Un clasico de los abrazos que no te puedes perder.",
+  "desc_en": "A classic of hugs you can't miss."
+ },
+ {
+  "id": "plush_23",
+  "c": "plush",
+  "r": 2,
+  "shape": "bear",
+  "col": [
+   "#3DD7DC",
+   "#CEFFFF",
+   "#FFDD6E"
+  ],
+  "f": [
+   "horns",
+   "wings",
+   "tail",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.18,
+  "w": 1.2,
+  "name_es": "Unicornio Aurora",
+  "name_en": "Aurora Unicorn",
+  "desc_es": "Dicen que trae suerte a quien ama los abrazos.",
+  "desc_en": "They say it brings luck to those who love hugs."
+ },
+ {
+  "id": "plush_24",
+  "c": "plush",
+  "r": 2,
+  "shape": "bear",
+  "col": [
+   "#FFFFFF",
+   "#FFDBCC",
+   "#FF88AC"
+  ],
+  "f": [
+   "horns",
+   "mane",
+   "ears_point",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.03,
+  "w": 1.0,
+  "name_es": "Dragón Brasa",
+  "name_en": "Ember Dragon",
+  "desc_es": "Es el favorito de quienes aman los abrazos.",
+  "desc_en": "A favorite of anyone who loves hugs."
+ },
+ {
+  "id": "plush_25",
+  "c": "plush",
+  "r": 3,
+  "shape": "bear",
+  "col": [
+   "#82FFBB",
+   "#FFFFFF",
+   "#52FF52"
+  ],
+  "f": [
+   "rainbow",
+   "ears_round",
+   "eyes",
+   "smile",
+   "cheeks",
+   "halo"
+  ],
+  "size": 1.25,
+  "w": 1.3,
+  "name_es": "Oso Estelar",
+  "name_en": "Star Bear",
+  "desc_es": "Nadie sabe de donde viene, solo que adora los abrazos.",
+  "desc_en": "Nobody knows where it comes from, only that it adores hugs."
+ },
+ {
+  "id": "space_14",
+  "c": "space",
+  "r": 0,
+  "shape": "rocket",
+  "col": [
+   "#E2E0F0",
+   "#FFB563",
+   "#654FF7"
+  ],
+  "f": [
+   "flame",
+   "star_mark"
+  ],
+  "size": 0.94,
+  "w": 0.9,
+  "name_es": "Cohete Turbo",
+  "name_en": "Turbo Rocket",
+  "desc_es": "Le encanta las estrellas.",
+  "desc_en": "Loves the stars."
+ },
+ {
+  "id": "space_15",
+  "c": "space",
+  "r": 0,
+  "shape": "moon",
+  "col": [
+   "#A8FFAA",
+   "#7CF279",
+   "#2AB550"
+  ],
+  "f": [
+   "eyes",
+   "smile"
+  ],
+  "size": 1.0,
+  "w": 0.8,
+  "name_es": "Luna Bostezo",
+  "name_en": "Yawning Moon",
+  "desc_es": "Siempre aparece cuando hay las estrellas.",
+  "desc_en": "Always shows up when there is the stars."
+ },
+ {
+  "id": "space_16",
+  "c": "space",
+  "r": 0,
+  "shape": "star",
+  "col": [
+   "#3BFFBE",
+   "#A7FFE2",
+   "#00FFAA"
+  ],
+  "f": [
+   "eyes",
+   "smile"
+  ],
+  "size": 1.06,
+  "w": 0.7,
+  "name_es": "Planeta Anillos",
+  "name_en": "Ringed Planet",
+  "desc_es": "Un clasico de las estrellas que no te puedes perder.",
+  "desc_en": "A classic of the stars you can't miss."
+ },
+ {
+  "id": "space_17",
+  "c": "space",
+  "r": 0,
+  "shape": "ball",
+  "col": [
+   "#65FFD0",
+   "#C3FFEC",
+   "#416D6D"
+  ],
+  "f": [
+   "ring",
+   "stripes"
+  ],
+  "size": 1.07,
+  "w": 1.0,
+  "name_es": "Estrella Fugaz",
+  "name_en": "Shooting Star",
+  "desc_es": "Dicen que trae suerte a quien ama las estrellas.",
+  "desc_en": "They say it brings luck to those who love the stars."
+ },
+ {
+  "id": "space_18",
+  "c": "space",
+  "r": 0,
+  "shape": "box",
+  "col": [
+   "#C5BBB0",
+   "#6165FF",
+   "#645F45"
+  ],
+  "f": [
+   "antenna",
+   "panels"
+  ],
+  "size": 0.98,
+  "w": 0.9,
+  "name_es": "Satélite Curioso",
+  "name_en": "Curious Satellite",
+  "desc_es": "Es el favorito de quienes aman las estrellas.",
+  "desc_en": "A favorite of anyone who loves the stars."
+ },
+ {
+  "id": "space_19",
+  "c": "space",
+  "r": 1,
+  "shape": "ball",
+  "col": [
+   "#EFF1EC",
+   "#EBFCBA",
+   "#9F43FF"
+  ],
+  "f": [
+   "visor",
+   "star_mark"
+  ],
+  "size": 1.03,
+  "w": 1.1,
+  "name_es": "Alien Gelatina",
+  "name_en": "Jelly Alien",
+  "desc_es": "Nadie sabe de donde viene, solo que adora las estrellas.",
+  "desc_en": "Nobody knows where it comes from, only that it adores the stars."
+ },
+ {
+  "id": "space_20",
+  "c": "space",
+  "r": 1,
+  "shape": "drop",
+  "col": [
+   "#96FF80",
+   "#E8FEE4",
+   "#00EA2F"
+  ],
+  "f": [
+   "flame",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.0,
+  "w": 0.8,
+  "name_es": "Cometa Rosa",
+  "name_en": "Pink Comet",
+  "desc_es": "Le encanta las estrellas.",
+  "desc_en": "Loves the stars."
+ },
+ {
+  "id": "space_21",
+  "c": "space",
+  "r": 1,
+  "shape": "cloud",
+  "col": [
+   "#88C4FF",
+   "#C2C3E7",
+   "#14228C"
+  ],
+  "f": [
+   "stars",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.27,
+  "w": 0.7,
+  "name_es": "Astronauta Mini",
+  "name_en": "Mini Astronaut",
+  "desc_es": "Siempre aparece cuando hay las estrellas.",
+  "desc_en": "Always shows up when there is the stars."
+ },
+ {
+  "id": "space_22",
+  "c": "space",
+  "r": 1,
+  "shape": "blob",
+  "col": [
+   "#87FF03",
+   "#D8FF9B",
+   "#21691E"
+  ],
+  "f": [
+   "antenna",
+   "eyes_big",
+   "smile"
+  ],
+  "size": 0.97,
+  "w": 0.9,
+  "name_es": "Nebulosa Dulce",
+  "name_en": "Sweet Nebula",
+  "desc_es": "Un clasico de las estrellas que no te puedes perder.",
+  "desc_en": "A classic of the stars you can't miss."
+ },
+ {
+  "id": "space_23",
+  "c": "space",
+  "r": 2,
+  "shape": "ball",
+  "col": [
+   "#271033",
+   "#C55FFF",
+   "#FF7F40"
+  ],
+  "f": [
+   "ring",
+   "eyes",
+   "smile",
+   "gloss"
+  ],
+  "size": 1.24,
+  "w": 1.5,
+  "name_es": "Sol Dormilón",
+  "name_en": "Sleepy Sun",
+  "desc_es": "Dicen que trae suerte a quien ama las estrellas.",
+  "desc_en": "They say it brings luck to those who love the stars."
+ },
+ {
+  "id": "space_24",
+  "c": "space",
+  "r": 2,
+  "shape": "disc",
+  "col": [
+   "#9E9E9E",
+   "#7696F0",
+   "#212121"
+  ],
+  "f": [
+   "dome",
+   "antenna",
+   "lights"
+  ],
+  "size": 1.22,
+  "w": 1.3,
+  "name_es": "Agujero Amable",
+  "name_en": "Friendly Black Hole",
+  "desc_es": "Es el favorito de quienes aman las estrellas.",
+  "desc_en": "A favorite of anyone who loves the stars."
+ },
+ {
+  "id": "space_25",
+  "c": "space",
+  "r": 3,
+  "shape": "ball",
+  "col": [
+   "#07FF83",
+   "#4FFFC1",
+   "#00FF7C"
+  ],
+  "f": [
+   "rays",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.3,
+  "w": 1.2,
+  "name_es": "Galaxia Espiral",
+  "name_en": "Spiral Galaxy",
+  "desc_es": "Nadie sabe de donde viene, solo que adora las estrellas.",
+  "desc_en": "Nobody knows where it comes from, only that it adores the stars."
+ },
+ {
+  "id": "ocean_14",
+  "c": "ocean",
+  "r": 0,
+  "shape": "fish",
+  "col": [
+   "#F2FF00",
+   "#FBFFBA",
+   "#FFFFFF"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "fins",
+   "stripes"
+  ],
+  "size": 0.89,
+  "w": 0.8,
+  "name_es": "Pez Burbuja",
+  "name_en": "Bubble Fish",
+  "desc_es": "Le encanta el mar.",
+  "desc_en": "Loves the sea."
+ },
+ {
+  "id": "ocean_15",
+  "c": "ocean",
+  "r": 0,
+  "shape": "blob",
+  "col": [
+   "#F4DD8F",
+   "#FCF7E6",
+   "#ADA814"
+  ],
+  "f": [
+   "tentacles",
+   "eyes",
+   "smile",
+   "glow"
+  ],
+  "size": 1.05,
+  "w": 0.6,
+  "name_es": "Medusa Neon",
+  "name_en": "Neon Jellyfish",
+  "desc_es": "Siempre aparece cuando hay el mar.",
+  "desc_en": "Always shows up when there is the sea."
+ },
+ {
+  "id": "ocean_16",
+  "c": "ocean",
+  "r": 0,
+  "shape": "star",
+  "col": [
+   "#43FF4D",
+   "#9CFFA1",
+   "#0CBF4A"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "spots"
+  ],
+  "size": 1.06,
+  "w": 0.8,
+  "name_es": "Estrella de Mar",
+  "name_en": "Sea Star",
+  "desc_es": "Un clasico de el mar que no te puedes perder.",
+  "desc_en": "A classic of the sea you can't miss."
+ },
+ {
+  "id": "ocean_17",
+  "c": "ocean",
+  "r": 0,
+  "shape": "disc",
+  "col": [
+   "#BCFFF4",
+   "#E3F9FF",
+   "#8FF4C7"
+  ],
+  "f": [
+   "shellmark"
+  ],
+  "size": 0.87,
+  "w": 0.9,
+  "name_es": "Cangrejo Bailon",
+  "name_en": "Dancing Crab",
+  "desc_es": "Dicen que trae suerte a quien ama el mar.",
+  "desc_en": "They say it brings luck to those who love the sea."
+ },
+ {
+  "id": "ocean_18",
+  "c": "ocean",
+  "r": 0,
+  "shape": "blob",
+  "col": [
+   "#35CFE5",
+   "#8DEAFF",
+   "#1C78B7"
+  ],
+  "f": [
+   "claws",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.03,
+  "w": 0.9,
+  "name_es": "Caballito Coral",
+  "name_en": "Coral Seahorse",
+  "desc_es": "Es el favorito de quienes aman el mar.",
+  "desc_en": "A favorite of anyone who loves the sea."
+ },
+ {
+  "id": "ocean_19",
+  "c": "ocean",
+  "r": 1,
+  "shape": "ball",
+  "col": [
+   "#BB666E",
+   "#E6CBCE",
+   "#7D3F2E"
+  ],
+  "f": [
+   "shellmark",
+   "eyes",
+   "smile",
+   "fins"
+  ],
+  "size": 1.08,
+  "w": 1.3,
+  "name_es": "Pulpo Tinta",
+  "name_en": "Ink Octopus",
+  "desc_es": "Nadie sabe de donde viene, solo que adora el mar.",
+  "desc_en": "Nobody knows where it comes from, only that it adores the sea."
+ },
+ {
+  "id": "ocean_20",
+  "c": "ocean",
+  "r": 1,
+  "shape": "ball",
+  "col": [
+   "#FF58B7",
+   "#FFCAE8",
+   "#F92599"
+  ],
+  "f": [
+   "spikes",
+   "eyes_big",
+   "smile",
+   "fins"
+  ],
+  "size": 1.15,
+  "w": 1.0,
+  "name_es": "Delfín Salto",
+  "name_en": "Leaping Dolphin",
+  "desc_es": "Le encanta el mar.",
+  "desc_en": "Loves the sea."
+ },
+ {
+  "id": "ocean_21",
+  "c": "ocean",
+  "r": 1,
+  "shape": "fish",
+  "col": [
+   "#4FF799",
+   "#E4FEEF",
+   "#02A170"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "fins",
+   "beak"
+  ],
+  "size": 1.27,
+  "w": 1.1,
+  "name_es": "Tortuga Lenta",
+  "name_en": "Slow Turtle",
+  "desc_es": "Siempre aparece cuando hay el mar.",
+  "desc_en": "Always shows up when there is the sea."
+ },
+ {
+  "id": "ocean_22",
+  "c": "ocean",
+  "r": 1,
+  "shape": "blob",
+  "col": [
+   "#8675CD",
+   "#CEC8E9",
+   "#5527A0"
+  ],
+  "f": [
+   "tentacles",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.12,
+  "w": 1.0,
+  "name_es": "Ballena Sonriente",
+  "name_en": "Smiling Whale",
+  "desc_es": "Un clasico de el mar que no te puedes perder.",
+  "desc_en": "A classic of the sea you can't miss."
+ },
+ {
+  "id": "ocean_23",
+  "c": "ocean",
+  "r": 2,
+  "shape": "drop",
+  "col": [
+   "#E7FF4F",
+   "#FBFFE4",
+   "#D5F517"
+  ],
+  "f": [
+   "crown",
+   "fins",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.13,
+  "w": 1.0,
+  "name_es": "Tiburon Gominola",
+  "name_en": "Gummy Shark",
+  "desc_es": "Dicen que trae suerte a quien ama el mar.",
+  "desc_en": "They say it brings luck to those who love the sea."
+ },
+ {
+  "id": "ocean_24",
+  "c": "ocean",
+  "r": 2,
+  "shape": "fish",
+  "col": [
+   "#7615C0",
+   "#C89AF9",
+   "#F7E3FD"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "fins",
+   "spots"
+  ],
+  "size": 1.32,
+  "w": 1.6,
+  "name_es": "Sirena Perla",
+  "name_en": "Pearl Mermaid",
+  "desc_es": "Es el favorito de quienes aman el mar.",
+  "desc_en": "A favorite of anyone who loves the sea."
+ },
+ {
+  "id": "ocean_25",
+  "c": "ocean",
+  "r": 3,
+  "shape": "blob",
+  "col": [
+   "#560089",
+   "#B288CB",
+   "#300033"
+  ],
+  "f": [
+   "tentacles",
+   "crown",
+   "eyes",
+   "smile",
+   "glow"
+  ],
+  "size": 1.4,
+  "w": 1.5,
+  "name_es": "Kraken Pequeno",
+  "name_en": "Tiny Kraken",
+  "desc_es": "Nadie sabe de donde viene, solo que adora el mar.",
+  "desc_en": "Nobody knows where it comes from, only that it adores the sea."
+ },
+ {
+  "id": "kawaii_14",
+  "c": "kawaii",
+  "r": 0,
+  "shape": "tri",
+  "col": [
+   "#FFFFFF",
+   "#212121",
+   "#FFFA80"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 0.94,
+  "w": 0.9,
+  "name_es": "Donut Sonrisa",
+  "name_en": "Smile Donut",
+  "desc_es": "Le encanta los postres.",
+  "desc_en": "Loves desserts."
+ },
+ {
+  "id": "kawaii_15",
+  "c": "kawaii",
+  "r": 0,
+  "shape": "disc",
+  "col": [
+   "#F8EEBB",
+   "#C9FFBA",
+   "#FFFFFF"
+  ],
+  "f": [
+   "sprinkles",
+   "hole",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.05,
+  "w": 0.9,
+  "name_es": "Onigiri Feliz",
+  "name_en": "Happy Onigiri",
+  "desc_es": "Siempre aparece cuando hay los postres.",
+  "desc_en": "Always shows up when there is desserts."
+ },
+ {
+  "id": "kawaii_16",
+  "c": "kawaii",
+  "r": 0,
+  "shape": "cup",
+  "col": [
+   "#ACF062",
+   "#BAFFD6",
+   "#2FD342"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks",
+   "sprinkles"
+  ],
+  "size": 1.06,
+  "w": 0.9,
+  "name_es": "Helado Pastel",
+  "name_en": "Pastel Ice Cream",
+  "desc_es": "Un clasico de los postres que no te puedes perder.",
+  "desc_en": "A classic of desserts you can't miss."
+ },
+ {
+  "id": "kawaii_17",
+  "c": "kawaii",
+  "r": 0,
+  "shape": "box",
+  "col": [
+   "#B2F4FF",
+   "#5FE9FF",
+   "#487479"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks",
+   "bite"
+  ],
+  "size": 0.97,
+  "w": 0.8,
+  "name_es": "Cupcake Brillo",
+  "name_en": "Sparkle Cupcake",
+  "desc_es": "Dicen que trae suerte a quien ama los postres.",
+  "desc_en": "They say it brings luck to those who love desserts."
+ },
+ {
+  "id": "kawaii_18",
+  "c": "kawaii",
+  "r": 0,
+  "shape": "drop",
+  "col": [
+   "#4074FF",
+   "#BACAFF",
+   "#0029E6"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks",
+   "leaf"
+  ],
+  "size": 0.98,
+  "w": 0.8,
+  "name_es": "Sushi Gatito",
+  "name_en": "Kitty Sushi",
+  "desc_es": "Es el favorito de quienes aman los postres.",
+  "desc_en": "A favorite of anyone who loves desserts."
+ },
+ {
+  "id": "kawaii_19",
+  "c": "kawaii",
+  "r": 1,
+  "shape": "cone",
+  "col": [
+   "#B280FF",
+   "#C1DFF8",
+   "#FFFFFF"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks",
+   "sprinkles"
+  ],
+  "size": 0.99,
+  "w": 0.9,
+  "name_es": "Pizza Risueña",
+  "name_en": "Giggly Pizza",
+  "desc_es": "Nadie sabe de donde viene, solo que adora los postres.",
+  "desc_en": "Nobody knows where it comes from, only that it adores desserts."
+ },
+ {
+  "id": "kawaii_20",
+  "c": "kawaii",
+  "r": 1,
+  "shape": "cup",
+  "col": [
+   "#D799D3",
+   "#FFE3FA",
+   "#4E2E4C"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks",
+   "pearls"
+  ],
+  "size": 1.1,
+  "w": 1.1,
+  "name_es": "Taza Espuma",
+  "name_en": "Foam Cup",
+  "desc_es": "Le encanta los postres.",
+  "desc_en": "Loves desserts."
+ },
+ {
+  "id": "kawaii_21",
+  "c": "kawaii",
+  "r": 1,
+  "shape": "tri",
+  "col": [
+   "#FF2830",
+   "#EF60CF",
+   "#FFC59D"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks",
+   "spots"
+  ],
+  "size": 1.06,
+  "w": 1.0,
+  "name_es": "Galleta Chispas",
+  "name_en": "Chip Cookie",
+  "desc_es": "Siempre aparece cuando hay los postres.",
+  "desc_en": "Always shows up when there is desserts."
+ },
+ {
+  "id": "kawaii_22",
+  "c": "kawaii",
+  "r": 1,
+  "shape": "capsule",
+  "col": [
+   "#FFFFFF",
+   "#212121",
+   "#FF7B43"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks",
+   "stripes"
+  ],
+  "size": 0.97,
+  "w": 1.0,
+  "name_es": "Tarta Fresita",
+  "name_en": "Berry Cake",
+  "desc_es": "Un clasico de los postres que no te puedes perder.",
+  "desc_en": "A classic of desserts you can't miss."
+ },
+ {
+  "id": "kawaii_23",
+  "c": "kawaii",
+  "r": 2,
+  "shape": "cup",
+  "col": [
+   "#FFC980",
+   "#E3FF8E",
+   "#8089EA"
+  ],
+  "f": [
+   "rainbow",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.29,
+  "w": 1.2,
+  "name_es": "Boba Estrella",
+  "name_en": "Star Boba",
+  "desc_es": "Dicen que trae suerte a quien ama los postres.",
+  "desc_en": "They say it brings luck to those who love desserts."
+ },
+ {
+  "id": "kawaii_24",
+  "c": "kawaii",
+  "r": 2,
+  "shape": "blob",
+  "col": [
+   "#FFFFFF",
+   "#F5F5F5",
+   "#BCFF80"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks",
+   "bow"
+  ],
+  "size": 1.08,
+  "w": 1.0,
+  "name_es": "Huevo Frito Feliz",
+  "name_en": "Happy Fried Egg",
+  "desc_es": "Es el favorito de quienes aman los postres.",
+  "desc_en": "A favorite of anyone who loves desserts."
+ },
+ {
+  "id": "kawaii_25",
+  "c": "kawaii",
+  "r": 3,
+  "shape": "cup",
+  "col": [
+   "#4DFFA3",
+   "#E3FFF1",
+   "#15D868"
+  ],
+  "f": [
+   "crown",
+   "eyes",
+   "smile",
+   "cheeks",
+   "steam"
+  ],
+  "size": 1.3,
+  "w": 1.3,
+  "name_es": "Banquete Mini",
+  "name_en": "Mini Feast",
+  "desc_es": "Nadie sabe de donde viene, solo que adora los postres.",
+  "desc_en": "Nobody knows where it comes from, only that it adores desserts."
+ },
+ {
+  "id": "robots_14",
+  "c": "robots",
+  "r": 0,
+  "shape": "robot",
+  "col": [
+   "#9092AE",
+   "#D0D1DC",
+   "#8BFF4F"
+  ],
+  "f": [
+   "antenna",
+   "eyes_big",
+   "screen"
+  ],
+  "size": 0.94,
+  "w": 1.0,
+  "name_es": "Robot Tuerca",
+  "name_en": "Nut Robot",
+  "desc_es": "Le encanta los engranajes.",
+  "desc_en": "Loves gears."
+ },
+ {
+  "id": "robots_15",
+  "c": "robots",
+  "r": 0,
+  "shape": "capsule",
+  "col": [
+   "#8480CB",
+   "#E3E2F2",
+   "#220069"
+  ],
+  "f": [
+   "antenna",
+   "eyes_big",
+   "smile"
+  ],
+  "size": 1.0,
+  "w": 0.9,
+  "name_es": "Cubito Bip",
+  "name_en": "Beep Cube",
+  "desc_es": "Siempre aparece cuando hay los engranajes.",
+  "desc_en": "Always shows up when there is gears."
+ },
+ {
+  "id": "robots_16",
+  "c": "robots",
+  "r": 0,
+  "shape": "disc",
+  "col": [
+   "#65FF86",
+   "#C3FFD0",
+   "#4F3740"
+  ],
+  "f": [
+   "propellers",
+   "eyes_big"
+  ],
+  "size": 1.06,
+  "w": 0.7,
+  "name_es": "Dron Amigo",
+  "name_en": "Friendly Drone",
+  "desc_es": "Un clasico de los engranajes que no te puedes perder.",
+  "desc_en": "A classic of gears you can't miss."
+ },
+ {
+  "id": "robots_17",
+  "c": "robots",
+  "r": 0,
+  "shape": "box",
+  "col": [
+   "#C5B0B5",
+   "#9CFFDE",
+   "#7A5654"
+  ],
+  "f": [
+   "slots",
+   "eyes_big",
+   "smile"
+  ],
+  "size": 1.02,
+  "w": 1.1,
+  "name_es": "Latita Pila",
+  "name_en": "Battery Tin",
+  "desc_es": "Dicen que trae suerte a quien ama los engranajes.",
+  "desc_en": "They say it brings luck to those who love gears."
+ },
+ {
+  "id": "robots_18",
+  "c": "robots",
+  "r": 0,
+  "shape": "disc",
+  "col": [
+   "#F5AF42",
+   "#FBE5C1",
+   "#C0BF15"
+  ],
+  "f": [
+   "eyes_big",
+   "lights"
+  ],
+  "size": 1.13,
+  "w": 1.0,
+  "name_es": "Robot Antena",
+  "name_en": "Antenna Robot",
+  "desc_es": "Es el favorito de quienes aman los engranajes.",
+  "desc_en": "A favorite of anyone who loves gears."
+ },
+ {
+  "id": "robots_19",
+  "c": "robots",
+  "r": 1,
+  "shape": "robot",
+  "col": [
+   "#9DDBAD",
+   "#E8F6ED",
+   "#27A05D"
+  ],
+  "f": [
+   "ears_point",
+   "tail",
+   "eyes_big",
+   "whiskers"
+  ],
+  "size": 0.94,
+  "w": 0.9,
+  "name_es": "Mecano Alegre",
+  "name_en": "Cheerful Mecha",
+  "desc_es": "Nadie sabe de donde viene, solo que adora los engranajes.",
+  "desc_en": "Nobody knows where it comes from, only that it adores gears."
+ },
+ {
+  "id": "robots_20",
+  "c": "robots",
+  "r": 1,
+  "shape": "robot",
+  "col": [
+   "#FF4DFD",
+   "#FFBAFE",
+   "#E600D6"
+  ],
+  "f": [
+   "visor",
+   "antenna",
+   "gears"
+  ],
+  "size": 1.1,
+  "w": 1.3,
+  "name_es": "Chip Veloz",
+  "name_en": "Fast Chip",
+  "desc_es": "Le encanta los engranajes.",
+  "desc_en": "Loves gears."
+ },
+ {
+  "id": "robots_21",
+  "c": "robots",
+  "r": 1,
+  "shape": "robot",
+  "col": [
+   "#FF6158",
+   "#FFCDCA",
+   "#F51727"
+  ],
+  "f": [
+   "bolt",
+   "eyes_big",
+   "screen"
+  ],
+  "size": 1.06,
+  "w": 1.0,
+  "name_es": "Androide Nube",
+  "name_en": "Cloud Android",
+  "desc_es": "Siempre aparece cuando hay los engranajes.",
+  "desc_en": "Always shows up when there is gears."
+ },
+ {
+  "id": "robots_22",
+  "c": "robots",
+  "r": 1,
+  "shape": "robot",
+  "col": [
+   "#A17F80",
+   "#D7CACA",
+   "#5D4037"
+  ],
+  "f": [
+   "ears_point",
+   "tail",
+   "eyes_big"
+  ],
+  "size": 1.02,
+  "w": 1.1,
+  "name_es": "Robot Cocinero",
+  "name_en": "Chef Robot",
+  "desc_es": "Un clasico de los engranajes que no te puedes perder.",
+  "desc_en": "A classic of gears you can't miss."
+ },
+ {
+  "id": "robots_23",
+  "c": "robots",
+  "r": 2,
+  "shape": "robot",
+  "col": [
+   "#80A7EA",
+   "#E3EBFA",
+   "#000EC1"
+  ],
+  "f": [
+   "gloss",
+   "eyes_big",
+   "halo",
+   "screen"
+  ],
+  "size": 1.18,
+  "w": 1.1,
+  "name_es": "Centinela Dorado",
+  "name_en": "Golden Sentinel",
+  "desc_es": "Dicen que trae suerte a quien ama los engranajes.",
+  "desc_en": "They say it brings luck to those who love gears."
+ },
+ {
+  "id": "robots_24",
+  "c": "robots",
+  "r": 2,
+  "shape": "robot",
+  "col": [
+   "#CCEF50",
+   "#FAFFD2",
+   "#212121"
+  ],
+  "f": [
+   "horns",
+   "visor",
+   "gears",
+   "antenna"
+  ],
+  "size": 1.32,
+  "w": 1.8,
+  "name_es": "Titan Pixel",
+  "name_en": "Pixel Titan",
+  "desc_es": "Es el favorito de quienes aman los engranajes.",
+  "desc_en": "A favorite of anyone who loves gears."
+ },
+ {
+  "id": "robots_25",
+  "c": "robots",
+  "r": 3,
+  "shape": "robot",
+  "col": [
+   "#4FFFB5",
+   "#E4FFF4",
+   "#00FF8D"
+  ],
+  "f": [
+   "crown",
+   "visor",
+   "antenna",
+   "gears",
+   "gloss"
+  ],
+  "size": 1.4,
+  "w": 1.7,
+  "name_es": "Robot Eclipse",
+  "name_en": "Eclipse Robot",
+  "desc_es": "Nadie sabe de donde viene, solo que adora los engranajes.",
+  "desc_en": "Nobody knows where it comes from, only that it adores gears."
+ },
+ {
+  "id": "dino_14",
+  "c": "dino",
+  "r": 0,
+  "shape": "dino",
+  "col": [
+   "#66BBA0",
+   "#CBE6DD",
+   "#2E7D7B"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "tail",
+   "spikes"
+  ],
+  "size": 0.99,
+  "w": 1.0,
+  "name_es": "Rex Chiquito",
+  "name_en": "Little Rex",
+  "desc_es": "Le encanta la prehistoria.",
+  "desc_en": "Loves prehistory."
+ },
+ {
+  "id": "dino_15",
+  "c": "dino",
+  "r": 0,
+  "shape": "dino",
+  "col": [
+   "#79FF4D",
+   "#CBFFBA",
+   "#2CE600"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "horns",
+   "tail"
+  ],
+  "size": 1.05,
+  "w": 1.1,
+  "name_es": "Trice Verde",
+  "name_en": "Green Trice",
+  "desc_es": "Siempre aparece cuando hay la prehistoria.",
+  "desc_en": "Always shows up when there is prehistory."
+ },
+ {
+  "id": "dino_16",
+  "c": "dino",
+  "r": 0,
+  "shape": "dino",
+  "col": [
+   "#A24DB6",
+   "#D8B6DF",
+   "#690060"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "tail",
+   "longneck"
+  ],
+  "size": 1.17,
+  "w": 1.0,
+  "name_es": "Estegosaurio Flor",
+  "name_en": "Flower Stego",
+  "desc_es": "Un clasico de la prehistoria que no te puedes perder.",
+  "desc_en": "A classic of prehistory you can't miss."
+ },
+ {
+  "id": "dino_17",
+  "c": "dino",
+  "r": 0,
+  "shape": "drop",
+  "col": [
+   "#E0E0E0",
+   "#C4AAD6",
+   "#752E7D"
+  ],
+  "f": [
+   "spots"
+  ],
+  "size": 0.92,
+  "w": 0.9,
+  "name_es": "Raptor Veloz",
+  "name_en": "Swift Raptor",
+  "desc_es": "Dicen que trae suerte a quien ama la prehistoria.",
+  "desc_en": "They say it brings luck to those who love prehistory."
+ },
+ {
+  "id": "dino_18",
+  "c": "dino",
+  "r": 0,
+  "shape": "dino",
+  "col": [
+   "#8FF4E6",
+   "#E6FCF9",
+   "#0E8884"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "tail",
+   "feathers"
+  ],
+  "size": 1.03,
+  "w": 0.9,
+  "name_es": "Huevo Moteado",
+  "name_en": "Spotted Egg",
+  "desc_es": "Es el favorito de quienes aman la prehistoria.",
+  "desc_en": "A favorite of anyone who loves prehistory."
+ },
+ {
+  "id": "dino_19",
+  "c": "dino",
+  "r": 1,
+  "shape": "dino",
+  "col": [
+   "#D9F629",
+   "#F3FCBA",
+   "#439B01"
+  ],
+  "f": [
+   "wings",
+   "beak",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.03,
+  "w": 0.8,
+  "name_es": "Braqui Largo",
+  "name_en": "Long Brachi",
+  "desc_es": "Nadie sabe de donde viene, solo que adora la prehistoria.",
+  "desc_en": "Nobody knows where it comes from, only that it adores prehistory."
+ },
+ {
+  "id": "dino_20",
+  "c": "dino",
+  "r": 1,
+  "shape": "dino",
+  "col": [
+   "#AF50EF",
+   "#E8D2FF",
+   "#A51CB7"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "tail",
+   "sail"
+  ],
+  "size": 1.2,
+  "w": 1.3,
+  "name_es": "Ptero Nube",
+  "name_en": "Cloud Ptero",
+  "desc_es": "Le encanta la prehistoria.",
+  "desc_en": "Loves prehistory."
+ },
+ {
+  "id": "dino_21",
+  "c": "dino",
+  "r": 1,
+  "shape": "ball",
+  "col": [
+   "#FFE2E1",
+   "#D5C189",
+   "#7D8B2F"
+  ],
+  "f": [
+   "shellmark",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.06,
+  "w": 0.9,
+  "name_es": "Anquilo Casco",
+  "name_en": "Helmet Anky",
+  "desc_es": "Siempre aparece cuando hay la prehistoria.",
+  "desc_en": "Always shows up when there is prehistory."
+ },
+ {
+  "id": "dino_22",
+  "c": "dino",
+  "r": 1,
+  "shape": "dino",
+  "col": [
+   "#8D6663",
+   "#D7CBCA",
+   "#3E2A23"
+  ],
+  "f": [
+   "eyes",
+   "spikes",
+   "tail",
+   "armor"
+  ],
+  "size": 1.16,
+  "w": 1.6,
+  "name_es": "Dino Fosil",
+  "name_en": "Fossil Dino",
+  "desc_es": "Un clasico de la prehistoria que no te puedes perder.",
+  "desc_en": "A classic of prehistory you can't miss."
+ },
+ {
+  "id": "dino_23",
+  "c": "dino",
+  "r": 2,
+  "shape": "dino",
+  "col": [
+   "#80A7EA",
+   "#E3EBFA",
+   "#000EC1"
+  ],
+  "f": [
+   "gloss",
+   "eyes",
+   "smile",
+   "tail",
+   "spikes"
+  ],
+  "size": 1.24,
+  "w": 1.2,
+  "name_es": "Espino Vela",
+  "name_en": "Sail Spino",
+  "desc_es": "Dicen que trae suerte a quien ama la prehistoria.",
+  "desc_en": "They say it brings luck to those who love prehistory."
+ },
+ {
+  "id": "dino_24",
+  "c": "dino",
+  "r": 2,
+  "shape": "dino",
+  "col": [
+   "#56FF00",
+   "#A7FF8E",
+   "#59BF0C"
+  ],
+  "f": [
+   "crown",
+   "eyes",
+   "smile",
+   "tail",
+   "spikes"
+  ],
+  "size": 1.32,
+  "w": 1.7,
+  "name_es": "Rex Dorado",
+  "name_en": "Golden Rex",
+  "desc_es": "Es el favorito de quienes aman la prehistoria.",
+  "desc_en": "A favorite of anyone who loves prehistory."
+ },
+ {
+  "id": "dino_25",
+  "c": "dino",
+  "r": 3,
+  "shape": "dino",
+  "col": [
+   "#4FFFBA",
+   "#E4FFF5",
+   "#00FF95"
+  ],
+  "f": [
+   "bones",
+   "gloss",
+   "eyes",
+   "tail",
+   "spikes",
+   "crown"
+  ],
+  "size": 1.4,
+  "w": 1.8,
+  "name_es": "Dino Cósmico",
+  "name_en": "Cosmic Dino",
+  "desc_es": "Nadie sabe de donde viene, solo que adora la prehistoria.",
+  "desc_en": "Nobody knows where it comes from, only that it adores prehistory."
+ },
+ {
+  "id": "music_14",
+  "c": "music",
+  "r": 0,
+  "shape": "ball",
+  "col": [
+   "#FB40AA",
+   "#F8CEC1",
+   "#9A1B5B"
+  ],
+  "f": [
+   "note",
+   "eyes",
+   "smile"
+  ],
+  "size": 0.89,
+  "w": 0.8,
+  "name_es": "Nota Saltarina",
+  "name_en": "Jumping Note",
+  "desc_es": "Le encanta la musica.",
+  "desc_en": "Loves music."
+ },
+ {
+  "id": "music_15",
+  "c": "music",
+  "r": 0,
+  "shape": "disc",
+  "col": [
+   "#B9EF50",
+   "#F5FFD2",
+   "#57B71C"
+  ],
+  "f": [
+   "drumhead",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.1,
+  "w": 1.1,
+  "name_es": "Tambor Pum",
+  "name_en": "Boom Drum",
+  "desc_es": "Siempre aparece cuando hay la musica.",
+  "desc_en": "Always shows up when there is music."
+ },
+ {
+  "id": "music_16",
+  "c": "music",
+  "r": 0,
+  "shape": "capsule",
+  "col": [
+   "#4DFFAC",
+   "#BAFFDF",
+   "#00E688"
+  ],
+  "f": [
+   "stripes",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.01,
+  "w": 0.8,
+  "name_es": "Casco Beat",
+  "name_en": "Beat Headphones",
+  "desc_es": "Un clasico de la musica que no te puedes perder.",
+  "desc_en": "A classic of music you can't miss."
+ },
+ {
+  "id": "music_17",
+  "c": "music",
+  "r": 0,
+  "shape": "box",
+  "col": [
+   "#C2B057",
+   "#E9E3C8",
+   "#3B7CFF"
+  ],
+  "f": [
+   "knobs",
+   "keys"
+  ],
+  "size": 0.97,
+  "w": 1.0,
+  "name_es": "Teclado Mini",
+  "name_en": "Mini Keys",
+  "desc_es": "Dicen que trae suerte a quien ama la musica.",
+  "desc_en": "They say it brings luck to those who love music."
+ },
+ {
+  "id": "music_18",
+  "c": "music",
+  "r": 0,
+  "shape": "ball",
+  "col": [
+   "#DA5526",
+   "#F2C7B8",
+   "#643100"
+  ],
+  "f": [
+   "headphones",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.03,
+  "w": 0.9,
+  "name_es": "Maraca Alegre",
+  "name_en": "Happy Maraca",
+  "desc_es": "Es el favorito de quienes aman la musica.",
+  "desc_en": "A favorite of anyone who loves music."
+ },
+ {
+  "id": "music_19",
+  "c": "music",
+  "r": 1,
+  "shape": "box",
+  "col": [
+   "#FFFFFF",
+   "#212121",
+   "#405FFF"
+  ],
+  "f": [
+   "keys",
+   "rainbow"
+  ],
+  "size": 1.13,
+  "w": 1.2,
+  "name_es": "Guitarra Dulce",
+  "name_en": "Sweet Guitar",
+  "desc_es": "Nadie sabe de donde viene, solo que adora la musica.",
+  "desc_en": "Nobody knows where it comes from, only that it adores music."
+ },
+ {
+  "id": "music_20",
+  "c": "music",
+  "r": 1,
+  "shape": "disc",
+  "col": [
+   "#212121",
+   "#53D2FB",
+   "#FFFFFF"
+  ],
+  "f": [
+   "grooves",
+   "gloss"
+  ],
+  "size": 1.1,
+  "w": 1.0,
+  "name_es": "Disco Vinilo",
+  "name_en": "Vinyl Disc",
+  "desc_es": "Le encanta la musica.",
+  "desc_en": "Loves music."
+ },
+ {
+  "id": "music_21",
+  "c": "music",
+  "r": 1,
+  "shape": "box",
+  "col": [
+   "#547A66",
+   "#DE53FF",
+   "#FF7F3B"
+  ],
+  "f": [
+   "pads",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.17,
+  "w": 1.1,
+  "name_es": "Sinte Neon",
+  "name_en": "Neon Synth",
+  "desc_es": "Siempre aparece cuando hay la musica.",
+  "desc_en": "Always shows up when there is music."
+ },
+ {
+  "id": "music_22",
+  "c": "music",
+  "r": 1,
+  "shape": "capsule",
+  "col": [
+   "#FF4347",
+   "#FFC3C4",
+   "#3E2823"
+  ],
+  "f": [
+   "strings",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.07,
+  "w": 1.1,
+  "name_es": "Trompeta Sol",
+  "name_en": "Sun Trumpet",
+  "desc_es": "Un clasico de la musica que no te puedes perder.",
+  "desc_en": "A classic of music you can't miss."
+ },
+ {
+  "id": "music_23",
+  "c": "music",
+  "r": 2,
+  "shape": "blob",
+  "col": [
+   "#BC47A0",
+   "#E7C2DE",
+   "#8C147B"
+  ],
+  "f": [
+   "tentacles",
+   "headphones",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.34,
+  "w": 1.2,
+  "name_es": "Altavoz Latido",
+  "name_en": "Heartbeat Speaker",
+  "desc_es": "Dicen que trae suerte a quien ama la musica.",
+  "desc_en": "They say it brings luck to those who love music."
+ },
+ {
+  "id": "music_24",
+  "c": "music",
+  "r": 2,
+  "shape": "box",
+  "col": [
+   "#40374F",
+   "#76AEF0",
+   "#C5FF52"
+  ],
+  "f": [
+   "knobs",
+   "cables",
+   "keys"
+  ],
+  "size": 1.22,
+  "w": 1.5,
+  "name_es": "Violin Aurora",
+  "name_en": "Aurora Violin",
+  "desc_es": "Es el favorito de quienes aman la musica.",
+  "desc_en": "A favorite of anyone who loves music."
+ },
+ {
+  "id": "music_25",
+  "c": "music",
+  "r": 3,
+  "shape": "box",
+  "col": [
+   "#4FFFBD",
+   "#E4FFF5",
+   "#00FF99"
+  ],
+  "f": [
+   "knobs",
+   "keys",
+   "crown",
+   "gloss"
+  ],
+  "size": 1.4,
+  "w": 1.6,
+  "name_es": "Piano Estelar",
+  "name_en": "Starry Piano",
+  "desc_es": "Nadie sabe de donde viene, solo que adora la musica.",
+  "desc_en": "Nobody knows where it comes from, only that it adores music."
+ },
+ {
+  "id": "retro_14",
+  "c": "retro",
+  "r": 0,
+  "shape": "pixel",
+  "col": [
+   "#FF5317",
+   "#FFC98D",
+   "#FFFFFF"
+  ],
+  "f": [],
+  "size": 0.94,
+  "w": 0.8,
+  "name_es": "Invasor Pixel",
+  "name_en": "Pixel Invader",
+  "desc_es": "Le encanta los videojuegos.",
+  "desc_en": "Loves video games.",
+  "px": "11111111/.111111./21111112/21111112/111..111/11111111/.121121./11.11.11"
+ },
+ {
+  "id": "retro_15",
+  "c": "retro",
+  "r": 0,
+  "shape": "pixel",
+  "col": [
+   "#00FF05",
+   "#A7FFAE",
+   "#15FF00"
+  ],
+  "f": [],
+  "size": 0.95,
+  "w": 0.9,
+  "name_es": "Fantasma 8 bits",
+  "name_en": "8-bit Ghost",
+  "desc_es": "Siempre aparece cuando hay los videojuegos.",
+  "desc_en": "Always shows up when there is video games.",
+  "px": "12211221/122..221/12111121/11.11.11/1.1..1.1/111..111/12....21/.212212."
+ },
+ {
+  "id": "retro_16",
+  "c": "retro",
+  "r": 0,
+  "shape": "pixel",
+  "col": [
+   "#32D500",
+   "#9FFF8D",
+   "#372E7D"
+  ],
+  "f": [],
+  "size": 1.06,
+  "w": 0.8,
+  "name_es": "Moneda Giratoria",
+  "name_en": "Spinning Coin",
+  "desc_es": "Un clasico de los videojuegos que no te puedes perder.",
+  "desc_en": "A classic of video games you can't miss.",
+  "px": "12....21/12111121/11211211/1..11..1/11111111/.1.11.1./11122111/.121121."
+ },
+ {
+  "id": "retro_17",
+  "c": "retro",
+  "r": 0,
+  "shape": "pixel",
+  "col": [
+   "#0308FF",
+   "#9BA6FF",
+   "#511B5E"
+  ],
+  "f": [],
+  "size": 0.97,
+  "w": 0.9,
+  "name_es": "Espada Pixel",
+  "name_en": "Pixel Sword",
+  "desc_es": "Dicen que trae suerte a quien ama los videojuegos.",
+  "desc_en": "They say it brings luck to those who love video games.",
+  "px": "2.2112.2/.121121./11122111/22111122/21111112/11211211/1..11..1/11122111"
+ },
+ {
+  "id": "retro_18",
+  "c": "retro",
+  "r": 0,
+  "shape": "pixel",
+  "col": [
+   "#603BFF",
+   "#D4CAFF",
+   "#2F00FF"
+  ],
+  "f": [],
+  "size": 1.03,
+  "w": 0.8,
+  "name_es": "Cohete Retro",
+  "name_en": "Retro Rocket",
+  "desc_es": "Es el favorito de quienes aman los videojuegos.",
+  "desc_en": "A favorite of anyone who loves video games.",
+  "px": "111..111/1.1111.1/11111111/22.11.22/1..11..1/11111111/1.1111.1/1.1111.1"
+ },
+ {
+  "id": "retro_19",
+  "c": "retro",
+  "r": 1,
+  "shape": "pixel",
+  "col": [
+   "#CCFF40",
+   "#F7FEE4",
+   "#212121"
+  ],
+  "f": [],
+  "size": 0.99,
+  "w": 0.9,
+  "name_es": "Slime Verde",
+  "name_en": "Green Slime",
+  "desc_es": "Nadie sabe de donde viene, solo que adora los videojuegos.",
+  "desc_en": "Nobody knows where it comes from, only that it adores video games.",
+  "px": ".121121./12211221/11222211/1......1/21111112/1.1111.1/12122121/11211211"
+ },
+ {
+  "id": "retro_20",
+  "c": "retro",
+  "r": 1,
+  "shape": "pixel",
+  "col": [
+   "#FF4FC3",
+   "#FFE4F6",
+   "#5D3759"
+  ],
+  "f": [],
+  "size": 1.0,
+  "w": 0.9,
+  "name_es": "Cartucho Mini",
+  "name_en": "Mini Cartridge",
+  "desc_es": "Le encanta los videojuegos.",
+  "desc_en": "Loves video games.",
+  "px": ".112211./21211212/21222212/.112211./.111111./12.22.21/.122221./21.22.12"
+ },
+ {
+  "id": "retro_21",
+  "c": "retro",
+  "r": 1,
+  "shape": "pixel",
+  "col": [
+   "#88CEFF",
+   "#E8F0F6",
+   "#4D91FF"
+  ],
+  "f": [],
+  "size": 1.06,
+  "w": 0.9,
+  "name_es": "Joystick Veloz",
+  "name_en": "Speedy Joystick",
+  "desc_es": "Siempre aparece cuando hay los videojuegos.",
+  "desc_en": "Always shows up when there is video games.",
+  "px": "11....11/212..212/.112211./22211222/11222211/12122121/12111121/11.11.11"
+ },
+ {
+  "id": "retro_22",
+  "c": "retro",
+  "r": 1,
+  "shape": "pixel",
+  "col": [
+   "#00E649",
+   "#BFF6C4",
+   "#FF172B"
+  ],
+  "f": [],
+  "size": 1.02,
+  "w": 1.0,
+  "name_es": "Heroe Pixel",
+  "name_en": "Pixel Hero",
+  "desc_es": "Un clasico de los videojuegos que no te puedes perder.",
+  "desc_en": "A classic of video games you can't miss.",
+  "px": ".11..11./11.11.11/11111111/11.11.11/11111111/12111121/11111111/.1.11.1."
+ },
+ {
+  "id": "retro_23",
+  "c": "retro",
+  "r": 2,
+  "shape": "pixel",
+  "col": [
+   "#EFA150",
+   "#FFE4D2",
+   "#212121"
+  ],
+  "f": [],
+  "size": 1.24,
+  "w": 1.2,
+  "name_es": "Jefe Final",
+  "name_en": "Final Boss",
+  "desc_es": "Dicen que trae suerte a quien ama los videojuegos.",
+  "desc_en": "They say it brings luck to those who love video games.",
+  "px": "1.1111.1/22122122/..1..1../.11..11./11111111/11122111/22111122/.1.11.1."
+ },
+ {
+  "id": "retro_24",
+  "c": "retro",
+  "r": 2,
+  "shape": "pixel",
+  "col": [
+   "#D5CFDC",
+   "#9F93AE",
+   "#00FF20"
+  ],
+  "f": [],
+  "size": 1.13,
+  "w": 1.2,
+  "name_es": "Princesa 8 bits",
+  "name_en": "8-bit Princess",
+  "desc_es": "Es el favorito de quienes aman los videojuegos.",
+  "desc_en": "A favorite of anyone who loves video games.",
+  "px": ".1....1./1.2112.1/.1.11.1./.121121./121..121/21.11.12/1.1111.1/11211211"
+ },
+ {
+  "id": "retro_25",
+  "c": "retro",
+  "r": 3,
+  "shape": "pixel",
+  "col": [
+   "#07FF83",
+   "#BBFFDD",
+   "#59E91E"
+  ],
+  "f": [],
+  "size": 1.4,
+  "w": 1.4,
+  "name_es": "Mago Glitch",
+  "name_en": "Glitch Wizard",
+  "desc_es": "Nadie sabe de donde viene, solo que adora los videojuegos.",
+  "desc_en": "Nobody knows where it comes from, only that it adores video games.",
+  "px": "21111112/.1....1./.221122./21111112/.112211./12111121/11111111/11.11.11"
+ },
+ {
+  "id": "fantasy_14",
+  "c": "fantasy",
+  "r": 0,
+  "shape": "bear",
+  "col": [
+   "#FFFFFF",
+   "#FFCCDC",
+   "#FF88F5"
+  ],
+  "f": [
+   "horns",
+   "ears_point",
+   "eyes",
+   "smile"
+  ],
+  "size": 0.94,
+  "w": 1.0,
+  "name_es": "Hada Chispa",
+  "name_en": "Spark Fairy",
+  "desc_es": "Le encanta la magia.",
+  "desc_en": "Loves magic."
+ },
+ {
+  "id": "fantasy_15",
+  "c": "fantasy",
+  "r": 0,
+  "shape": "drop",
+  "col": [
+   "#FF4DA7",
+   "#FF94C0",
+   "#E7CEBE"
+  ],
+  "f": [
+   "bubbles",
+   "gloss"
+  ],
+  "size": 0.95,
+  "w": 0.9,
+  "name_es": "Gnomo Seta",
+  "name_en": "Mushroom Gnome",
+  "desc_es": "Siempre aparece cuando hay la magia.",
+  "desc_en": "Always shows up when there is magic."
+ },
+ {
+  "id": "fantasy_16",
+  "c": "fantasy",
+  "r": 0,
+  "shape": "star",
+  "col": [
+   "#D8CB93",
+   "#F5F2E7",
+   "#3BE2FF"
+  ],
+  "f": [
+   "wand",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.06,
+  "w": 0.8,
+  "name_es": "Poción Burbuja",
+  "name_en": "Bubble Potion",
+  "desc_es": "Un clasico de la magia que no te puedes perder.",
+  "desc_en": "A classic of magic you can't miss."
+ },
+ {
+  "id": "fantasy_17",
+  "c": "fantasy",
+  "r": 0,
+  "shape": "drop",
+  "col": [
+   "#CB80AC",
+   "#F2E2EB",
+   "#43F7FF"
+  ],
+  "f": [
+   "spots",
+   "eyes",
+   "smile"
+  ],
+  "size": 0.97,
+  "w": 1.0,
+  "name_es": "Varita Mini",
+  "name_en": "Mini Wand",
+  "desc_es": "Dicen que trae suerte a quien ama la magia.",
+  "desc_en": "They say it brings luck to those who love magic."
+ },
+ {
+  "id": "fantasy_18",
+  "c": "fantasy",
+  "r": 0,
+  "shape": "cone",
+  "col": [
+   "#35D4E5",
+   "#D2FFFE",
+   "#FFFFFF"
+  ],
+  "f": [
+   "spots",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.03,
+  "w": 0.9,
+  "name_es": "Duende Trebol",
+  "name_en": "Clover Elf",
+  "desc_es": "Es el favorito de quienes aman la magia.",
+  "desc_en": "A favorite of anyone who loves magic."
+ },
+ {
+  "id": "fantasy_19",
+  "c": "fantasy",
+  "r": 1,
+  "shape": "box",
+  "col": [
+   "#A0E51E",
+   "#E8FBC1",
+   "#F54FFF"
+  ],
+  "f": [
+   "emblem",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.03,
+  "w": 1.4,
+  "name_es": "Fénix Ceniza",
+  "name_en": "Ash Phoenix",
+  "desc_es": "Nadie sabe de donde viene, solo que adora la magia.",
+  "desc_en": "Nobody knows where it comes from, only that it adores magic."
+ },
+ {
+  "id": "fantasy_20",
+  "c": "fantasy",
+  "r": 1,
+  "shape": "bear",
+  "col": [
+   "#FF28CF",
+   "#FFE4F9",
+   "#6D416C"
+  ],
+  "f": [
+   "wings",
+   "beak",
+   "ears_point",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.1,
+  "w": 1.0,
+  "name_es": "Grifo Nube",
+  "name_en": "Cloud Griffin",
+  "desc_es": "Le encanta la magia.",
+  "desc_en": "Loves magic."
+ },
+ {
+  "id": "fantasy_21",
+  "c": "fantasy",
+  "r": 1,
+  "shape": "box",
+  "col": [
+   "#1B369A",
+   "#C3C2E7",
+   "#FF764F"
+  ],
+  "f": [
+   "emblem",
+   "star_mark"
+  ],
+  "size": 1.06,
+  "w": 1.1,
+  "name_es": "Cristal Mistico",
+  "name_en": "Mystic Crystal",
+  "desc_es": "Siempre aparece cuando hay la magia.",
+  "desc_en": "Always shows up when there is magic."
+ },
+ {
+  "id": "fantasy_22",
+  "c": "fantasy",
+  "r": 1,
+  "shape": "gem",
+  "col": [
+   "#26D2DA",
+   "#B8F0F2",
+   "#004964"
+  ],
+  "f": [
+   "gloss"
+  ],
+  "size": 0.97,
+  "w": 1.2,
+  "name_es": "Bruja Dulce",
+  "name_en": "Sweet Witch",
+  "desc_es": "Un clasico de la magia que no te puedes perder.",
+  "desc_en": "A classic of magic you can't miss."
+ },
+ {
+  "id": "fantasy_23",
+  "c": "fantasy",
+  "r": 2,
+  "shape": "blob",
+  "col": [
+   "#F8C5BB",
+   "#FCEAE6",
+   "#EC9040"
+  ],
+  "f": [
+   "wings",
+   "glow",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.03,
+  "w": 0.6,
+  "name_es": "Dragón Zafiro",
+  "name_en": "Sapphire Dragon",
+  "desc_es": "Dicen que trae suerte a quien ama la magia.",
+  "desc_en": "They say it brings luck to those who love magic."
+ },
+ {
+  "id": "fantasy_24",
+  "c": "fantasy",
+  "r": 2,
+  "shape": "dino",
+  "col": [
+   "#0050C8",
+   "#BFDCF6",
+   "#1B385E"
+  ],
+  "f": [
+   "wings",
+   "horns",
+   "eyes",
+   "smile",
+   "tail",
+   "spikes"
+  ],
+  "size": 1.32,
+  "w": 1.5,
+  "name_es": "Reina Aurora",
+  "name_en": "Aurora Queen",
+  "desc_es": "Es el favorito de quienes aman la magia.",
+  "desc_en": "A favorite of anyone who loves magic."
+ },
+ {
+  "id": "fantasy_25",
+  "c": "fantasy",
+  "r": 3,
+  "shape": "drop",
+  "col": [
+   "#00FF1E",
+   "#8DFFB2",
+   "#02D500"
+  ],
+  "f": [
+   "flame",
+   "wings",
+   "crown",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.35,
+  "w": 1.1,
+  "name_es": "Mago Estelar",
+  "name_en": "Star Wizard",
+  "desc_es": "Nadie sabe de donde viene, solo que adora la magia.",
+  "desc_en": "Nobody knows where it comes from, only that it adores magic."
+ },
+ {
+  "id": "vehicles_14",
+  "c": "vehicles",
+  "r": 0,
+  "shape": "car",
+  "col": [
+   "#F49B36",
+   "#FFE2D2",
+   "#212121"
+  ],
+  "f": [
+   "wheels",
+   "windows"
+  ],
+  "size": 0.94,
+  "w": 1.0,
+  "name_es": "Cochecito Rojo",
+  "name_en": "Little Red Car",
+  "desc_es": "Le encanta la carretera.",
+  "desc_en": "Loves the road."
+ },
+ {
+  "id": "vehicles_15",
+  "c": "vehicles",
+  "r": 0,
+  "shape": "car",
+  "col": [
+   "#27FF00",
+   "#9AFF8E",
+   "#212121"
+  ],
+  "f": [
+   "wheels",
+   "bed"
+  ],
+  "size": 1.1,
+  "w": 1.3,
+  "name_es": "Moto Chispa",
+  "name_en": "Spark Bike",
+  "desc_es": "Siempre aparece cuando hay la carretera.",
+  "desc_en": "Always shows up when there is the road."
+ },
+ {
+  "id": "vehicles_16",
+  "c": "vehicles",
+  "r": 0,
+  "shape": "car",
+  "col": [
+   "#F542D3",
+   "#FBC1F0",
+   "#212121"
+  ],
+  "f": [
+   "wheels",
+   "two"
+  ],
+  "size": 1.01,
+  "w": 0.8,
+  "name_es": "Autobus Feliz",
+  "name_en": "Happy Bus",
+  "desc_es": "Un clasico de la carretera que no te puedes perder.",
+  "desc_en": "A classic of the road you can't miss."
+ },
+ {
+  "id": "vehicles_17",
+  "c": "vehicles",
+  "r": 0,
+  "shape": "tri",
+  "col": [
+   "#FFFFFF",
+   "#FDE6E8",
+   "#F9A990"
+  ],
+  "f": [
+   "folds"
+  ],
+  "size": 0.92,
+  "w": 0.5,
+  "name_es": "Tractor Verde",
+  "name_en": "Green Tractor",
+  "desc_es": "Dicen que trae suerte a quien ama la carretera.",
+  "desc_en": "They say it brings luck to those who love the road."
+ },
+ {
+  "id": "vehicles_18",
+  "c": "vehicles",
+  "r": 0,
+  "shape": "blob",
+  "col": [
+   "#423BFF",
+   "#AAA7FF",
+   "#0900FF"
+  ],
+  "f": [
+   "beak",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.03,
+  "w": 0.8,
+  "name_es": "Tren Chuchu",
+  "name_en": "Choo-choo Train",
+  "desc_es": "Es el favorito de quienes aman la carretera.",
+  "desc_en": "A favorite of anyone who loves the road."
+ },
+ {
+  "id": "vehicles_19",
+  "c": "vehicles",
+  "r": 1,
+  "shape": "capsule",
+  "col": [
+   "#E23BFF",
+   "#F7CAFF",
+   "#212121"
+  ],
+  "f": [
+   "windows",
+   "propeller"
+  ],
+  "size": 1.03,
+  "w": 1.2,
+  "name_es": "Avión Papel",
+  "name_en": "Paper Plane",
+  "desc_es": "Nadie sabe de donde viene, solo que adora la carretera.",
+  "desc_en": "Nobody knows where it comes from, only that it adores the road."
+ },
+ {
+  "id": "vehicles_20",
+  "c": "vehicles",
+  "r": 1,
+  "shape": "drop",
+  "col": [
+   "#361EE9",
+   "#C7C1F8",
+   "#794878"
+  ],
+  "f": [
+   "basket",
+   "stripes"
+  ],
+  "size": 1.2,
+  "w": 0.7,
+  "name_es": "Barco Pirata",
+  "name_en": "Pirate Boat",
+  "desc_es": "Le encanta la carretera.",
+  "desc_en": "Loves the road."
+ },
+ {
+  "id": "vehicles_21",
+  "c": "vehicles",
+  "r": 1,
+  "shape": "disc",
+  "col": [
+   "#FF43C9",
+   "#FFC3EE",
+   "#374F47"
+  ],
+  "f": [
+   "rotor",
+   "windows"
+  ],
+  "size": 1.17,
+  "w": 1.0,
+  "name_es": "Camión Helado",
+  "name_en": "Ice Cream Truck",
+  "desc_es": "Siempre aparece cuando hay la carretera.",
+  "desc_en": "Always shows up when there is the road."
+ },
+ {
+  "id": "vehicles_22",
+  "c": "vehicles",
+  "r": 1,
+  "shape": "car",
+  "col": [
+   "#96C34A",
+   "#E1EDCC",
+   "#212121"
+  ],
+  "f": [
+   "wheels",
+   "windows",
+   "wagon"
+  ],
+  "size": 1.12,
+  "w": 1.3,
+  "name_es": "Taxi Dorado",
+  "name_en": "Golden Taxi",
+  "desc_es": "Un clasico de la carretera que no te puedes perder.",
+  "desc_en": "A classic of the road you can't miss."
+ },
+ {
+  "id": "vehicles_23",
+  "c": "vehicles",
+  "r": 2,
+  "shape": "rocket",
+  "col": [
+   "#FFFFFF",
+   "#3E70F6",
+   "#FFCD52"
+  ],
+  "f": [
+   "flame",
+   "wings",
+   "windows"
+  ],
+  "size": 1.34,
+  "w": 1.2,
+  "name_es": "Bolido Turbo",
+  "name_en": "Turbo Racer",
+  "desc_es": "Dicen que trae suerte a quien ama la carretera.",
+  "desc_en": "They say it brings luck to those who love the road."
+ },
+ {
+  "id": "vehicles_24",
+  "c": "vehicles",
+  "r": 2,
+  "shape": "car",
+  "col": [
+   "#FF4DC5",
+   "#E9C8DB",
+   "#212121"
+  ],
+  "f": [
+   "wheels",
+   "windows",
+   "flame",
+   "spoiler"
+  ],
+  "size": 1.17,
+  "w": 1.3,
+  "name_es": "Nave Cometa",
+  "name_en": "Comet Ship",
+  "desc_es": "Es el favorito de quienes aman la carretera.",
+  "desc_en": "A favorite of anyone who loves the road."
+ },
+ {
+  "id": "vehicles_25",
+  "c": "vehicles",
+  "r": 3,
+  "shape": "car",
+  "col": [
+   "#4FFFAB",
+   "#E4FFF2",
+   "#212121"
+  ],
+  "f": [
+   "wheels",
+   "windows",
+   "gloss",
+   "crown"
+  ],
+  "size": 1.4,
+  "w": 1.6,
+  "name_es": "Globo Aerostático",
+  "name_en": "Hot Air Balloon",
+  "desc_es": "Nadie sabe de donde viene, solo que adora la carretera.",
+  "desc_en": "Nobody knows where it comes from, only that it adores the road."
+ },
+ {
+  "id": "pets_14",
+  "c": "pets",
+  "r": 0,
+  "shape": "bear",
+  "col": [
+   "#D7D66E",
+   "#FEFFE3",
+   "#5D5C37"
+  ],
+  "f": [
+   "ears_drop",
+   "eyes",
+   "smile",
+   "tail",
+   "snout"
+  ],
+  "size": 0.94,
+  "w": 1.0,
+  "name_es": "Perrito Pelota",
+  "name_en": "Ball Puppy",
+  "desc_es": "Le encanta jugar en casa.",
+  "desc_en": "Loves playing at home."
+ },
+ {
+  "id": "pets_15",
+  "c": "pets",
+  "r": 0,
+  "shape": "bear",
+  "col": [
+   "#BDBDBD",
+   "#FFFFFF",
+   "#212121"
+  ],
+  "f": [
+   "ears_point",
+   "eyes",
+   "smile",
+   "whiskers",
+   "socks"
+  ],
+  "size": 0.95,
+  "w": 0.8,
+  "name_es": "Gatito Lana",
+  "name_en": "Yarn Kitten",
+  "desc_es": "Siempre aparece cuando hay jugar en casa.",
+  "desc_en": "Always shows up when there is playing at home."
+ },
+ {
+  "id": "pets_16",
+  "c": "pets",
+  "r": 0,
+  "shape": "ball",
+  "col": [
+   "#80FFBF",
+   "#E3FFF1",
+   "#00E67E"
+  ],
+  "f": [
+   "ears_round",
+   "eyes",
+   "smile",
+   "cheeks",
+   "wheel"
+  ],
+  "size": 1.01,
+  "w": 0.8,
+  "name_es": "Pajarito Trino",
+  "name_en": "Chirpy Bird",
+  "desc_es": "Un clasico de jugar en casa que no te puedes perder.",
+  "desc_en": "A classic of playing at home you can't miss."
+ },
+ {
+  "id": "pets_17",
+  "c": "pets",
+  "r": 0,
+  "shape": "blob",
+  "col": [
+   "#F66472",
+   "#FBC1C6",
+   "#0089FF"
+  ],
+  "f": [
+   "beak",
+   "wings",
+   "eyes",
+   "smile"
+  ],
+  "size": 0.92,
+  "w": 0.7,
+  "name_es": "Hámster Bola",
+  "name_en": "Ball Hamster",
+  "desc_es": "Dicen que trae suerte a quien ama jugar en casa.",
+  "desc_en": "They say it brings luck to those who love playing at home."
+ },
+ {
+  "id": "pets_18",
+  "c": "pets",
+  "r": 0,
+  "shape": "fish",
+  "col": [
+   "#0708FF",
+   "#BBBBFF",
+   "#0005FF"
+  ],
+  "f": [
+   "fins",
+   "eyes",
+   "smile"
+  ],
+  "size": 0.98,
+  "w": 0.8,
+  "name_es": "Tortuga Hoja",
+  "name_en": "Leaf Turtle",
+  "desc_es": "Es el favorito de quienes aman jugar en casa.",
+  "desc_en": "A favorite of anyone who loves playing at home."
+ },
+ {
+  "id": "pets_19",
+  "c": "pets",
+  "r": 1,
+  "shape": "bear",
+  "col": [
+   "#FFFFFF",
+   "#D2E2FF",
+   "#8FADF4"
+  ],
+  "f": [
+   "ears_long",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 0.94,
+  "w": 0.9,
+  "name_es": "Conejillo Heno",
+  "name_en": "Hay Guinea Pig",
+  "desc_es": "Nadie sabe de donde viene, solo que adora jugar en casa.",
+  "desc_en": "Nobody knows where it comes from, only that it adores playing at home."
+ },
+ {
+  "id": "pets_20",
+  "c": "pets",
+  "r": 1,
+  "shape": "blob",
+  "col": [
+   "#9E35E5",
+   "#FF371C",
+   "#FF3B67"
+  ],
+  "f": [
+   "beak",
+   "wings",
+   "tail",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.1,
+  "w": 0.9,
+  "name_es": "Pez Dorado",
+  "name_en": "Goldfish",
+  "desc_es": "Le encanta jugar en casa.",
+  "desc_en": "Loves playing at home."
+ },
+ {
+  "id": "pets_21",
+  "c": "pets",
+  "r": 1,
+  "shape": "ball",
+  "col": [
+   "#8D637F",
+   "#D7CAD2",
+   "#3E2330"
+  ],
+  "f": [
+   "spikes",
+   "eyes",
+   "smile",
+   "snout"
+  ],
+  "size": 1.11,
+  "w": 1.0,
+  "name_es": "Loro Charlatan",
+  "name_en": "Chatty Parrot",
+  "desc_es": "Siempre aparece cuando hay jugar en casa.",
+  "desc_en": "Always shows up when there is playing at home."
+ },
+ {
+  "id": "pets_22",
+  "c": "pets",
+  "r": 1,
+  "shape": "ball",
+  "col": [
+   "#9EC34A",
+   "#E3EDCC",
+   "#28691E"
+  ],
+  "f": [
+   "shellmark",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.07,
+  "w": 1.2,
+  "name_es": "Erizo Manzana",
+  "name_en": "Apple Hedgehog",
+  "desc_es": "Un clasico de jugar en casa que no te puedes perder.",
+  "desc_en": "A classic of playing at home you can't miss."
+ },
+ {
+  "id": "pets_23",
+  "c": "pets",
+  "r": 2,
+  "shape": "blob",
+  "col": [
+   "#BAFF3B",
+   "#E0FFA7",
+   "#CFFF00"
+  ],
+  "f": [
+   "beak",
+   "eyes",
+   "smile",
+   "bow"
+  ],
+  "size": 1.24,
+  "w": 0.9,
+  "name_es": "Cobaya Zen",
+  "name_en": "Zen Cavy",
+  "desc_es": "Dicen que trae suerte a quien ama jugar en casa.",
+  "desc_en": "They say it brings luck to those who love playing at home."
+ },
+ {
+  "id": "pets_24",
+  "c": "pets",
+  "r": 2,
+  "shape": "bear",
+  "col": [
+   "#87789C",
+   "#EFECF1",
+   "#332638"
+  ],
+  "f": [
+   "ears_round",
+   "eyes_patch",
+   "tail",
+   "smile"
+  ],
+  "size": 1.13,
+  "w": 1.2,
+  "name_es": "Gato Astronauta",
+  "name_en": "Astro Cat",
+  "desc_es": "Es el favorito de quienes aman jugar en casa.",
+  "desc_en": "A favorite of anyone who loves playing at home."
+ },
+ {
+  "id": "pets_25",
+  "c": "pets",
+  "r": 3,
+  "shape": "capsule",
+  "col": [
+   "#FFFFFF",
+   "#8EFFD0",
+   "#00FFD4"
+  ],
+  "f": [
+   "bone",
+   "gloss",
+   "crown"
+  ],
+  "size": 1.4,
+  "w": 1.3,
+  "name_es": "Perro Corona",
+  "name_en": "Crown Dog",
+  "desc_es": "Nadie sabe de donde viene, solo que adora jugar en casa.",
+  "desc_en": "Nobody knows where it comes from, only that it adores playing at home."
+ },
+ {
+  "id": "festive_14",
+  "c": "festive",
+  "r": 0,
+  "shape": "ball",
+  "col": [
+   "#FFDD00",
+   "#FFFF53",
+   "#1E6941"
+  ],
+  "f": [
+   "jack",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.03,
+  "w": 1.1,
+  "name_es": "Regalo Lazo",
+  "name_en": "Ribbon Gift",
+  "desc_es": "Le encanta las fiestas.",
+  "desc_en": "Loves parties."
+ },
+ {
+  "id": "festive_15",
+  "c": "festive",
+  "r": 0,
+  "shape": "blob",
+  "col": [
+   "#FFFFFF",
+   "#E0E0E0",
+   "#212121"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.0,
+  "w": 0.6,
+  "name_es": "Muñeco de Nieve",
+  "name_en": "Snowman",
+  "desc_es": "Siempre aparece cuando hay las fiestas.",
+  "desc_en": "Always shows up when there is parties."
+ },
+ {
+  "id": "festive_16",
+  "c": "festive",
+  "r": 0,
+  "shape": "tri",
+  "col": [
+   "#2E2E7D",
+   "#6E6FBB",
+   "#4FFEFF"
+  ],
+  "f": [
+   "ornaments",
+   "star_mark"
+  ],
+  "size": 1.17,
+  "w": 0.9,
+  "name_es": "Calabaza Risa",
+  "name_en": "Giggly Pumpkin",
+  "desc_es": "Un clasico de las fiestas que no te puedes perder.",
+  "desc_en": "A classic of parties you can't miss."
+ },
+ {
+  "id": "festive_17",
+  "c": "festive",
+  "r": 0,
+  "shape": "ball",
+  "col": [
+   "#FFFFFF",
+   "#FDE6E9",
+   "#43FFFB"
+  ],
+  "f": [
+   "snow",
+   "eyes",
+   "smile",
+   "scarf"
+  ],
+  "size": 1.07,
+  "w": 1.0,
+  "name_es": "Arbolito Luces",
+  "name_en": "Light Tree",
+  "desc_es": "Dicen que trae suerte a quien ama las fiestas.",
+  "desc_en": "They say it brings luck to those who love parties."
+ },
+ {
+  "id": "festive_18",
+  "c": "festive",
+  "r": 0,
+  "shape": "box",
+  "col": [
+   "#35B1E5",
+   "#D2F7FF",
+   "#8A4FFF"
+  ],
+  "f": [
+   "ribbon",
+   "bow"
+  ],
+  "size": 1.08,
+  "w": 1.0,
+  "name_es": "Corazón San Valentin",
+  "name_en": "Valentine Heart",
+  "desc_es": "Es el favorito de quienes aman las fiestas.",
+  "desc_en": "A favorite of anyone who loves parties."
+ },
+ {
+  "id": "festive_19",
+  "c": "festive",
+  "r": 1,
+  "shape": "drop",
+  "col": [
+   "#8FBAF4",
+   "#EEA7FF",
+   "#BBFA81"
+  ],
+  "f": [
+   "stripes",
+   "eyes",
+   "smile"
+  ],
+  "size": 0.94,
+  "w": 0.9,
+  "name_es": "Huevo Pascua",
+  "name_en": "Easter Egg",
+  "desc_es": "Nadie sabe de donde viene, solo que adora las fiestas.",
+  "desc_en": "Nobody knows where it comes from, only that it adores parties."
+ },
+ {
+  "id": "festive_20",
+  "c": "festive",
+  "r": 1,
+  "shape": "disc",
+  "col": [
+   "#431EE9",
+   "#FFFFFF",
+   "#FF3B72"
+  ],
+  "f": [
+   "swirl",
+   "stick"
+  ],
+  "size": 1.0,
+  "w": 0.8,
+  "name_es": "Gorro Fiesta",
+  "name_en": "Party Hat",
+  "desc_es": "Le encanta las fiestas.",
+  "desc_en": "Loves parties."
+ },
+ {
+  "id": "festive_21",
+  "c": "festive",
+  "r": 1,
+  "shape": "blob",
+  "col": [
+   "#1B2F9A",
+   "#9F9AD8",
+   "#FF3900"
+  ],
+  "f": [
+   "wings",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.06,
+  "w": 0.7,
+  "name_es": "Campana Dorada",
+  "name_en": "Golden Bell",
+  "desc_es": "Siempre aparece cuando hay las fiestas.",
+  "desc_en": "Always shows up when there is parties."
+ },
+ {
+  "id": "festive_22",
+  "c": "festive",
+  "r": 1,
+  "shape": "heart",
+  "col": [
+   "#FF4099",
+   "#F8C1DB",
+   "#FFFFFF"
+  ],
+  "f": [
+   "wings",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.02,
+  "w": 0.8,
+  "name_es": "Piñata Alegre",
+  "name_en": "Happy Pinata",
+  "desc_es": "Un clasico de las fiestas que no te puedes perder.",
+  "desc_en": "A classic of parties you can't miss."
+ },
+ {
+  "id": "festive_23",
+  "c": "festive",
+  "r": 2,
+  "shape": "star",
+  "col": [
+   "#B5FF3B",
+   "#DEFFA7",
+   "#C8FF00"
+  ],
+  "f": [
+   "gloss",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.24,
+  "w": 0.9,
+  "name_es": "Fuegos Artificiales",
+  "name_en": "Fireworks",
+  "desc_es": "Dicen que trae suerte a quien ama las fiestas.",
+  "desc_en": "They say it brings luck to those who love parties."
+ },
+ {
+  "id": "festive_24",
+  "c": "festive",
+  "r": 2,
+  "shape": "cup",
+  "col": [
+   "#DBFF91",
+   "#EBFFE3",
+   "#9DE535"
+  ],
+  "f": [
+   "candles",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.22,
+  "w": 1.2,
+  "name_es": "Estrella Navideña",
+  "name_en": "Christmas Star",
+  "desc_es": "Es el favorito de quienes aman las fiestas.",
+  "desc_en": "A favorite of anyone who loves parties."
+ },
+ {
+  "id": "festive_25",
+  "c": "festive",
+  "r": 3,
+  "shape": "cone",
+  "col": [
+   "#FBC040",
+   "#4FFFCF",
+   "#FF00C4"
+  ],
+  "f": [
+   "confetti",
+   "stars",
+   "eyes",
+   "smile",
+   "gloss"
+  ],
+  "size": 1.35,
+  "w": 1.0,
+  "name_es": "Trineo Mágico",
+  "name_en": "Magic Sleigh",
+  "desc_es": "Nadie sabe de donde viene, solo que adora las fiestas.",
+  "desc_en": "Nobody knows where it comes from, only that it adores parties."
+ }
+]

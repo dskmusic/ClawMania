@@ -1,0 +1,376 @@
+package com.dskmusic.clawmania.ui
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.gestures.detectTapGestures
+import androidx.compose.foundation.gestures.detectTransformGestures
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.lazy.LazyRow
+import androidx.compose.foundation.lazy.grid.GridCells
+import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
+import androidx.compose.foundation.lazy.grid.items
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.Sort
+import androidx.compose.material.icons.filled.Add
+import androidx.compose.material.icons.filled.Edit
+import androidx.compose.material.icons.filled.Favorite
+import androidx.compose.material.icons.filled.FavoriteBorder
+import androidx.compose.material.icons.filled.SaveAlt
+import androidx.compose.material.icons.filled.Search
+import androidx.compose.material.icons.filled.Share
+import androidx.compose.material.icons.filled.Star
+import androidx.compose.material.icons.filled.SwapHoriz
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Button
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.LinearProgressIndicator
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableLongStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.foundation.border
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.clipToBounds
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+import com.dskmusic.clawmania.ClawManiaApp
+import com.dskmusic.clawmania.Nav
+import com.dskmusic.clawmania.R
+import com.dskmusic.clawmania.Screen
+import com.dskmusic.clawmania.art.ShareImage
+import com.dskmusic.clawmania.content.Content
+import com.dskmusic.clawmania.content.Prize
+import com.dskmusic.clawmania.data.Econ
+import com.dskmusic.clawmania.data.OwnedPrize
+import kotlinx.coroutines.launch
+import java.text.DateFormat
+import java.util.Date
+
+@Composable
+fun collectionName(id: String): String =
+    if (id == "custom") stringResource(R.string.custom_prizes) else (Content.collection(id)?.name ?: id)
+
+/** Filtros de la coleccion: viven fuera de la pantalla para conservarse al abrir una ficha y volver. */
+private object ColFilters {
+    var query by mutableStateOf("")
+    var col by mutableStateOf("")   // "" = todas
+    var sort by mutableIntStateOf(0)
+    var onlyOwned by mutableStateOf(false)
+    var onlyFav by mutableStateOf(false)
+}
+
+@Composable
+fun CollectionScreen(nav: Nav) {
+    val repo = ClawManiaApp.repo
+    val owned by ClawManiaApp.db.owned().observeAll().collectAsState(emptyList())
+    val customs by ClawManiaApp.db.customPrizes().observeAll().collectAsState(emptyList())
+    val ownedMap = remember(owned) { owned.associateBy { it.prizeId } }
+    val scope = rememberCoroutineScope()
+    val ctx = LocalContext.current
+    var query by ColFilters::query
+    var col by ColFilters::col          // "" = todas
+    var sort by ColFilters::sort       // 0 coleccion, 1 nombre, 2 rareza, 3 reciente
+    var onlyOwned by ColFilters::onlyOwned
+    var onlyFav by ColFilters::onlyFav
+    var sortMenu by remember { mutableStateOf(false) }
+    var fuseDlg by remember { mutableStateOf(false) }
+    var fused by remember { mutableStateOf<Prize?>(null) }
+
+    val all: List<Prize> = remember(customs, Content.prizes) { Content.prizes + Content.customPrizes }
+    val total = Content.prizes.size
+    val have = owned.count { !it.prizeId.startsWith("c:") }
+    val list = remember(all, ownedMap, query, col, sort, onlyOwned, onlyFav) {
+        var l = all.asSequence()
+        if (col.isNotEmpty()) l = l.filter { it.collection == col }
+        if (onlyOwned) l = l.filter { it.id in ownedMap }
+        if (onlyFav) l = l.filter { ownedMap[it.id]?.favorite == true }
+        if (query.isNotBlank()) {
+            val q = query.trim().lowercase()
+            // los no conseguidos no se pueden buscar por nombre (siguen siendo una sorpresa)
+            l = l.filter { it.id in ownedMap && it.name.lowercase().contains(q) }
+        }
+        when (sort) {
+            1 -> l.sortedBy { it.name.lowercase() }
+            2 -> l.sortedByDescending { it.rarity }
+            3 -> l.sortedByDescending { ownedMap[it.id]?.lastAt ?: 0L }
+            else -> l
+        }.toList()
+    }
+    val sortLabels = listOf(R.string.sort_default, R.string.sort_name, R.string.sort_rarity, R.string.sort_recent)
+
+    ScreenScaffold(stringResource(R.string.collection), onBack = { nav.pop() }, actions = {
+        IconButton({ fuseDlg = true }) { Icon(Icons.Filled.SwapHoriz, stringResource(R.string.fusion)) }
+    }) {
+        Column(Modifier.fillMaxSize()) {
+            Column(Modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    Text(stringResource(R.string.coll_progress, have, total), style = MaterialTheme.typography.titleSmall)
+                    LinearProgressIndicator(progress = { have.toFloat() / total.coerceAtLeast(1) }, Modifier.weight(1f).height(8.dp).clip(RoundedCornerShape(4.dp)))
+                }
+                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                    OutlinedTextField(
+                        query, { query = it }, Modifier.weight(1f), singleLine = true,
+                        leadingIcon = { Icon(Icons.Filled.Search, null) }, placeholder = { Text(stringResource(R.string.search)) },
+                    )
+                    Box {
+                        IconButton({ sortMenu = true }) { Icon(Icons.AutoMirrored.Filled.Sort, stringResource(R.string.sort)) }
+                        DropdownMenu(sortMenu, { sortMenu = false }) {
+                            sortLabels.forEachIndexed { i, r -> DropdownMenuItem({ Text(stringResource(r)) }, { sort = i; sortMenu = false }) }
+                        }
+                    }
+                }
+                LazyRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                    item { FilterChip(onlyOwned, { onlyOwned = !onlyOwned }, { Text(stringResource(R.string.f_owned), maxLines = 1) }) }
+                    item { FilterChip(onlyFav, { onlyFav = !onlyFav }, { Text(stringResource(R.string.f_fav), maxLines = 1) }) }
+                    item { FilterChip(col.isEmpty(), { col = "" }, { Text(stringResource(R.string.f_all), maxLines = 1) }) }
+                    items(Content.collections) { c ->
+                        val n = Content.prizesOf(c.id)
+                        val h = n.count { it.id in ownedMap }
+                        FilterChip(col == c.id, { col = if (col == c.id) "" else c.id }, { Text("${c.name} $h/${n.size}", maxLines = 1) })
+                    }
+                    if (Content.customPrizes.isNotEmpty()) item { FilterChip(col == "custom", { col = if (col == "custom") "" else "custom" }, { Text(stringResource(R.string.custom_prizes), maxLines = 1) }) }
+                }
+            }
+            if (list.isEmpty()) {
+                Box(Modifier.fillMaxSize().padding(32.dp), contentAlignment = Alignment.Center) {
+                    Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                        Icon(Icons.Filled.Star, null, Modifier.size(48.dp), tint = MaterialTheme.colorScheme.primary)
+                        Text(stringResource(R.string.coll_empty), textAlign = TextAlign.Center, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                }
+            } else LazyVerticalGrid(GridCells.Adaptive(104.dp), Modifier.weight(1f), contentPadding = androidx.compose.foundation.layout.PaddingValues(12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                items(list, key = { it.id }) { p -> PrizeCell(p, ownedMap[p.id]) { nav.push(Screen.Detail(p.id)) } }
+            }
+        }
+    }
+
+    if (fuseDlg) FusionDialog(onDismiss = { fuseDlg = false }, onFused = { fused = it; fuseDlg = false })
+    fused?.let { p ->
+        AlertDialog(
+            onDismissRequest = { fused = null }, title = { Text(stringResource(R.string.fusion_done)) },
+            text = { Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) { PrizeThumb(p, 160.dp, animated = true); Text(p.name, style = MaterialTheme.typography.titleMedium); RarityBadge(p.rarity) } },
+            confirmButton = { Button({ fused = null }) { Text(stringResource(R.string.ok)) } },
+        )
+    }
+}
+
+@Composable
+private fun PrizeCell(p: Prize, o: OwnedPrize?, onClick: () -> Unit) {
+    val has = o != null
+    val name = if (has) p.name else stringResource(R.string.unknown_prize)
+    Column(
+        Modifier.clip(RoundedCornerShape(18.dp)).background(MaterialTheme.colorScheme.surfaceContainerHigh).clickable(onClick = onClick)
+            .semantics { contentDescription = "$name, ${if (has) "x${o?.count}" else ""}" }.padding(6.dp),
+        horizontalAlignment = Alignment.CenterHorizontally,
+    ) {
+        Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
+            PrizeThumb(p, 88.dp, Modifier.sharedKey("prize-${p.id}"), shiny = (o?.shiny ?: 0) > 0, locked = !has)
+            Box(Modifier.align(Alignment.TopStart).padding(2.dp)) { RarityIcon(p.rarity, 14.dp) }
+            if (o?.favorite == true) Icon(Icons.Filled.Favorite, null, Modifier.align(Alignment.TopEnd).size(16.dp), tint = Color(0xFFFF4081))
+            if ((o?.count ?: 0) > 1) Text("x${o?.count}", Modifier.align(Alignment.BottomEnd).background(Color.Black.copy(alpha = 0.55f), RoundedCornerShape(8.dp)).padding(horizontal = 5.dp), color = Color.White, style = MaterialTheme.typography.labelSmall)
+        }
+        Text(name, style = MaterialTheme.typography.labelSmall, maxLines = 1, textAlign = TextAlign.Center)
+    }
+}
+
+@Composable
+private fun FusionDialog(onDismiss: () -> Unit, onFused: (Prize) -> Unit) {
+    val repo = ClawManiaApp.repo
+    val scope = rememberCoroutineScope()
+    val ctx = LocalContext.current
+    val owned by ClawManiaApp.db.owned().observeAll().collectAsState(emptyList())
+    val dups = remember(owned) { (0..2).map { r -> owned.sumOf { o -> Content.prize(o.prizeId)?.let { p -> if (!p.custom && p.rarity == r && o.count > 1) o.count - 1 else 0 } ?: 0 } } }
+    AlertDialog(
+        onDismissRequest = onDismiss, title = { Text(stringResource(R.string.fusion)) },
+        text = {
+            Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                Text(stringResource(R.string.fusion_info, Econ.FUSE_COST), style = MaterialTheme.typography.bodyMedium)
+                for (r in 0..2) {
+                    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        RarityIcon(r, 16.dp)
+                        Text("${rarityName(r)}: ${dups[r]}/${Econ.FUSE_COST}", Modifier.weight(1f))
+                        Icon(Icons.Filled.SwapHoriz, null, Modifier.size(18.dp))
+                        RarityIcon(r + 1, 16.dp)
+                        OutlinedButton({ scope.launch { val p = repo.fuse(r); if (p != null) { ClawManiaApp.audio.sfx("win${r + 1}"); onFused(p) } else Toaster.show(ctx.getString(R.string.fusion_fail)) } }, enabled = dups[r] >= Econ.FUSE_COST) { Text(stringResource(R.string.fuse), maxLines = 1) }
+                    }
+                }
+            }
+        },
+        confirmButton = { TextButton(onDismiss) { Text(stringResource(R.string.close)) } },
+    )
+}
+
+// ============================================================================ ficha del premio
+@Composable
+fun PrizeDetailScreen(nav: Nav, id: String) {
+    val repo = ClawManiaApp.repo
+    val scope = rememberCoroutineScope()
+    val ctx = LocalContext.current
+    val p = Content.prize(id)
+    val owned by ClawManiaApp.db.owned().observeAll().collectAsState(emptyList())
+    val o = owned.firstOrNull { it.prizeId == id }
+    // giro limitado (no se puede ver por detras): vuelve solo al centro al soltar
+    var yawT by remember { mutableFloatStateOf(0f) }
+    var tiltT by remember { mutableFloatStateOf(0f) }
+    var zoom by remember { mutableFloatStateOf(1f) }
+    var touchAt by remember { mutableLongStateOf(0L) }
+    val yawBase by androidx.compose.animation.core.animateFloatAsState(yawT, androidx.compose.animation.core.spring(0.55f, 220f), label = "vy")
+    val tilt by androidx.compose.animation.core.animateFloatAsState(tiltT, androidx.compose.animation.core.spring(0.55f, 220f), label = "vt")
+    // reaccion al toque: animacion aleatoria
+    val react = remember { androidx.compose.animation.core.Animatable(1f) }
+    var reactKind by remember { mutableIntStateOf(0) }
+    val dens = androidx.compose.ui.platform.LocalDensity.current.density
+    androidx.compose.runtime.LaunchedEffect(touchAt) {
+        if (touchAt == 0L) return@LaunchedEffect
+        kotlinx.coroutines.delay(900)
+        yawT = 0f; tiltT = 0f
+    }
+    val rt = react.value
+    val fade = 1f - rt
+    val extraYaw = if (reactKind == 3) 0.7f * kotlin.math.sin(rt * 6.2832f) * fade else 0f
+    val yaw = yawBase + extraYaw
+    var favDlg by remember { mutableStateOf(false) }
+    var sellQty by remember { mutableIntStateOf(1) }
+    if (p == null) { ScreenScaffold("", { nav.pop() }) {}; return }
+    val has = o != null
+
+    ScreenScaffold(if (has) p.name else stringResource(R.string.unknown_prize), onBack = { nav.pop() }, actions = {
+        if (has) {
+            IconButton({ if (o?.favorite == true) favDlg = true else scope.launch { ClawManiaApp.db.owned().setFavorite(id, true) } }) {
+                Icon(if (o?.favorite == true) Icons.Filled.Favorite else Icons.Filled.FavoriteBorder, stringResource(R.string.favorite), tint = if (o?.favorite == true) Color(0xFFFF4081) else MaterialTheme.colorScheme.onSurface)
+            }
+            IconButton({ ShareImage.sharePrize(ctx, p, (o?.shiny ?: 0) > 0) }) { Icon(Icons.Filled.Share, stringResource(R.string.share)) }
+        }
+    }) {
+        Column(Modifier.fillMaxSize().hintedScroll().padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+            // visor: arrastrar para girar, pellizcar para zoom
+            Box(
+                Modifier.fillMaxWidth().height(260.dp).clip(RoundedCornerShape(32.dp)).background(Brush.radialGradient(listOf(rarityColor(p.rarity).copy(alpha = 0.38f), MaterialTheme.colorScheme.surfaceContainerHigh), radius = 700f)).border(3.dp, rarityColor(p.rarity).copy(alpha = 0.6f), RoundedCornerShape(32.dp)).clipToBounds()
+                    .pointerInput(has) {
+                        detectTransformGestures { _, pan, z, _ ->
+                            yawT = (yawT + pan.x * 0.006f).coerceIn(-0.9f, 0.9f)
+                            tiltT = (tiltT + pan.y * 0.004f).coerceIn(-0.3f, 0.3f)
+                            zoom = (zoom * z).coerceIn(0.8f, 1.25f)
+                            touchAt = System.nanoTime()
+                        }
+                    }
+                    .pointerInput(has) {
+                        detectTapGestures(onTap = {
+                            if (has) {
+                                reactKind = (0..4).random()
+                                ClawManiaApp.audio.cry(p.id, p.size, p.rarity)
+                                scope.launch { react.snapTo(0f); react.animateTo(1f, androidx.compose.animation.core.tween(700, easing = androidx.compose.animation.core.LinearEasing)) }
+                            }
+                        })
+                    }
+                    .semantics { contentDescription = p.name },
+                contentAlignment = Alignment.Center,
+            ) {
+                Box(
+                    Modifier.graphicsLayer {
+                        val s = kotlin.math.sin(rt * 6.2832f * 2f) * fade
+                        when (reactKind) {
+                            0 -> translationY = -kotlin.math.abs(kotlin.math.sin(rt * 6.2832f)) * 70f * dens * fade                 // salto
+                            1 -> { scaleX = zoom * (1f + 0.2f * s); scaleY = zoom * (1f - 0.2f * s); return@graphicsLayer }          // aplastarse
+                            2 -> rotationZ = 16f * kotlin.math.sin(rt * 6.2832f * 3f) * fade                                          // bamboleo
+                            4 -> { translationX = 18f * dens * kotlin.math.sin(rt * 6.2832f * 5f) * fade; scaleX = zoom * (1f + 0.08f * kotlin.math.sin(rt * 3.1416f)); scaleY = scaleX; return@graphicsLayer } // tembleque
+                        }
+                        scaleX = zoom; scaleY = zoom
+                    },
+                ) {
+                    PrizeThumb(p, 220.dp, Modifier.sharedKey("prize-${p.id}"), shiny = (o?.shiny ?: 0) > 0, locked = !has, animated = true, yaw = yaw, tilt = tilt)
+                }
+                Text(stringResource(R.string.viewer_hint), Modifier.align(Alignment.BottomCenter).padding(8.dp), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
+            if (has) Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                androidx.compose.material3.FilledTonalButton({
+                    scope.launch {
+                        val ok = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) { ShareImage.saveToDownloads(ctx, ShareImage.prizeBitmap(ctx, p, (o?.shiny ?: 0) > 0), p.name) }
+                        Toaster.show(ctx.getString(if (ok) R.string.image_saved else R.string.image_error))
+                    }
+                }, Modifier.weight(1f)) {
+                    Icon(Icons.Filled.SaveAlt, null); Text(stringResource(R.string.save_image), Modifier.padding(start = 6.dp), maxLines = 1)
+                }
+                Button({ ShareImage.sharePrize(ctx, p, (o?.shiny ?: 0) > 0) }, Modifier.weight(1f)) {
+                    Icon(Icons.Filled.Share, null); Text(stringResource(R.string.share), Modifier.padding(start = 6.dp), maxLines = 1)
+                }
+            }
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
+                RarityBadge(p.rarity)
+                Text(collectionName(p.collection), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                if ((o?.shiny ?: 0) > 0) Text(stringResource(R.string.shiny), style = MaterialTheme.typography.labelLarge, color = Color(0xFFFFB300))
+            }
+            if (has) {
+                PanelCard {
+                    Text(p.desc.ifBlank { "-" })
+                    if (p.custom && p.message.isNotBlank()) Text("\"${p.message}\"", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.primary)
+                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        androidx.compose.material3.AssistChip({}, { Text("x${o?.count ?: 0}", maxLines = 1) })
+                        if (!p.custom) androidx.compose.material3.AssistChip({}, { Text("${Econ.sellValue[p.rarity.coerceIn(0, 4)]}", maxLines = 1) }, leadingIcon = { CoinIcon(16.dp) })
+                        androidx.compose.material3.AssistChip({}, { Text(DateFormat.getDateInstance(DateFormat.SHORT).format(Date(o?.firstAt ?: 0L)), maxLines = 1) })
+                    }
+                }
+                if (!p.custom && (o?.count ?: 0) > 1) {
+                    val maxSell = (o?.count ?: 1) - 1
+                    if (sellQty > maxSell) sellQty = maxSell
+                    PanelCard {
+                        Text(stringResource(R.string.sell_title), style = MaterialTheme.typography.titleSmall)
+                        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                            OutlinedButton({ if (sellQty > 1) sellQty-- }) { Text("-") }
+                            Text("$sellQty / $maxSell", style = MaterialTheme.typography.titleMedium)
+                            OutlinedButton({ if (sellQty < maxSell) sellQty++ }) { Text("+") }
+                            Button({ scope.launch { val g = repo.sellDuplicates(id, sellQty); if (g > 0) { ClawManiaApp.audio.sfx("coin"); Toaster.show(ctx.getString(R.string.sold_for, g)) } } }, Modifier.weight(1f)) {
+                                CoinIcon(16.dp); Text(" ${Econ.sellValue[p.rarity.coerceIn(0, 4)] * sellQty}", maxLines = 1)
+                            }
+                        }
+                    }
+                }
+                if (p.custom) OutlinedButton({ nav.push(Screen.PrizeCreator(p.id)) }) { Icon(Icons.Filled.Edit, null); Text(stringResource(R.string.edit), Modifier.padding(start = 6.dp)) }
+            } else {
+                PanelCard {
+                    Text(stringResource(R.string.detail_locked), color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    val where = Content.machines.filter { m -> p.collection in m.cols }
+                    if (where.isNotEmpty()) Text(stringResource(R.string.detail_where, where.joinToString(", ") { it.name }), style = MaterialTheme.typography.bodySmall)
+                }
+            }
+        }
+    }
+    if (favDlg) ConfirmDialog(stringResource(R.string.unfav_title), stringResource(R.string.unfav_body), stringResource(R.string.remove), { favDlg = false; scope.launch { ClawManiaApp.db.owned().setFavorite(id, false) } }, { favDlg = false })
+}
+
+private fun Modifier.androidxScale(z: Float): Modifier = this.graphicsLayer { scaleX = z; scaleY = z }

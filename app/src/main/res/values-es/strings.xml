@@ -1,0 +1,440 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Claw Mania</string>
+    <string name="tagline">La máquina de garra definitiva</string>
+    <string name="back">Atrás</string>
+    <string name="ok">Aceptar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="close">Cerrar</string>
+    <string name="save">Guardar</string>
+    <string name="saved">Guardado</string>
+    <string name="edit">Editar</string>
+    <string name="remove">Eliminar</string>
+    <string name="duplicate">Duplicar</string>
+    <string name="share">Compartir</string>
+    <string name="skip">Saltar</string>
+    <string name="got_it">Entendido</string>
+    <string name="continue_btn">Continuar</string>
+    <string name="resume">Seguir jugando</string>
+    <string name="name">Nombre</string>
+    <string name="untitled">Sin título</string>
+    <string name="search">Buscar</string>
+    <string name="sort">Ordenar</string>
+    <string name="locked">Bloqueado</string>
+    <string name="empty_generic">Todavía no hay nada por aquí.</string>
+
+    <!-- audio -->
+    <string name="audio_button">Audio</string>
+    <string name="audio_both">Música y sonidos</string>
+    <string name="audio_music">Solo música</string>
+    <string name="audio_sfx">Solo sonidos</string>
+    <string name="audio_off">Silencio</string>
+
+    <!-- salida -->
+    <string name="exit_title">Salir de Claw Mania</string>
+    <string name="exit_body">¿Seguro que quieres salir?</string>
+    <string name="exit_btn">Salir</string>
+
+    <!-- marca -->
+    <string name="made_with">Hecho con</string>
+    <string name="made_by">por</string>
+    <string name="about">Acerca de</string>
+    <string name="about_text">Una máquina de garra para jugar sin conexión, sin anuncios ni compras. Consigue premios, completa colecciones y crea tus propias máquinas.</string>
+    <string name="version_n">Versión %1$s</string>
+    <string name="contact">Contacto</string>
+    <string name="licenses">Licencias</string>
+    <string name="licenses_text">Claw Mania usa Android Jetpack (Compose, Room, DataStore, Lifecycle, Activity), Kotlin, kotlinx.serialization y kotlinx.coroutines, todos bajo licencia Apache 2.0. Todos los gráficos, sonidos y músicas se generan por código dentro de la app.</string>
+    <string name="privacy">Política de privacidad</string>
+    <string name="privacy_text">Claw Mania funciona sin conexión. No recopila ni envía datos personales, no tiene cuentas, anuncios ni compras. Tu progreso y tus fotos se guardan solo en tu dispositivo. Las fotos de los premios propios se copian al almacenamiento interno de la app y solo salen del móvil si tú exportas una copia de seguridad o compartes una imagen.</string>
+
+    <!-- recordatorio -->
+    <string name="reminder_channel">Recordatorio diario</string>
+    <string name="reminder_text">Tu bonus diario te espera. ¡Pasa a jugar un rato!</string>
+
+    <!-- inicio -->
+    <string name="play">Jugar</string>
+    <string name="collection">Colección</string>
+    <string name="showcase">Vitrina</string>
+    <string name="shop">Tienda</string>
+    <string name="missions">Misiones</string>
+    <string name="stats">Estadísticas</string>
+    <string name="custom_hub">Creaciones</string>
+    <string name="help">Ayuda</string>
+    <string name="settings">Ajustes</string>
+    <string name="level_n">Nivel %1$d</string>
+    <string name="streak_n">Racha: %1$d días</string>
+    <string name="season_event">Evento: %1$s</string>
+    <string name="season_halloween">Halloween</string>
+    <string name="season_xmas">Navidad</string>
+    <string name="season_valentine">San Valentín</string>
+    <string name="season_spring">Primavera</string>
+    <string name="season_summer">Verano</string>
+    <string name="daily_title">Bonus diario</string>
+    <string name="daily_hint">Toca para cobrar tus monedas de hoy</string>
+    <string name="daily_claimed">Has cobrado %1$d monedas. Racha de %2$d días.</string>
+    <string name="badge_claim">%1$d por cobrar</string>
+
+    <!-- seleccion -->
+    <string name="select_title">Elige tu máquina</string>
+    <string name="mode_classic">Clásico</string>
+    <string name="mode_time">Contrarreloj</string>
+    <string name="mode_challenge">Desafío</string>
+    <string name="mode_zen">Zen</string>
+    <string name="mode_classic_d">Intentos ilimitados, cada uno con su temporizador.</string>
+    <string name="mode_time_d">Consigue todo lo que puedas antes de que se acabe el tiempo total.</string>
+    <string name="mode_challenge_d">Solo 5 intentos: consigue al menos 3 premios para ganar un bonus.</string>
+    <string name="mode_zen_d">Sin temporizador ni presión. Para jugar tranquilo.</string>
+    <string name="claw_label">Garra</string>
+    <string name="claw_fingers">%1$d dedos</string>
+    <string name="claw_locked">Compra esta garra en la tienda</string>
+    <string name="odds">Probabilidades</string>
+    <string name="custom_tag">Propia</string>
+    <string name="machine_stats">Tiempo %1$d s  -  %2$d premios  -  %3$s</string>
+    <string name="diff_easy">Fácil</string>
+    <string name="diff_normal">Normal</string>
+    <string name="diff_hard">Difícil</string>
+    <string name="unlock">Desbloquear</string>
+    <string name="unlock_req">Requiere nivel %1$d</string>
+    <string name="unlocked_machine">%1$s desbloqueada</string>
+    <string name="cant_unlock">Te falta nivel o monedas</string>
+
+    <!-- juego -->
+    <string name="pause_title">Pausa</string>
+    <string name="pause_body">La partida está en pausa.</string>
+    <string name="leave_game">Salir de la partida</string>
+    <string name="leave_game_body">Se perderán los premios que aún no hayas visto. ¿Salir?</string>
+    <string name="drop">BAJAR</string>
+    <string name="reset_view">Reajustar vista</string>
+    <string name="camera_toggle">Cambiar cámara</string>
+    <string name="dir_up">Arriba</string>
+    <string name="dir_down">Abajo</string>
+    <string name="dir_left">Izquierda</string>
+    <string name="dir_right">Derecha</string>
+    <string name="hud_total">Tiempo total: %1$d s</string>
+    <string name="hud_attempts">Intentos: %1$d  -  Meta: %2$d  -  Premios: %3$d</string>
+    <string name="hud_wins">Premios: %1$d</string>
+    <string name="grip_label">Agarre</string>
+    <string name="grip_compassion">Bonus de compasión +%1$d%%</string>
+    <string name="power_time">Tiempo extra</string>
+    <string name="power_super">Súper agarre</string>
+    <string name="power_magnet">Imán</string>
+    <string name="power_shake">Sacudida</string>
+    <string name="power_time_d">Añade 10 segundos al intento actual.</string>
+    <string name="power_super_d">El próximo agarre es mucho más firme.</string>
+    <string name="power_magnet_d">El próximo agarre atrae el premio hacia la garra.</string>
+    <string name="power_shake_d">Sacude la máquina y mueve los premios.</string>
+    <string name="power_super_on">Súper agarre activo</string>
+    <string name="power_magnet_on">Imán activo</string>
+    <string name="tut_title">Tutorial %1$d/%2$d</string>
+    <string name="tut_0">Arrastra el joystick para mover la garra. El premio marcado es tu objetivo. Desliza sobre la máquina para girarla.</string>
+    <string name="tut_1">Mira el porcentaje de agarre: cuanto mejor alineada esté la garra, más probabilidad tendrás.</string>
+    <string name="tut_2">Cuando estés bien colocado, pulsa BAJAR.</string>
+    <string name="tut_3">La garra baja, cierra los dedos y sube. Espera a ver si lo lleva hasta el hueco.</string>
+    <string name="tut_4">Si falla, no pasa nada: cada fallo aumenta tu bonus de compasión. ¡Ya sabes jugar!</string>
+    <string name="cele_common">¡Premio!</string>
+    <string name="cele_rare">¡Premio raro!</string>
+    <string name="cele_epic">¡Premio épico!</string>
+    <string name="cele_legend">¡LEGENDARIO!</string>
+    <string name="cele_secret">¡PREMIO SECRETO!</string>
+    <string name="shiny">Brillante</string>
+    <string name="new_prize">Nuevo</string>
+    <string name="level_up">¡Subes al nivel %1$d!</string>
+
+    <!-- resultado -->
+    <string name="result_title">Resumen</string>
+    <string name="res_prizes">Premios</string>
+    <string name="res_attempts">Intentos</string>
+    <string name="res_coins">Monedas</string>
+    <string name="res_won">Premios conseguidos</string>
+    <string name="res_none">La garra volvió con las manos vacías.</string>
+    <string name="res_custom_note">Las máquinas propias no dan monedas ni experiencia.</string>
+    <string name="res_goal_ok">¡Meta cumplida! Bonus: +%1$d monedas</string>
+    <string name="res_goal_no">No has llegado a la meta de %1$d premios.</string>
+    <string name="go_home">Inicio</string>
+    <string name="play_again">Jugar otra vez</string>
+
+    <!-- rarezas -->
+    <string name="rarity_0">Común</string>
+    <string name="rarity_1">Raro</string>
+    <string name="rarity_2">Épico</string>
+    <string name="rarity_3">Legendario</string>
+    <string name="rarity_4">Secreto</string>
+
+    <!-- coleccion -->
+    <string name="coll_progress">%1$d / %2$d</string>
+    <string name="coll_empty">No hay premios con estos filtros.</string>
+    <string name="unknown_prize">\?\?\?</string>
+    <string name="custom_prizes">Premios propios</string>
+    <string name="f_all">Todas</string>
+    <string name="f_owned">Conseguidos</string>
+    <string name="f_fav">Favoritos</string>
+    <string name="sort_default">Por colección</string>
+    <string name="sort_name">Por nombre</string>
+    <string name="sort_rarity">Por rareza</string>
+    <string name="sort_recent">Más recientes</string>
+    <string name="fusion">Fusión</string>
+    <string name="fusion_info">Fusiona %1$d premios repetidos de una rareza para conseguir uno de la rareza siguiente.</string>
+    <string name="fuse">Fusionar</string>
+    <string name="fusion_done">¡Fusión completada!</string>
+    <string name="fusion_fail">No se ha podido fusionar</string>
+    <string name="favorite">Favorito</string>
+    <string name="viewer_hint">Toca para que te salude. Arrastra para girar un poco.</string>
+    <string name="detail_first">Conseguido el %1$s</string>
+    <string name="detail_count">Tienes %1$d (%2$d brillantes)</string>
+    <string name="detail_value">Valor de venta: %1$d monedas</string>
+    <string name="detail_locked">Todavía no has conseguido este premio.</string>
+    <string name="detail_where">Puede salir en: %1$s</string>
+    <string name="sell_title">Vender repetidos</string>
+    <string name="sold_for">Vendido por %1$d monedas</string>
+    <string name="unfav_title">Quitar de favoritos</string>
+    <string name="unfav_body">¿Quieres quitar este premio de tus favoritos?</string>
+
+    <!-- vitrina -->
+    <string name="showcase_style">Estilo</string>
+    <string name="showcase_bg">Fondo</string>
+    <string name="showcase_shelf">Estante</string>
+    <string name="showcase_pick">Elige un premio</string>
+    <string name="showcase_none">Aún no tienes premios para exponer.</string>
+    <string name="showcase_empty">Hueco vacío</string>
+    <string name="showcase_share_title">Mi vitrina</string>
+    <string name="bg_0">Pastel</string>
+    <string name="bg_1">Noche</string>
+    <string name="bg_2">Océano</string>
+    <string name="bg_3">Atardecer</string>
+    <string name="bg_4">Bosque</string>
+    <string name="bg_5">Galaxia</string>
+    <string name="shelf_0">Madera</string>
+    <string name="shelf_1">Cristal</string>
+    <string name="shelf_2">Neón</string>
+    <string name="shelf_3">Metal</string>
+
+    <!-- tienda -->
+    <string name="shop_powers">Poderes</string>
+    <string name="shop_claws">Garras y mejoras</string>
+    <string name="owned">Comprada</string>
+    <string name="owned_n">Tienes: %1$d</string>
+    <string name="maxed">Máx.</string>
+    <string name="not_enough_coins">No tienes monedas suficientes</string>
+    <string name="claw2_d">Dos dedos: más precisa, pero agarra con menos superficie.</string>
+    <string name="claw3_d">Tres dedos: la garra equilibrada de siempre.</string>
+    <string name="claw4_d">Cuatro dedos: agarre más seguro con premios grandes.</string>
+    <string name="up_str">Fuerza</string>
+    <string name="up_spd">Velocidad</string>
+    <string name="up_prec">Precisión</string>
+
+    <!-- misiones -->
+    <string name="tab_missions">Misiones</string>
+    <string name="tab_achievements">Logros</string>
+    <string name="daily">Diarias</string>
+    <string name="weekly">Semanales</string>
+    <string name="claimed">Cobrado</string>
+    <string name="reward_coins">+%1$d monedas</string>
+    <string name="mis_win">Gana %1$d premios</string>
+    <string name="mis_play">Juega %1$d intentos</string>
+    <string name="mis_rare">Gana %1$d premios raros o mejores</string>
+    <string name="mis_epic">Gana %1$d premios épicos o mejores</string>
+    <string name="mis_power">Usa %1$d poderes</string>
+    <string name="mis_coins">Gana %1$d monedas</string>
+    <string name="mis_shiny">Consigue %1$d premio brillante</string>
+    <string name="ach_wins">Gana %1$d premios en total</string>
+    <string name="ach_plays">Juega %1$d intentos en total</string>
+    <string name="ach_rareplus">Consigue %1$d premios raros o mejores</string>
+    <string name="ach_epicplus">Consigue %1$d premios épicos o mejores</string>
+    <string name="ach_legend">Consigue %1$d premios legendarios o secretos</string>
+    <string name="ach_secret">Consigue %1$d premios secretos</string>
+    <string name="ach_shiny">Consigue %1$d premios brillantes</string>
+    <string name="ach_unique">Reúne %1$d premios distintos</string>
+    <string name="ach_colcomplete">Completa %1$d colecciones</string>
+    <string name="ach_level">Alcanza el nivel %1$d</string>
+    <string name="ach_streak">Consigue una racha de %1$d días</string>
+    <string name="ach_fused">Realiza %1$d fusiones</string>
+    <string name="ach_sold">Vende %1$d premios repetidos</string>
+    <string name="ach_earned">Gana %1$d monedas en total</string>
+    <string name="ach_machines">Desbloquea %1$d máquinas</string>
+    <string name="ach_power">Usa %1$d poderes en total</string>
+
+    <!-- estadisticas -->
+    <string name="st_plays">Intentos jugados</string>
+    <string name="st_wins">Premios ganados</string>
+    <string name="st_rate">Tasa de acierto</string>
+    <string name="st_level">Nivel</string>
+    <string name="st_earned">Monedas ganadas</string>
+    <string name="st_unique">Premios distintos</string>
+    <string name="st_shiny">Brillantes</string>
+    <string name="st_streak">Mejor racha</string>
+    <string name="st_fused">Fusiones</string>
+    <string name="st_sold">Vendidos</string>
+    <string name="st_history">Últimos premios</string>
+
+    <!-- creaciones -->
+    <string name="custom_machines">Máquinas propias</string>
+    <string name="new_machine">Nueva máquina</string>
+    <string name="new_prize_btn">Nuevo premio con foto</string>
+    <string name="confirm_delete_x">¿Eliminar «%1$s»? No se puede deshacer.</string>
+    <string name="ed_cab">Color de la carcasa</string>
+    <string name="ed_lights">Color de las luces</string>
+    <string name="ed_bg">Fondo</string>
+    <string name="ed_music">Música</string>
+    <string name="ed_tempo">Tempo: %1$d</string>
+    <string name="ed_difficulty">Agarre: %1$d%%</string>
+    <string name="ed_strength">Fuerza de la garra: %1$d%%</string>
+    <string name="ed_time">Tiempo por intento: %1$d s</string>
+    <string name="ed_count">Cantidad de premios: %1$d</string>
+    <string name="ed_prizes">Premios de la máquina</string>
+    <string name="ed_prizes_hint">Toca un premio para añadirlo; vuelve a tocar para subir la cantidad (hasta 6) y otra vez para quitarlo. Sin elegir ninguno, se usarán premios variados.</string>
+    <string name="ed_size">Tamaño: %1$d%%</string>
+    <string name="ed_weight">Peso: %1$d%%</string>
+    <string name="pick_photo">Elegir foto</string>
+    <string name="crop_hint">Arrastra y pellizca para encuadrar la foto</string>
+    <string name="photo_error">No se ha podido abrir la foto</string>
+    <string name="photo_required">Elige una foto primero</string>
+    <string name="gift_message">Mensaje de regalo (opcional)</string>
+    <string name="shape_label">Forma</string>
+    <string name="shape_plush">Peluche</string>
+    <string name="shape_cushion">Cojín</string>
+    <string name="shape_ball">Bola</string>
+    <string name="shape_capsule">Cápsula</string>
+    <string name="shape_card">Carta</string>
+    <string name="frame_label">Marco</string>
+    <string name="frame_none">Sin marco</string>
+
+    <!-- ajustes -->
+    <string name="set_general">General</string>
+    <string name="set_language">Idioma</string>
+    <string name="lang_system">Sistema</string>
+    <string name="set_theme">Tema</string>
+    <string name="theme_system">Sistema</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="set_dynamic">Color dinámico</string>
+    <string name="set_dynamic_h">Usa los colores de tu fondo de pantalla</string>
+    <string name="set_arcade">Color arcade</string>
+    <string name="set_audio">Audio y vibración</string>
+    <string name="set_audio_mode">Modo de audio</string>
+    <string name="set_music_vol">Volumen de la música</string>
+    <string name="set_sfx_vol">Volumen de los sonidos</string>
+    <string name="set_vibration">Vibración</string>
+    <string name="set_haptic">Intensidad de la vibración</string>
+    <string name="set_controls">Controles</string>
+    <string name="ctl_joystick">Joystick</string>
+    <string name="ctl_buttons">Botones</string>
+    <string name="set_sensitivity">Sensibilidad</string>
+    <string name="set_left">Modo zurdo</string>
+    <string name="set_graphics">Gráficos</string>
+    <string name="q_low">Baja</string>
+    <string name="q_mid">Media</string>
+    <string name="q_high">Alta</string>
+    <string name="set_fps">Límite de fps</string>
+    <string name="fps_max">Máx.</string>
+    <string name="set_battery">Ahorro de batería</string>
+    <string name="set_battery_h">Limita a 30 fps</string>
+    <string name="set_access">Accesibilidad</string>
+    <string name="set_colorblind">Modo daltónico</string>
+    <string name="set_colorblind_h">Paleta de rarezas apta para daltonismo; los iconos de rareza siempre se muestran</string>
+    <string name="set_reduce">Reducir movimiento</string>
+    <string name="set_reduce_h">Sin sacudidas ni confeti, transiciones más suaves</string>
+    <string name="set_font">Tamaño del texto</string>
+    <string name="set_hint_scroll">Indicar que se puede desplazar</string>
+    <string name="set_reminder">Recordatorio</string>
+    <string name="set_reminder_on">Recordatorio diario</string>
+    <string name="set_reminder_h">Un aviso al día para cobrar tu bonus</string>
+    <string name="set_reminder_hour">Hora del aviso</string>
+    <string name="set_data">Datos</string>
+    <string name="backup_export">Exportar copia de seguridad</string>
+    <string name="backup_import">Importar copia de seguridad</string>
+    <string name="backup_import_body">Se sustituirá todo tu progreso actual por el de la copia. ¿Continuar?</string>
+    <string name="backup_ok">Copia guardada</string>
+    <string name="backup_restored">Copia restaurada</string>
+    <string name="backup_fail">No se ha podido completar la operación</string>
+    <string name="repeat_tutorial">Repetir el tutorial</string>
+    <string name="reset_progress">Reiniciar progreso</string>
+    <string name="reset_body1">Se borrarán tus premios, monedas, nivel y creaciones.</string>
+    <string name="reset_title2">¿Seguro del todo?</string>
+    <string name="reset_body2">Esta acción no se puede deshacer. Exporta antes una copia si quieres conservarla.</string>
+    <string name="reset_confirm">Borrar todo</string>
+    <string name="reset_done">Progreso reiniciado</string>
+
+    <!-- ayuda -->
+    <string name="help_h1">Cómo se juega</string>
+    <string name="help_b1">Mueve la garra con el joystick (o los botones) hasta colocarla sobre un premio y pulsa BAJAR. La garra desciende, cierra los dedos, sube y se dirige al hueco de salida.</string>
+    <string name="help_h2">Probabilidades justas</string>
+    <string name="help_b2">El porcentaje de agarre que ves sobre la máquina es el real: depende de lo centrada que esté la garra, de la fuerza y del peso del premio. Las probabilidades de cada rareza de cada máquina también se muestran al elegirla.</string>
+    <string name="help_h3">Bonus de compasión</string>
+    <string name="help_b3">Si fallas varios intentos seguidos, la máquina te ayuda con un bonus de agarre que se ve en pantalla. Se reinicia cuando consigues un premio.</string>
+    <string name="help_h4">Poderes</string>
+    <string name="help_b4">Tiempo extra, súper agarre, imán y sacudida. Los compras con monedas en la tienda y los usas durante la partida cuando la garra está libre.</string>
+    <string name="help_h5">Garras y mejoras</string>
+    <string name="help_b5">Hay garras de 2, 3 y 4 dedos, y cada una se mejora en fuerza, velocidad y precisión hasta el nivel 5.</string>
+    <string name="help_h6">Colección y fusión</string>
+    <string name="help_b6">Cada premio nuevo se añade al álbum. Los repetidos se pueden vender o fusionar: 5 de una rareza dan uno de la siguiente. Los premios brillantes son raros y siempre se muestran con destellos.</string>
+    <string name="help_h7">Creaciones propias</string>
+    <string name="help_b7">Diseña tus máquinas (colores, música, dificultad, premios) y crea premios con tus fotos: elige una foto, encuádrala, ponle forma, marco y un mensaje de regalo. Las máquinas propias no dan monedas ni experiencia.</string>
+    <string name="help_h8">Modos de juego</string>
+    <string name="help_b8">Clásico, Contrarreloj, Desafío de 5 intentos y Zen sin temporizador. Desliza sobre la máquina para girar la cámara; doble toque para recentrarla.</string>
+    <string name="save_image">Guardar imagen</string>
+    <string name="image_saved">Imagen guardada</string>
+    <string name="image_error">No se ha podido guardar la imagen</string>
+    <string name="menu">Menú</string>
+    <string name="cheat_title">Modo trampa</string>
+    <string name="cheat_pw_title">Clave</string>
+    <string name="cheat_wrong">Clave incorrecta</string>
+    <string name="cheat_money">Dinero infinito</string>
+    <string name="cheat_unlock">Desbloquear todo (máquinas, garras y premios)</string>
+    <string name="cheat_upgrades">Mejoras de garra al máximo</string>
+    <string name="cheat_powers">Poderes x99</string>
+    <string name="cheat_level">Subir a nivel 50</string>
+    <string name="cheat_restore">Volver al estado anterior</string>
+    <string name="cheat_restored">Estado anterior restaurado</string>
+    <string name="cheat_done">Hecho</string>
+    <string name="cheat_fail">No se pudo completar</string>
+    <string name="cheat_snap_yes">Hay una copia del estado anterior guardada: puedes volver a ella cuando quieras.</string>
+    <string name="cheat_snap_no">Al aplicar el primer cambio se guarda una copia automática de tu estado actual.</string>
+    <string name="shuffle">Mezclar premios</string>
+    <string name="shuffle_ask">¿Mezclar y colocar premios al azar de esta máquina? Se pierde la disposición actual.</string>
+    <string name="cheat_grab">Conseguir todo (agarre siempre)</string>
+    <string name="claim_all">Recoger todos (%1$d)</string>
+    <string name="set_bg">Fondo animado</string>
+    <string name="bg_fixed">Fijo</string>
+    <string name="bg_rotate">Rotar</string>
+    <string name="bg_random">Azar</string>
+    <string-array name="bg_names">
+        <item>Luces</item>
+        <item>Estrellas</item>
+        <item>Olas</item>
+        <item>Confeti</item>
+        <item>Aurora</item>
+        <item>Retro</item>
+        <item>Caramelo</item>
+    </string-array>
+    <string name="res_hero_win">¡Buen trabajo!</string>
+    <string name="res_hero_none">Esta vez no</string>
+    <string name="res_none_hint">Inténtalo de nuevo: fíjate en la barra de agarre y baja en el momento justo.</string>
+    <string name="pick_color">Elige un color</string>
+    <string name="shape_heart">Corazón</string>
+    <string name="shape_star">Estrella</string>
+    <string name="shape_hex">Hexágono</string>
+    <string name="prizes_catalog">Premios del catálogo</string>
+    <string name="unsaved_title">Cambios sin guardar</string>
+    <string name="unsaved_body">Si sales ahora perderás los cambios.</string>
+    <string name="discard">Descartar</string>
+    <string name="imported_n">Importado: %1$d máquinas, %2$d premios</string>
+    <string name="import_invalid">No es un archivo .claw válido</string>
+    <string name="import_claw">Importar</string>
+    <string name="export_all">Exportar todo</string>
+    <string name="import_exists_title">Ya existe</string>
+    <string name="import_exists_body">Esto ya está en este dispositivo: %1$s. ¿Reemplazar o conservar ambos?</string>
+    <string name="import_replace">Reemplazar</string>
+    <string name="import_keep">Conservar ambos</string>
+    <string name="showcase_clear">Vaciar vitrina</string>
+    <string name="showcase_clear_ask">¿Quitar todos los premios de la vitrina? Tu colección no se ve afectada.</string>
+    <string name="custom_stats">%1$d premios - %2$d s</string>
+    <string name="import_contents">Este archivo contiene %1$d máquinas y %2$d premios:</string>
+    <string name="loading_moment">Un momento...</string>
+    <string name="preview">Vista previa</string>
+    <string name="ed_audio_pick">Elegir un audio del dispositivo</string>
+    <string name="ed_audio_hint">Si eliges un archivo sustituye a la música generada de esta máquina. Los ajustes de abajo se usan si no hay archivo.</string>
+    <string name="audio_error">No se pudo usar ese audio (máx. 40 MB)</string>
+    <string name="ed_audio_bundled">Elegir de los audios incluidos (%1$d)</string>
+    <string name="ed_audio_bundled_title">Audios incluidos</string>
+    <string name="next_song">Siguiente canción</string>
+</resources>

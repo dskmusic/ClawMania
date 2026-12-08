@@ -1,0 +1,341 @@
+[
+ {
+  "id": "m_plush",
+  "name_es": "Parque Peluche",
+  "name_en": "Plush Park",
+  "desc_es": "La maquina clasica: peluches y mascotas, perfecta para aprender.",
+  "desc_en": "The classic machine: plushies and pets, perfect for learning.",
+  "cols": [
+   "plush",
+   "pets"
+  ],
+  "rw": [
+   58,
+   28,
+   10,
+   3,
+   1
+  ],
+  "count": 30,
+  "w": 100,
+  "d": 80,
+  "h": 88,
+  "hole": 0.26,
+  "grav": 1.0,
+  "fric": 1.0,
+  "bounce": 0.25,
+  "grip": 1.0,
+  "time": 25,
+  "comp": 4,
+  "level": 1,
+  "cost": 0,
+  "coinMul": 1.0,
+  "cab": "#E91E63",
+  "neon": "#FF80AB",
+  "bg": "#2A1033",
+  "music": {
+   "tempo": 112,
+   "root": 60,
+   "scale": "major",
+   "seed": 3,
+   "wave": "square"
+  }
+ },
+ {
+  "id": "m_orbit",
+  "name_es": "Arcade Orbital",
+  "name_en": "Orbit Arcade",
+  "desc_es": "Gravedad ligera: los premios flotan y rebotan por el espacio.",
+  "desc_en": "Low gravity: prizes float and bounce through space.",
+  "cols": [
+   "space",
+   "robots"
+  ],
+  "rw": [
+   52,
+   30,
+   12,
+   5,
+   1
+  ],
+  "count": 30,
+  "w": 104,
+  "d": 84,
+  "h": 90,
+  "hole": 0.25,
+  "grav": 0.55,
+  "fric": 0.8,
+  "bounce": 0.5,
+  "grip": 0.95,
+  "time": 22,
+  "comp": 4,
+  "level": 3,
+  "cost": 300,
+  "coinMul": 1.2,
+  "cab": "#3F51B5",
+  "neon": "#00E5FF",
+  "bg": "#0B1030",
+  "music": {
+   "tempo": 124,
+   "root": 57,
+   "scale": "minor",
+   "seed": 11,
+   "wave": "saw"
+  }
+ },
+ {
+  "id": "m_coral",
+  "name_es": "Cabaña Coral",
+  "name_en": "Coral Cabin",
+  "desc_es": "Fondo marino resbaladizo: cuesta agarrar, pero el premio es mejor.",
+  "desc_en": "Slippery sea floor: hard to grip, but the prizes are better.",
+  "cols": [
+   "ocean",
+   "kawaii"
+  ],
+  "rw": [
+   50,
+   30,
+   14,
+   5,
+   1
+  ],
+  "count": 32,
+  "w": 100,
+  "d": 84,
+  "h": 88,
+  "hole": 0.26,
+  "grav": 0.8,
+  "fric": 0.55,
+  "bounce": 0.3,
+  "grip": 0.9,
+  "time": 24,
+  "comp": 3,
+  "level": 5,
+  "cost": 600,
+  "coinMul": 1.3,
+  "cab": "#00ACC1",
+  "neon": "#84FFFF",
+  "bg": "#04243A",
+  "music": {
+   "tempo": 96,
+   "root": 62,
+   "scale": "pentatonic",
+   "seed": 21,
+   "wave": "triangle"
+  }
+ },
+ {
+  "id": "m_kitchen",
+  "name_es": "Cocina Kawaii",
+  "name_en": "Kawaii Kitchen",
+  "desc_es": "Dulces, comida y premios de fiesta. Premios muy blanditos.",
+  "desc_en": "Sweets, food, and party prizes. Very squishy prizes.",
+  "cols": [
+   "kawaii",
+   "festive"
+  ],
+  "rw": [
+   50,
+   30,
+   14,
+   5,
+   1
+  ],
+  "count": 34,
+  "w": 108,
+  "d": 84,
+  "h": 88,
+  "hole": 0.24,
+  "grav": 1.0,
+  "fric": 1.2,
+  "bounce": 0.15,
+  "grip": 1.05,
+  "time": 24,
+  "comp": 4,
+  "level": 7,
+  "cost": 900,
+  "coinMul": 1.3,
+  "cab": "#FF7043",
+  "neon": "#FFD180",
+  "bg": "#33180F",
+  "music": {
+   "tempo": 128,
+   "root": 65,
+   "scale": "major",
+   "seed": 33,
+   "wave": "square"
+  }
+ },
+ {
+  "id": "m_dino",
+  "name_es": "Dino Carrera",
+  "name_en": "Dino Dash",
+  "desc_es": "Premios pesados y gordotes: necesitas una garra con fuerza.",
+  "desc_en": "Heavy, chunky prizes: you need a strong claw.",
+  "cols": [
+   "dino",
+   "fantasy"
+  ],
+  "rw": [
+   48,
+   30,
+   15,
+   6,
+   1
+  ],
+  "count": 28,
+  "w": 108,
+  "d": 88,
+  "h": 92,
+  "hole": 0.24,
+  "grav": 1.2,
+  "fric": 1.1,
+  "bounce": 0.2,
+  "grip": 0.85,
+  "time": 22,
+  "comp": 3,
+  "level": 9,
+  "cost": 1300,
+  "coinMul": 1.5,
+  "cab": "#689F38",
+  "neon": "#CCFF90",
+  "bg": "#142509",
+  "music": {
+   "tempo": 104,
+   "root": 55,
+   "scale": "minor",
+   "seed": 45,
+   "wave": "pulse"
+  }
+ },
+ {
+  "id": "m_synth",
+  "name_es": "Estudio Sinte",
+  "name_en": "Synth Studio",
+  "desc_es": "Musica electronica y retro 8 bits. Ritmo rapido, tiempo justo.",
+  "desc_en": "Electronic music and retro 8-bit. Fast beat, tight time.",
+  "cols": [
+   "music",
+   "retro"
+  ],
+  "rw": [
+   46,
+   30,
+   16,
+   7,
+   1
+  ],
+  "count": 32,
+  "w": 104,
+  "d": 84,
+  "h": 90,
+  "hole": 0.24,
+  "grav": 1.0,
+  "fric": 0.9,
+  "bounce": 0.35,
+  "grip": 0.9,
+  "time": 18,
+  "comp": 3,
+  "level": 12,
+  "cost": 1800,
+  "coinMul": 1.6,
+  "cab": "#9C27B0",
+  "neon": "#EA80FC",
+  "bg": "#1A0A2E",
+  "music": {
+   "tempo": 138,
+   "root": 60,
+   "scale": "dorian",
+   "seed": 57,
+   "wave": "saw"
+  }
+ },
+ {
+  "id": "m_garage",
+  "name_es": "Garaje Turbo",
+  "name_en": "Turbo Garage",
+  "desc_es": "Vehiculos y robots. Suelo pulido: todo se desliza.",
+  "desc_en": "Vehicles and robots. Polished floor: everything slides.",
+  "cols": [
+   "vehicles",
+   "robots"
+  ],
+  "rw": [
+   44,
+   30,
+   17,
+   8,
+   1
+  ],
+  "count": 32,
+  "w": 110,
+  "d": 88,
+  "h": 90,
+  "hole": 0.23,
+  "grav": 1.1,
+  "fric": 0.5,
+  "bounce": 0.3,
+  "grip": 0.85,
+  "time": 20,
+  "comp": 3,
+  "level": 15,
+  "cost": 2500,
+  "coinMul": 1.8,
+  "cab": "#F44336",
+  "neon": "#FFAB91",
+  "bg": "#2A0E0E",
+  "music": {
+   "tempo": 142,
+   "root": 52,
+   "scale": "minor",
+   "seed": 69,
+   "wave": "pulse"
+  }
+ },
+ {
+  "id": "m_vault",
+  "name_es": "Cámara Mítica",
+  "name_en": "Mythic Vault",
+  "desc_es": "La maquina final: mas legendarios, hueco pequeno y mucha paciencia.",
+  "desc_en": "The final machine: more legendaries, a small hole, and lots of patience.",
+  "cols": [
+   "fantasy",
+   "space",
+   "dino",
+   "plush",
+   "ocean"
+  ],
+  "rw": [
+   30,
+   30,
+   24,
+   14,
+   2
+  ],
+  "count": 34,
+  "w": 112,
+  "d": 90,
+  "h": 94,
+  "hole": 0.2,
+  "grav": 1.0,
+  "fric": 0.9,
+  "bounce": 0.3,
+  "grip": 0.8,
+  "time": 20,
+  "comp": 3,
+  "level": 20,
+  "cost": 4000,
+  "coinMul": 2.2,
+  "cab": "#FFB300",
+  "neon": "#FFE57F",
+  "bg": "#2B2008",
+  "music": {
+   "tempo": 90,
+   "root": 57,
+   "scale": "harmonic",
+   "seed": 81,
+   "wave": "triangle"
+  }
+ }
+]
