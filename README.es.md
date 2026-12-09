@@ -4,7 +4,7 @@
 
 ### La máquina de garra definitiva, en tu bolsillo.
 
-**300 premios, 8 máquinas, 4 modos de juego, poderes, misiones y tus propias creaciones.**
+**500 premios, 13 máquinas, 4 modos de juego, poderes, misiones y tus propias creaciones.**
 **Sin conexión. Sin anuncios. Sin compras. Sin cuentas.**
 
 
@@ -53,7 +53,7 @@ Todos los gráficos, sonidos y música se **generan por código**, así que el p
 ## 📊 Claw Mania en números
 | 🧸 Premios | 📚 Colecciones | 🎰 Máquinas | 🕹️ Modos de juego | ⚡ Poderes | 🦾 Tipos de garra |
 |:-:|:-:|:-:|:-:|:-:|:-:|
-| **300** | **12** | **8** | **4** | **4** | **3** |
+| **500** | **20** | **13** | **4** | **4** | **3** |
 
 Además: 5 rarezas (común, raro, épico, legendario, secreto) con variantes brillantes, misiones diarias y semanales, logros y eventos de temporada.
 
@@ -61,9 +61,9 @@ Además: 5 rarezas (común, raro, épico, legendario, secreto) con variantes bri
 | | |
 |---|---|
 | **🕹️ Modos de juego** | **Clásico** (intentos ilimitados, cada uno con su temporizador), **Contrarreloj**, **Desafío** (5 intentos, gana 3 para un bonus) y **Zen** (sin temporizador). |
-| **🎰 Máquinas** | 8 máquinas, cada una con sus premios, dificultad, música y física (desde la clásica Plush Park hasta la Orbit Arcade, de baja gravedad). Probabilidades por rareza visibles antes de jugar. |
+| **🎰 Máquinas** | 13 máquinas, cada una con sus premios, dificultad, música y física (desde la clásica Plush Park hasta la Orbit Arcade, de baja gravedad). Probabilidades por rareza visibles antes de jugar. |
 | **🦾 Garras y poderes** | Garras de 2, 3 o 4 dedos, mejorables en fuerza, velocidad y precisión hasta el nivel 5. Poderes: Tiempo extra, Súper agarre, Imán y Sacudida. |
-| **🧸 Colección** | Álbum con 300 premios, variantes brillantes, favoritos, orden y filtros. Vende repetidos o fusiona 5 de una rareza para obtener 1 de la siguiente. |
+| **🧸 Colección** | Álbum con 500 premios, variantes brillantes, favoritos, orden y filtros. Vende repetidos o fusiona 5 de una rareza para obtener 1 de la siguiente. |
 | **🏆 Progreso** | Niveles y experiencia, bonus diario y rachas, misiones diarias y semanales, logros, estadísticas y vitrina. |
 | **🎨 Creaciones** | Diseña tus propias máquinas (colores, música, dificultad, premios) y crea premios con tus fotos. Compártelos como archivos `.claw`. |
 | **🎉 Eventos** | Eventos de temporada: Halloween, Navidad, San Valentín, Primavera y Verano. |

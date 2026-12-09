@@ -20,6 +20,7 @@ import kotlin.math.abs
 import kotlin.math.cos
 import kotlin.math.max
 import kotlin.math.min
+import kotlin.math.pow
 import kotlin.math.sin
 
 private const val SHELL = 8f   // grosor de postes y vigas
@@ -146,12 +147,12 @@ private fun DrawScope.line3(cam: Cam, a: Triple<Float, Float, Float>, b: Triple<
     drawLine(color, Offset(ax, ay), Offset(cam.out[0], cam.out[1]), w, cap)
 }
 
-private fun DrawScope.floorCircle(cam: Cam, x: Float, z: Float, r: Float, color: Color, stroke: Boolean = false, sw: Float = 2f) {
+private fun DrawScope.floorCircle(cam: Cam, x: Float, z: Float, r: Float, color: Color, stroke: Boolean = false, sw: Float = 2f, y: Float = 0.2f) {
     val path = Path()
     val n = 24
     for (i in 0..n) {
         val a = i * 2f * PI.toFloat() / n
-        cam.project(x + cos(a) * r, 0.2f, z + sin(a) * r)
+        cam.project(x + cos(a) * r, y, z + sin(a) * r)
         if (i == 0) path.moveTo(cam.out[0], cam.out[1]) else path.lineTo(cam.out[0], cam.out[1])
     }
     path.close()
@@ -187,8 +188,20 @@ private fun DrawScope.bar3(cam: Cam, a: Triple<Float, Float, Float>, b: Triple<F
     line3(cam, a, b, Color(0xFFFFFFFF).copy(alpha = 0.5f), w * 0.2f)
 }
 
+/** Poligono (elipse o estrella) en un plano de pared: ax=2 -> plano XY a z=f; ax=0 -> plano ZY a x=f. */
+private fun DrawScope.shape3(cam: Cam, ax: Int, u: Float, v: Float, f: Float, ru: Float, rv: Float, color: Color, star: Boolean = false, stroke: Color? = null) {
+    val n = if (star) 10 else 16
+    val pts = (0 until n).map { k ->
+        val a = k * 2f * PI.toFloat() / n - PI.toFloat() / 2f
+        val m = if (star && k % 2 == 1) 0.45f else 1f
+        val pu = u + cos(a) * ru * m; val pv = v + sin(a) * rv * m
+        if (ax == 2) P(pu, pv, f) else P(f, pv, pu)
+    }
+    quad(cam, pts, color, stroke, 1.2f)
+}
+
 /** Dibuja toda la maquina: cabina con volumen, suelo, premios, garra metalica, guia de profundidad y cristal. */
-fun DrawScope.drawMachine(eng: Engine, cam: Cam, o: SceneOpts) {
+fun DrawScope.drawMachine(eng: Engine, cam: Cam, o: SceneOpts, plainBg: Boolean = false) {
     val m = eng.machine
     val W = eng.W; val D = eng.D; val H = eng.H
     val neon = parseColor(m.neon)
@@ -197,9 +210,15 @@ fun DrawScope.drawMachine(eng: Engine, cam: Cam, o: SceneOpts) {
     cam.setup(size.width, size.height)
 
     // sala oscura con foco
-    drawRect(Brush.verticalGradient(listOf(bg.dk(0.55f), bg.dk(0.82f))))
-    drawRect(Brush.radialGradient(listOf(neon.copy(alpha = 0.18f), Color.Transparent), Offset(size.width / 2f, size.height * 0.45f), size.maxDimension * 0.7f))
+    if (!plainBg) {   // plainBg: captura para guardar, sobre fondo negro liso
+        drawRect(Brush.verticalGradient(listOf(bg.dk(0.55f), bg.dk(0.82f))))
+        drawRect(Brush.radialGradient(listOf(neon.copy(alpha = 0.18f), Color.Transparent), Offset(size.width / 2f, size.height * 0.45f), size.maxDimension * 0.7f))
+    }
 
+    // reflejo de neon en el suelo bajo la maquina (mas vivo al soltar premio)
+    val floorGlow = if (eng.phase == Phase.RELEASE) 1.8f else 1f
+    for ((ex, al) in listOf(22f to 0.04f, 12f to 0.05f, 5f to 0.06f))
+        quad(cam, listOf(P(-SHELL - ex, -BASE, -SHELL - ex), P(W + SHELL + ex, -BASE, -SHELL - ex), P(W + SHELL + ex, -BASE, D + SHELL + ex), P(-SHELL - ex, -BASE, D + SHELL + ex)), neon.copy(alpha = al * floorGlow))
     // base de la cabina (con cubierta); el suelo del interior se dibuja encima
     val baseCol = cab.dk(0.2f)
     box3(cam, -SHELL, -BASE, -SHELL, W + SHELL, 0f, D + SHELL, baseCol)
@@ -210,15 +229,79 @@ fun DrawScope.drawMachine(eng: Engine, cam: Cam, o: SceneOpts) {
         quad(cam, listOf(P(3f, -BASE + 5f, zf), P(hwc - 2f, -BASE + 5f, zf), P(hwc - 2f, -6f, zf), P(3f, -6f, zf)), Color(0xFF07040C), neon.copy(alpha = 0.9f), 2.5f)
         // ranura de monedas
         quad(cam, listOf(P(W * 0.66f, -BASE * 0.62f, zf), P(W * 0.66f + 12f, -BASE * 0.62f, zf), P(W * 0.66f + 12f, -BASE * 0.5f, zf), P(W * 0.66f, -BASE * 0.5f, zf)), Color(0xFF07040C), Color(0xFFFFD54F), 1.8f)
-        // botones y palanca decorativos
-        for ((i, bx) in listOf(W * 0.38f, W * 0.48f).withIndex()) {
-            cam.project(bx, -BASE * 0.55f, zf)
-            val r = 4.6f * cam.out[2]
-            val c = Offset(cam.out[0], cam.out[1])
-            drawCircle(Color.Black.copy(alpha = 0.5f), r * 1.25f, c)
-            drawCircle(Brush.radialGradient(listOf((if (i == 0) Color(0xFFFF8A80) else neon.lt(0.4f)), (if (i == 0) Color(0xFFD50000) else neon.dk(0.2f))), c - Offset(r * 0.3f, r * 0.3f), r * 1.4f), r, c)
+        // placa metalica de mandos con tornillos, y rejilla de ventilacion
+        quad(cam, listOf(P(W * 0.34f, -BASE * 0.78f, zf), P(W * 0.52f, -BASE * 0.78f, zf), P(W * 0.52f, -BASE * 0.32f, zf), P(W * 0.34f, -BASE * 0.32f, zf)), Color(0xFF2A2230), Color(0xFF90A4AE).copy(alpha = 0.7f), 1.6f)
+        for (sx in listOf(W * 0.35f, W * 0.51f)) for (sy in listOf(-BASE * 0.73f, -BASE * 0.37f)) {
+            cam.project(sx, sy, zf); drawCircle(Color(0xFFB0BEC5), 1.1f * cam.out[2], Offset(cam.out[0], cam.out[1]))
         }
-        line3(cam, P(2f, -3f, zf), P(W - 2f, -3f, zf), neon.copy(alpha = 0.8f), 2.5f)
+        for (n in 0..4) line3(cam, P(W * 0.80f, -BASE * (0.8f - n * 0.1f), zf), P(W * 0.94f, -BASE * (0.8f - n * 0.1f), zf), Color(0xFF07040C), 2.2f)
+        // botones decorativos: empotrados en la cara (elipses proyectadas), se encienden segun la fase y al azar
+        for ((i, bx) in listOf(W * 0.395f, W * 0.465f).withIndex()) {
+            val by = -BASE * 0.55f
+            fun ring(r: Float, z: Float) = Path().apply {
+                for (k in 0..20) {
+                    val a = k * 2f * PI.toFloat() / 20
+                    cam.project(bx + cos(a) * r, by + sin(a) * r, z)
+                    if (k == 0) moveTo(cam.out[0], cam.out[1]) else lineTo(cam.out[0], cam.out[1])
+                }
+                close()
+            }
+            val t = o.time
+            val flick = sin(t * (1.3f + i * 0.9f) + i * 2.1f) * sin(t * 0.7f + i * 1.7f) > 0.5f   // parpadeo aleatorio ponytail: pseudo-azar, sin RNG
+            val lit = if (o.reduceMotion) i == 0 else when (eng.phase) {
+                Phase.DESCEND, Phase.CLOSE, Phase.ASCEND, Phase.RETURN -> i == 0 || flick
+                Phase.RELEASE, Phase.WAIT -> i == 1 || flick
+                Phase.OVER -> ((t * 4f).toInt() + i) % 2 == 0
+                else -> flick
+            }
+            val base = if (i == 0) Color(0xFFFF5252) else neon.lt(0.35f)
+            if (lit) drawPath(ring(4f, zf), base.copy(alpha = 0.22f))        // halo
+            drawPath(ring(3.1f, zf), Color(0xFF07040C))                       // hueco
+            drawPath(ring(3.1f, zf), Color.Black.copy(alpha = 0.6f), style = Stroke(2f))
+            val face = ring(2.4f, zf - 1f)                                   // boton hundido
+            drawPath(face, if (lit) base.lt(0.25f) else base.dk(0.6f))
+            drawPath(face, base.dk(0.7f), style = Stroke(1.4f))
+        }
+        // remaches tenues en el borde inferior
+        var rx = 8f
+        while (rx < W - 4f) { cam.project(rx, -BASE + 3.2f, zf); drawCircle(Color.White.copy(alpha = 0.16f), 0.8f * cam.out[2], Offset(cam.out[0], cam.out[1])); rx += 14f }
+        // ficha y luz de "insert coin" junto a la ranura
+        cam.project(W * 0.66f - 6f, -BASE * 0.56f, zf)
+        drawCircle(Color(0xFFFFD54F).copy(alpha = 0.7f), 2.4f * cam.out[2], Offset(cam.out[0], cam.out[1]), style = Stroke(1f))
+        cam.project(W * 0.66f + 18f, -BASE * 0.56f, zf)
+        val coinLit = !o.reduceMotion && eng.phase == Phase.IDLE && sin(o.time * 3f) > 0f
+        drawCircle(if (coinLit) Color(0xFFFFD54F) else Color(0xFF4E3B10), 1.3f * cam.out[2], Offset(cam.out[0], cam.out[1]))
+        // tubo de neon: late mas rapido mientras la garra trabaja
+        val pulse = if (o.reduceMotion) 0.8f else 0.65f + 0.3f * sin(o.time * (if (eng.phase == Phase.IDLE) 2f else 5f))
+        line3(cam, P(2f, -3f, zf), P(W - 2f, -3f, zf), neon.copy(alpha = 0.18f * pulse), 6f)
+        line3(cam, P(2f, -3f, zf), P(W - 2f, -3f, zf), neon.copy(alpha = pulse), 2.5f)
+        line3(cam, P(2f, -BASE + 2f, zf), P(W - 2f, -BASE + 2f, zf), neon.copy(alpha = 0.3f * pulse), 1.6f)
+        // pantalla LED: barra de tiempo restante (sin limite: ciclo continuo)
+        quad(cam, listOf(P(W * 0.58f, -BASE * 0.92f, zf), P(W * 0.76f, -BASE * 0.92f, zf), P(W * 0.76f, -BASE * 0.74f, zf), P(W * 0.58f, -BASE * 0.74f, zf)), Color(0xFF05100A), Color(0xFF455A64), 1.2f)
+        val frac = if (eng.timeLimit > 0f) (eng.timeLeft / eng.timeLimit).coerceIn(0f, 1f) else (o.time * 0.5f) % 1f
+        for (k in 0 until 8) {
+            val on = (k + 1) / 8f <= frac + 0.001f
+            val x0 = W * (0.59f + k * 0.0205f)
+            quad(cam, listOf(P(x0, -BASE * 0.88f, zf), P(x0 + W * 0.014f, -BASE * 0.88f, zf), P(x0 + W * 0.014f, -BASE * 0.78f, zf), P(x0, -BASE * 0.78f, zf)),
+                if (on) (if (k < 2) Color(0xFFFF5252) else if (k < 4) Color(0xFFFFD54F) else Color(0xFF69F0AE)) else Color(0xFF0E2217))
+        }
+        // bandeja de premios: se ilumina por dentro al soltar y deja ver la trampilla inclinada
+        if (eng.phase == Phase.RELEASE && !o.reduceMotion) quad(cam, listOf(P(3f, -BASE + 5f, zf), P(hwc - 2f, -BASE + 5f, zf), P(hwc - 2f, -6f, zf), P(3f, -6f, zf)), neon.copy(alpha = 0.25f))
+        line3(cam, P(5f, -9f, zf), P(hwc - 4f, -13f, zf), Color(0xFF90A4AE).copy(alpha = 0.5f), 1.6f)
+    }
+    // laterales de la base: pegatinas de estrella y cerradura con llave
+    for (sd in listOf(-1f, 1f)) {
+        val x = if (sd < 0f) -SHELL else W + SHELL
+        if (!cam.facing(sd, 0f, 0f, x, -BASE / 2f, D / 2f)) continue
+        var rz = 8f
+        while (rz < D) { cam.project(x, -BASE + 3.2f, rz); drawCircle(Color.White.copy(alpha = 0.16f), 0.8f * cam.out[2], Offset(cam.out[0], cam.out[1])); rz += 14f }
+        shape3(cam, 0, D * 0.3f, -BASE * 0.5f, x, 5f, 5f, neon.copy(alpha = 0.85f), star = true, stroke = neon.lt(0.5f))
+        line3(cam, P(x, -BASE * 0.3f, D * 0.5f), P(x, -BASE * 0.3f, D * 0.9f), neon.copy(alpha = 0.5f), 1.6f)
+        line3(cam, P(x, -BASE * 0.7f, D * 0.5f), P(x, -BASE * 0.7f, D * 0.9f), neon.copy(alpha = 0.5f), 1.6f)
+        if (sd > 0f) {
+            shape3(cam, 0, D * 0.75f, -BASE * 0.5f, x, 3.2f, 3.2f, Color(0xFF90A4AE), stroke = Color(0xFF37474F))
+            line3(cam, P(x, -BASE * 0.5f - 1.6f, D * 0.75f), P(x, -BASE * 0.5f + 1.6f, D * 0.75f), Color(0xFF07040C), 1.4f)
+        }
     }
 
     // paredes lejanas
@@ -268,8 +351,6 @@ fun DrawScope.drawMachine(eng: Engine, cam: Cam, o: SceneOpts) {
     // hueco de premios con borde luminoso
     val hw = eng.hw; val hd = eng.hd
     // hueco hundido: pared trasera e izquierda interiores (poca profundidad para no salirse de la boca) y boca oscura
-    quad(cam, listOf(P(0f, 0f, D - hd), P(hw, 0f, D - hd), P(hw, -5f, D - hd), P(0f, -5f, D - hd)), Color(0xFF0A0614))
-    quad(cam, listOf(P(0f, 0f, D - hd), P(0f, 0f, D), P(0f, -5f, D), P(0f, -5f, D - hd)), Color(0xFF130B22))
     quad(cam, listOf(P(0f, 0.1f, D - hd), P(hw, 0.1f, D - hd), P(hw, 0.1f, D), P(0f, 0.1f, D)), Color(0xFF05030A))
     // reborde bajo en la parte trasera y derecha (es la barrera que impide que entren premios rodando), con filo luminoso
     box3(cam, 0f, 0f, D - hd - 1.6f, hw + 1.6f, eng.hr * 0.55f, D - hd, cab.lt(0.08f))
@@ -309,9 +390,12 @@ fun DrawScope.drawMachine(eng: Engine, cam: Cam, o: SceneOpts) {
     cam.project(hx, 0f, hz)
     val gl = Offset(cam.out[0], cam.out[1]); val glr = 70f * cam.out[2]
     drawCircle(Brush.radialGradient(listOf(Color.White.copy(alpha = 0.14f), Color.Transparent), gl, glr), glr, gl)
-    floorCircle(cam, hx, hz, reach * 1.05f, shadow.copy(alpha = 0.3f))
-    floorCircle(cam, hx, hz, reach * 1.05f, neon.copy(alpha = 0.9f), true, 2.5f)
-    floorCircle(cam, hx, hz, 2.5f, neon.copy(alpha = 0.95f))
+    // el circulo objetivo no se dibuja cuando la garra esta sobre el cajon de soltar premios (no hay nada que agarrar ahi)
+    if (!(hx < eng.hw && hz > eng.D - eng.hd)) {
+        floorCircle(cam, hx, hz, reach * 1.05f, shadow.copy(alpha = 0.3f))
+        floorCircle(cam, hx, hz, reach * 1.05f, neon.copy(alpha = 0.9f), true, 2.5f)
+        floorCircle(cam, hx, hz, 2.5f, neon.copy(alpha = 0.95f))
+    }
     cam.project(hx, hy - 14f, hz); val gx0 = cam.out[0]; val gy0 = cam.out[1]
     cam.project(hx, 0.3f, hz)
     if (eng.phase == Phase.IDLE || eng.phase == Phase.DESCEND) {
@@ -336,7 +420,7 @@ fun DrawScope.drawMachine(eng: Engine, cam: Cam, o: SceneOpts) {
     }
     val dHead = cam.depth(hx, hy, hz)
     items += Item(dHead - 12f) { drawClawBack(eng, cam, neon, cab) }
-    items += Item(dHead + 12f) { drawClawFront(eng, cam, neon, cab) }
+    items += Item(dHead + 12f) { drawClawFront(eng, cam, neon) }
     items.sortBy { it.depth }
     for (it in items) it.draw()
 
@@ -361,10 +445,12 @@ fun DrawScope.drawMachine(eng: Engine, cam: Cam, o: SceneOpts) {
             val t = i / n.toFloat()
             val bx = if (b.nz != 0f) b.x0 + 6f + (b.x1 - b.x0 - 12f) * t else fx
             val bz = if (b.nx != 0f) b.z0 + 3f + (b.z1 - b.z0 - 6f) * t else fz
-            val on = if (o.reduceMotion) true else ((i + (o.time * 3f).toInt()) % 2 == 0)
+            val party = !o.reduceMotion && (eng.phase == Phase.RELEASE || eng.phase == Phase.OVER)   // barrido de luz al ganar / fin
+            val hot = party && abs(i - (o.time * 14f) % (n + 8f)) < 1.6f
+            val on = hot || (if (o.reduceMotion) true else ((i + (o.time * 3f).toInt()) % 2 == 0))
             cam.project(bx, H + HEAD / 2f, bz)
             val c = Offset(cam.out[0], cam.out[1]); val r = 3.4f * cam.out[2].coerceAtLeast(0.6f)
-            if (on) drawCircle(neon.copy(alpha = 0.18f), r * 1.7f, c)
+            if (on) drawCircle(neon.copy(alpha = if (hot) 0.32f else 0.18f), r * (if (hot) 2.1f else 1.7f), c)
             drawCircle(if (on) neon.lt(0.6f) else neon.dk(0.55f), r, c)
         }
     }
@@ -373,17 +459,15 @@ fun DrawScope.drawMachine(eng: Engine, cam: Cam, o: SceneOpts) {
     cam.project(0f, H, D); val tl = Offset(cam.out[0], cam.out[1])
     cam.project(W, 0f, D); val br = Offset(cam.out[0], cam.out[1])
     quad(cam, listOf(P(0f, 0f, D), P(W, 0f, D), P(W, H, D), P(0f, H, D)), glass, null, 1f,
-        Brush.linearGradient(listOf(Color.White.copy(alpha = 0.11f), neon.copy(alpha = 0.03f), Color.White.copy(alpha = 0.05f)), tl, br))
-    quad(cam, listOf(P(0f, 0f, D), P(W * 0.22f, 0f, D), P(W * 0.52f, H, D), P(W * 0.3f, H, D)), Color.White.copy(alpha = 0.06f))
-    quad(cam, listOf(P(W * 0.34f, 0f, D), P(W * 0.4f, 0f, D), P(W * 0.7f, H, D), P(W * 0.64f, H, D)), Color.White.copy(alpha = 0.04f))
+        Brush.linearGradient(listOf(Color.White.copy(alpha = 0.05f), neon.copy(alpha = 0.02f), Color.White.copy(alpha = 0.03f)), tl, br))
+    quad(cam, listOf(P(0f, 0f, D), P(W * 0.22f, 0f, D), P(W * 0.52f, H, D), P(W * 0.3f, H, D)), Color.White.copy(alpha = 0.03f))
+    quad(cam, listOf(P(W * 0.34f, 0f, D), P(W * 0.4f, 0f, D), P(W * 0.7f, H, D), P(W * 0.64f, H, D)), Color.White.copy(alpha = 0.02f))
 }
 
 private fun DrawScope.drawClawBack(eng: Engine, cam: Cam, neon: Color, cab: Color) {
     val N = eng.N
     val H = eng.H
-    // carro sobre el puente
-    box3(cam, eng.cx - 9f, H - 6f, eng.cz - 9f, eng.cx + 9f, H + 1f, eng.cz + 9f, Color(0xFF90A4AE))
-    // cable
+    // cable (se dibuja antes que el carro: arranca dentro de el y asoma por debajo, nunca por delante)
     val path = Path()
     for (i in 0 until N) {
         cam.project(eng.px[i], eng.py[i], eng.pz[i])
@@ -391,11 +475,16 @@ private fun DrawScope.drawClawBack(eng: Engine, cam: Cam, neon: Color, cab: Colo
     }
     cam.project(eng.headX, eng.headY, eng.headZ)
     val s = cam.out[2]
+    val hubX = cam.out[0]; val hubY = cam.out[1]   // guardar ya: box3 reproyecta y machaca cam.out
     drawPath(path, Color(0xFF263238), style = Stroke(max(3f, 2.8f * s), cap = StrokeCap.Round))
     drawPath(path, Color(0xFFB0BEC5), style = Stroke(max(1.6f, 1.4f * s), cap = StrokeCap.Round))
+    // carro sobre el puente
+    box3(cam, eng.cx - 9f, H - 6f, eng.cz - 9f, eng.cx + 9f, H + 1f, eng.cz + 9f, Color(0xFF90A4AE))
+    // dedos de atras y de los lados: antes que el cabezal, que tapa sus bisagras (salen de debajo, nunca por encima del mecanismo)
+    for (i in (0 until eng.claw.fingers).filter { !fingerIsFront(eng, cam, it) }.sortedBy { fingerDepth(eng, cam, it) }) drawFinger(eng, cam, i, neon)
     // cabezal como el del logo: cuerpo de acero con collar y franja de neon, bisagras con perno y varilla inferior
-    val hubC = Offset(cam.out[0], cam.out[1] + 3f * s)
-    val w = 9.5f * s; val h = 11f * s
+    val hubC = Offset(hubX, hubY + 3f * s)
+    val w = 11.4f * s; val h = 13.2f * s   // cabezal ~20 % mas grande
     val dark = Color(0xFF1A1033)
     drawRect(Brush.horizontalGradient(listOf(Color(0xFF455A64), Color(0xFFB0BEC5), Color(0xFF37474F)), hubC.x - 1.4f * s, hubC.x + 1.4f * s), Offset(hubC.x - 1.4f * s, hubC.y + h / 2f - 1f * s), Size(2.8f * s, 5f * s))
     drawRoundRect(
@@ -410,46 +499,95 @@ private fun DrawScope.drawClawBack(eng: Engine, cam: Cam, neon: Color, cab: Colo
         drawCircle(dark, 2f * s, Offset(bx, hubC.y + 1.8f * s))
         drawCircle(Color(0xFFECEFF1), 1.1f * s, Offset(bx, hubC.y + 1.8f * s))
     }
-    // dedos traseros
-    for (i in 0 until eng.claw.fingers) if (fingerIsBack(eng, cam, i)) drawFinger(eng, cam, i, neon)
-}
-
-private fun DrawScope.drawClawFront(eng: Engine, cam: Cam, neon: Color, cab: Color) {
-    for (i in 0 until eng.claw.fingers) if (!fingerIsBack(eng, cam, i)) drawFinger(eng, cam, i, neon)
 }
 
 private fun fingerAngle(eng: Engine, i: Int): Float {
     val n = eng.claw.fingers
-    return i * 2f * PI.toFloat() / n + (if (n == 2) 0f else PI.toFloat() / n)
+    // vista de frente: 2 = uno a cada lado; 3 = uno al centro (hacia la camara) y uno a cada lado por detras; 4 = una por esquina
+    return i * 2f * PI.toFloat() / n + when (n) { 2 -> 0f; 3 -> PI.toFloat() / 2f; else -> PI.toFloat() / n }
 }
 
-/** Un dedo esta "detras" si su punta queda mas lejos de la camara que el eje del cabezal. */
-private fun fingerIsBack(eng: Engine, cam: Cam, i: Int): Boolean {
+/** Dedos que miran claramente a la camara (no los de perfil): van por delante del cabezal. */
+private fun DrawScope.drawClawFront(eng: Engine, cam: Cam, neon: Color) {
+    for (i in (0 until eng.claw.fingers).filter { fingerIsFront(eng, cam, it) }.sortedBy { fingerDepth(eng, cam, it) }) drawFinger(eng, cam, i, neon)
+}
+
+private fun fingerIsFront(eng: Engine, cam: Cam, i: Int): Boolean {
     val a = fingerAngle(eng, i)
     val tipY = eng.headY - eng.fl
-    val d1 = cam.depth(eng.headX + cos(a) * 10f, tipY, eng.headZ + sin(a) * 10f)
-    val d0 = cam.depth(eng.headX, tipY, eng.headZ)
-    return d1 < d0 - 0.5f
+    return fingerDepth(eng, cam, i) - cam.depth(eng.headX, tipY, eng.headZ) > 4f   // >4 de 10 hacia la camara; de perfil (~0) no cuenta
 }
 
-/** Dedo como el del logo: trazo grueso de acero con contorno oscuro (hombro, codo hacia fuera, bajada y gancho hacia dentro). */
+/** Profundidad de la punta de un dedo (mayor = mas cerca de la camara), para ordenar los dedos entre si. */
+private fun fingerDepth(eng: Engine, cam: Cam, i: Int): Float {
+    val a = fingerAngle(eng, i)
+    return cam.depth(eng.headX + cos(a) * 10f, eng.headY - eng.fl, eng.headZ + sin(a) * 10f)
+}
+
+/**
+ * Dedo curvo y conico: la curva (hombro, codo hacia fuera, bajada y gancho hacia dentro) se suaviza en el plano radial,
+ * se proyecta punto a punto y se rellena como una pieza que se afina hacia la punta, con degradado, brillo, contorno
+ * oscuro y una pinza de goma del color neon de la maquina.
+ */
 private fun DrawScope.drawFinger(eng: Engine, cam: Cam, i: Int, neon: Color) {
     val a = fingerAngle(eng, i)
     val ca = cos(a); val sa = sin(a)
-    val rad = (eng.claw.reach + (2.5f - eng.claw.reach) * eng.closeAmt) * 0.8f   // el dibujo es algo mas pequeno que la zona de agarre
+    val close = eng.closeAmt
+    val rad = (eng.claw.reach + (2.5f - eng.claw.reach) * close) * 0.92f   // algo menor que la zona de agarre real
     val hx = eng.headX; val hy = eng.headY; val hz = eng.headZ
-    val tipY = hy - eng.fl * (0.7f + 0.25f * eng.closeAmt)
-    fun pr(r: Float, y: Float): Offset { cam.project(hx + ca * r, y, hz + sa * r); return Offset(cam.out[0], cam.out[1]) }
-    val j = pr(5f, hy - 0.5f)
-    val s = cam.out[2]
-    val el = pr(rad + 3.2f, hy - eng.fl * 0.45f)
-    val tp = pr(rad - 1f, tipY)
-    val hk = pr(rad - 3.6f, tipY + 1.2f)
+    val tipY = hy - eng.fl * (0.8f + 0.25f * close)
+    // curva de control en (radio, altura), suavizada con Chaikin
+    val r = rad * 0.8f   // el dedo se dibuja mas recogido que la zona de agarre: cuelga en vez de abrirse en horizontal
+    var c = listOf(6f to hy - 4.4f, (r * 0.62f + 3.2f) to hy - eng.fl * 0.22f, (r + 1.8f) to hy - eng.fl * 0.55f, (r * 0.94f) to tipY + 1.6f, (r * 0.72f) to tipY - 0.2f)
+    repeat(3) {
+        val n = ArrayList<Pair<Float, Float>>(c.size * 2)
+        n += c.first()
+        for (k in 0 until c.size - 1) {
+            val p = c[k]; val q = c[k + 1]
+            n += (0.75f * p.first + 0.25f * q.first) to (0.75f * p.second + 0.25f * q.second)
+            n += (0.25f * p.first + 0.75f * q.first) to (0.25f * p.second + 0.75f * q.second)
+        }
+        n += c.last()
+        c = n
+    }
+    val m = c.size
+    val xs = FloatArray(m); val ys = FloatArray(m); val ss = FloatArray(m)
+    for (k in 0 until m) {
+        cam.project(hx + ca * c[k].first, c[k].second, hz + sa * c[k].first)
+        xs[k] = cam.out[0]; ys[k] = cam.out[1]; ss[k] = cam.out[2]
+    }
+    val s = ss[0]
+    val left = ArrayList<Offset>(m); val right = ArrayList<Offset>(m); val hl = ArrayList<Offset>(m)
+    // el brillo va por el lado del dedo que mira a la luz (izquierda): se decide con la normal del punto medio
+    val mk = m / 2
+    val side = if (-(ys[min(mk + 1, m - 1)] - ys[mk - 1]) < 0f) 1f else -1f
+    for (k in 0 until m) {
+        val t = k / (m - 1).toFloat()
+        val px = xs[min(k + 1, m - 1)] - xs[max(k - 1, 0)]; val py = ys[min(k + 1, m - 1)] - ys[max(k - 1, 0)]
+        val len = max(0.001f, kotlin.math.sqrt(px * px + py * py))
+        val nx = -py / len; val ny = px / len
+        val hw = (2.3f - 1.9f * t.pow(1.4f)) * ss[k]             // medio ancho: grueso en el hombro, acaba en punta
+        left += Offset(xs[k] + nx * hw, ys[k] + ny * hw)
+        right += Offset(xs[k] - nx * hw, ys[k] - ny * hw)
+        if (t < 0.78f) hl += Offset(xs[k] + side * nx * hw * 0.45f, ys[k] + side * ny * hw * 0.45f)
+    }
     val steel = lerp(Color(0xFF78909C), Color(0xFFD5DEE3), 0.5f + 0.5f * cos(a - 2.18f))
-    val path = Path().apply { moveTo(j.x, j.y); lineTo(el.x, el.y); lineTo(tp.x, tp.y); lineTo(hk.x, hk.y) }
-    drawPath(path, Color(0xFF1A1033), style = Stroke(4.4f * s, cap = StrokeCap.Round, join = StrokeJoin.Round))
-    drawPath(path, steel, style = Stroke(2.8f * s, cap = StrokeCap.Round, join = StrokeJoin.Round))
-    withTransform({ translate(-0.7f * s, -0.7f * s) }) { drawPath(path, Color.White.copy(alpha = 0.45f), style = Stroke(0.8f * s, cap = StrokeCap.Round, join = StrokeJoin.Round)) }
-    drawCircle(Color(0xFF1A1033), 1.9f * s, el)
-    drawCircle(Color(0xFFECEFF1), 1.1f * s, el)
+    val dark = Color(0xFF1A1033)
+    val body = Path().apply {
+        moveTo(left[0].x, left[0].y)
+        for (k in 1 until m) lineTo(left[k].x, left[k].y)
+        for (k in m - 1 downTo 0) lineTo(right[k].x, right[k].y)
+        close()
+    }
+    val x0 = xs.min(); val x1 = xs.max()
+    val grad = Brush.horizontalGradient(listOf(steel.lt(0.35f), steel, steel.dk(0.35f)), x0 - 3f * s, x1 + 3f * s)
+    drawPath(body, grad)
+    drawPath(body, dark, style = Stroke(1.1f * s, join = StrokeJoin.Round))
+    if (hl.size > 1) {
+        val hp = Path().apply { moveTo(hl[0].x, hl[0].y); for (k in 1 until hl.size) lineTo(hl[k].x, hl[k].y) }
+        drawPath(hp, Color.White.copy(alpha = 0.55f), style = Stroke(0.9f * s, cap = StrokeCap.Round, join = StrokeJoin.Round))
+    }
+    // perno discreto de la bisagra (acero oscuro)
+    drawCircle(dark, 1.6f * s, Offset(xs[0], ys[0]))
+    drawCircle(Color(0xFF78909C), 1.0f * s, Offset(xs[0], ys[0]))
 }

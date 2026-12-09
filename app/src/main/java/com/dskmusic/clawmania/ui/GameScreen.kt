@@ -1,6 +1,17 @@
 package com.dskmusic.clawmania.ui
 
+import android.Manifest
+import android.content.pm.PackageManager
+import android.os.Build
+import android.widget.Toast
 import androidx.activity.compose.BackHandler
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.core.content.ContextCompat
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.spring
@@ -36,6 +47,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.ArrowDropDown
 import androidx.compose.material.icons.filled.CameraAlt
 import androidx.compose.material.icons.filled.CenterFocusStrong
+import androidx.compose.material.icons.filled.Share
 import androidx.compose.material.icons.filled.Shuffle
 import androidx.compose.material.icons.filled.Pause
 import androidx.compose.material.icons.filled.Timer
@@ -139,6 +151,28 @@ fun GameScreen(nav: Nav, vm: GameViewModel) {
     val particles = remember { Particles() }
     val rng = remember { Random(7) }
     val cam = remember(eng) { eng?.let { Cam(it.W, it.D, it.H) } }
+    // guardar la vista actual de la maquina (fondo negro + atribucion) en Descargas
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+    fun shot(share: Boolean) {
+        val e = eng; val c = cam
+        if (e == null || c == null || cvSize.width <= 0) return
+        Toast.makeText(context, R.string.saving_image, Toast.LENGTH_SHORT).show()
+        c.yaw = yaw; c.pitch = pitch
+        val bmp = renderMachineShot(e, c, SceneOpts(s.quality > 0, reduce, s.colorblind, time), cvSize.width, cvSize.height)
+        scope.launch(Dispatchers.IO) {
+            if (share) {
+                val title = context.getString(R.string.share)
+                withContext(Dispatchers.Main) { if (!shareImage(context, bmp, title)) Toast.makeText(context, R.string.image_error, Toast.LENGTH_SHORT).show() }
+            } else {
+                val ok = saveToDownloads(context, bmp)
+                withContext(Dispatchers.Main) { Toast.makeText(context, if (ok) R.string.image_saved else R.string.image_error, Toast.LENGTH_SHORT).show() }
+            }
+        }
+    }
+    val storagePerm = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
+        if (granted) shot(false) else Toast.makeText(context, R.string.image_error, Toast.LENGTH_SHORT).show()
+    }
     val machineColors = remember(vm.machine) { vm.machine?.let { listOf(parseColor(it.neon), Color.White, parseColor(it.cab), Color(0xFFFFEB3B)) } ?: listOf(Color.White) }
 
     val jx = remember { mutableFloatStateOf(0f) }
@@ -146,7 +180,7 @@ fun GameScreen(nav: Nav, vm: GameViewModel) {
     fun pushInput() {
         val c = kotlin.math.cos(yaw); val sn = kotlin.math.sin(yaw)
         val x = jx.floatValue; val y = jy.floatValue
-        vm.setInput(x * c - y * sn, x * sn + y * c)
+        vm.setInput(x * c - y * sn, x * sn + y * c)   // el joystick es relativo a la pantalla
     }
 
     // Bucle del juego sincronizado con la pantalla (con limite de fps opcional)
@@ -192,7 +226,7 @@ fun GameScreen(nav: Nav, vm: GameViewModel) {
             // ---------------- maquina
             Box(
                 Modifier.weight(1.9f).fillMaxWidth().clipToBounds().onSizeChanged { cvSize = it }
-                    .pointerInput(Unit) { detectDragGestures { _, d -> yawT = (yawT + d.x * 0.0028f).coerceIn(-1.0f, 1.0f); pitchT = (pitchT - d.y * 0.0015f).coerceIn(0.12f, 0.6f) } }
+                    .pointerInput(Unit) { detectDragGestures { _, d -> yawT = (yawT + d.x * 0.0028f).coerceIn(-1.5708f, 1.5708f); pitchT = (pitchT + d.y * 0.0015f).coerceIn(0.12f, 0.6f) } }
                     .pointerInput(Unit) { detectTapGestures(onDoubleTap = { yawT = 0f; pitchT = DEF_PITCH }) },
             ) {
                 Canvas(Modifier.fillMaxSize()) {
@@ -215,12 +249,23 @@ fun GameScreen(nav: Nav, vm: GameViewModel) {
                 IconButton({ yawT = 0f; pitchT = DEF_PITCH }, Modifier.align(Alignment.TopEnd).padding(4.dp)) {
                     Icon(Icons.Filled.CenterFocusStrong, stringResource(R.string.reset_view), tint = Color.White.copy(alpha = 0.75f))
                 }
+                // guardar la imagen de la maquina en Descargas
+                IconButton({
+                    if (Build.VERSION.SDK_INT < 29 && ContextCompat.checkSelfPermission(context, Manifest.permission.WRITE_EXTERNAL_STORAGE) != PackageManager.PERMISSION_GRANTED) storagePerm.launch(Manifest.permission.WRITE_EXTERNAL_STORAGE)
+                    else shot(false)
+                }, Modifier.align(Alignment.BottomEnd).padding(4.dp)) {
+                    Icon(Icons.Filled.CameraAlt, stringResource(R.string.save_image), tint = Color.White.copy(alpha = 0.75f))
+                }
+                // compartir la imagen de la maquina (esquina inferior izquierda)
+                IconButton({ shot(true) }, Modifier.align(Alignment.BottomStart).padding(4.dp)) {
+                    Icon(Icons.Filled.Share, stringResource(R.string.share), tint = Color.White.copy(alpha = 0.75f))
+                }
                 // mezclar los premios al azar (con confirmacion)
                 IconButton({ if (vm.hud.phase == Phase.IDLE) shuffleDlg = true }, Modifier.align(Alignment.TopStart).padding(4.dp)) {
                     Icon(Icons.Filled.Shuffle, stringResource(R.string.shuffle), tint = Color.White.copy(alpha = 0.75f))
                 }
                 // indicador de agarre
-                GripBar(vm, Modifier.align(Alignment.BottomCenter).padding(bottom = 8.dp))
+                GripBar(vm, Modifier.align(Alignment.TopCenter).padding(top = 6.dp))
             }
             // ---------------- controles
             Controls(vm, jx.floatValue, jy.floatValue, onJoy = { x, y -> jx.floatValue = x; jy.floatValue = y; pushInput() })
@@ -290,11 +335,11 @@ private fun GripBar(vm: GameViewModel, modifier: Modifier) {
     val col = when { pct >= 66 -> Color(0xFF66BB6A); pct >= 36 -> Color(0xFFFFB74D); else -> Color(0xFFEF5350) }
     // indicador minimo: punto de color y porcentaje pequeno, sin barra ni caja grande
     Row(
-        modifier.clip(RoundedCornerShape(50)).background(Color.Black.copy(alpha = 0.32f)).padding(horizontal = 10.dp, vertical = 3.dp).semantics { contentDescription = "$pct%" },
+        modifier.clip(RoundedCornerShape(50)).background(Color.Black.copy(alpha = 0.2f)).padding(horizontal = 8.dp, vertical = 1.dp).semantics { contentDescription = "$pct%" },
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp),
     ) {
         Box(Modifier.size(7.dp).clip(CircleShape).background(col))
-        Text("$pct%", color = Color.White.copy(alpha = 0.8f), fontSize = 12.sp, fontWeight = FontWeight.Medium)
+        Text("$pct%", color = Color.White.copy(alpha = 0.6f), fontSize = 10.sp, fontWeight = FontWeight.Medium)
         if (h.compassion > 0f) Text("+${(h.compassion * 100).roundToInt()}%", color = Color(0xFF80DEEA), fontSize = 11.sp)
         if (h.superArmed || h.magnetArmed) Box(Modifier.size(7.dp).clip(CircleShape).background(Color(0xFFFFEB3B)))
     }

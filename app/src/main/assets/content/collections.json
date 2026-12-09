@@ -70,5 +70,53 @@
   "name_es": "Festivos",
   "name_en": "Festive",
   "color": "#FF6E40"
+ },
+ {
+  "id": "sweets",
+  "name_es": "Dulces",
+  "name_en": "Sweets",
+  "color": "#FF80AB"
+ },
+ {
+  "id": "farm",
+  "name_es": "Granja",
+  "name_en": "Farm",
+  "color": "#D7A86E"
+ },
+ {
+  "id": "safari",
+  "name_es": "Safari",
+  "name_en": "Safari",
+  "color": "#FFCA28"
+ },
+ {
+  "id": "bugs",
+  "name_es": "Bichitos",
+  "name_en": "Critters",
+  "color": "#9CCC65"
+ },
+ {
+  "id": "sports",
+  "name_es": "Deportes",
+  "name_en": "Sports",
+  "color": "#42A5F5"
+ },
+ {
+  "id": "monsters",
+  "name_es": "Monstruitos",
+  "name_en": "Little monsters",
+  "color": "#7E57C2"
+ },
+ {
+  "id": "garden",
+  "name_es": "Jardín y frutas",
+  "name_en": "Garden and fruit",
+  "color": "#66BB6A"
+ },
+ {
+  "id": "tech",
+  "name_es": "Gadgets",
+  "name_en": "Gadgets",
+  "color": "#26C6DA"
  }
 ]

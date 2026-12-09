@@ -54,14 +54,14 @@ object Ach {
         "legend" to listOf(1, 3, 10),
         "secret" to listOf(1, 3, 6),
         "shiny" to listOf(1, 5, 20),
-        "unique" to listOf(10, 40, 80, 120),
-        "colcomplete" to listOf(1, 4, 8, 12),
+        "unique" to listOf(10, 60, 200, 400),
+        "colcomplete" to listOf(1, 5, 10, 20),
         "level" to listOf(5, 10, 20, 30),
         "streak" to listOf(3, 7, 14, 30),
         "fused" to listOf(1, 5, 15),
         "sold" to listOf(10, 50, 200),
         "earned" to listOf(500, 5000, 50000),
-        "machines" to listOf(2, 4, 6, 8),
+        "machines" to listOf(2, 5, 8, 12),
         "power" to listOf(1, 10, 50),
     )
     fun reward(tier: Int) = 40 * (tier + 1) * (tier + 1)

@@ -23,6 +23,14 @@ COLLECTIONS = [
     ("vehicles", "Vehiculos", "Vehicles", "#FF5252"),
     ("pets", "Mascotas", "Pets", "#FFD54F"),
     ("festive", "Festivos", "Festive", "#FF6E40"),
+    ("sweets", "Dulces", "Sweets", "#FF80AB"),
+    ("farm", "Granja", "Farm", "#D7A86E"),
+    ("safari", "Safari", "Safari", "#FFCA28"),
+    ("bugs", "Bichitos", "Critters", "#9CCC65"),
+    ("sports", "Deportes", "Sports", "#42A5F5"),
+    ("monsters", "Monstruitos", "Little monsters", "#7E57C2"),
+    ("garden", "Jardín y frutas", "Garden and fruit", "#66BB6A"),
+    ("tech", "Gadgets", "Gadgets", "#26C6DA"),
 ]
 
 PRIZES = []
@@ -263,7 +271,7 @@ MACHINES = [
         "id": "m_kitchen", "name_es": "Cocina Kawaii", "name_en": "Kawaii Kitchen",
         "desc_es": "Dulces, comida y premios de fiesta. Premios muy blanditos.",
         "desc_en": "Sweets, food, and party prizes. Very squishy prizes.",
-        "cols": ["kawaii", "festive"], "rw": [50, 30, 14, 5, 1], "count": 34, "w": 108, "d": 84, "h": 88, "hole": 0.24,
+        "cols": ["kawaii", "festive", "sweets"], "rw": [50, 30, 14, 5, 1], "count": 34, "w": 108, "d": 84, "h": 88, "hole": 0.24,
         "grav": 1.0, "fric": 1.2, "bounce": 0.15, "grip": 1.05, "time": 24, "comp": 4, "level": 7, "cost": 900,
         "coinMul": 1.3, "cab": "#FF7043", "neon": "#FFD180", "bg": "#33180F",
         "music": {"tempo": 128, "root": 65, "scale": "major", "seed": 33, "wave": "square"},
@@ -296,6 +304,51 @@ MACHINES = [
         "music": {"tempo": 142, "root": 52, "scale": "minor", "seed": 69, "wave": "pulse"},
     },
     {
+        "id": "m_farm", "name_es": "Granja Feliz", "name_en": "Happy Farm",
+        "desc_es": "Animales de granja y bichitos sobre paja: casi no rebotan.",
+        "desc_en": "Farm animals and critters on straw: they barely bounce.",
+        "cols": ["farm", "bugs"], "rw": [56, 28, 11, 4, 1], "count": 30, "w": 100, "d": 80, "h": 88, "hole": 0.27,
+        "grav": 1.0, "fric": 1.3, "bounce": 0.1, "grip": 1.05, "time": 26, "comp": 4, "level": 2, "cost": 200,
+        "coinMul": 1.1, "cab": "#8D6E63", "neon": "#FFCC80", "bg": "#2B1B0A",
+        "music": {"tempo": 100, "root": 60, "scale": "major", "seed": 93, "wave": "square"},
+    },
+    {
+        "id": "m_safari", "name_es": "Safari Salvaje", "name_en": "Wild Safari",
+        "desc_es": "Fieras y bichos de la sabana. Premios grandes y algo resbaladizos.",
+        "desc_en": "Savanna beasts and bugs. Big, slightly slippery prizes.",
+        "cols": ["safari", "bugs"], "rw": [50, 30, 14, 5, 1], "count": 30, "w": 106, "d": 84, "h": 90, "hole": 0.25,
+        "grav": 0.9, "fric": 0.9, "bounce": 0.3, "grip": 0.9, "time": 23, "comp": 4, "level": 6, "cost": 750,
+        "coinMul": 1.25, "cab": "#F9A825", "neon": "#FFF176", "bg": "#2B2208",
+        "music": {"tempo": 108, "root": 55, "scale": "pentatonic", "seed": 105, "wave": "triangle"},
+    },
+    {
+        "id": "m_garden", "name_es": "Jardín Secreto", "name_en": "Secret Garden",
+        "desc_es": "Flores, frutas y dulces. Suelo suave que amortigua los premios.",
+        "desc_en": "Flowers, fruit and sweets. A soft floor that cushions the prizes.",
+        "cols": ["garden", "sweets"], "rw": [50, 30, 14, 5, 1], "count": 32, "w": 104, "d": 84, "h": 88, "hole": 0.25,
+        "grav": 0.85, "fric": 1.1, "bounce": 0.2, "grip": 1.0, "time": 24, "comp": 4, "level": 10, "cost": 1200,
+        "coinMul": 1.4, "cab": "#66BB6A", "neon": "#E6EE9C", "bg": "#10240F",
+        "music": {"tempo": 92, "root": 64, "scale": "major", "seed": 111, "wave": "triangle"},
+    },
+    {
+        "id": "m_arena", "name_es": "Arena Deportiva", "name_en": "Sports Arena",
+        "desc_es": "Pelotas y trofeos: premios muy rebotones y tiempo ajustado.",
+        "desc_en": "Balls and trophies: very bouncy prizes and tight time.",
+        "cols": ["sports", "vehicles"], "rw": [46, 30, 16, 7, 1], "count": 32, "w": 108, "d": 86, "h": 90, "hole": 0.24,
+        "grav": 1.0, "fric": 0.7, "bounce": 0.55, "grip": 0.9, "time": 20, "comp": 3, "level": 13, "cost": 2000,
+        "coinMul": 1.7, "cab": "#2E7D32", "neon": "#B9F6CA", "bg": "#07200E",
+        "music": {"tempo": 132, "root": 62, "scale": "major", "seed": 117, "wave": "pulse"},
+    },
+    {
+        "id": "m_lab", "name_es": "Laboratorio Monstruo", "name_en": "Monster Lab",
+        "desc_es": "Monstruitos y gadgets raros. Gravedad cambiante y poca paciencia.",
+        "desc_en": "Little monsters and odd gadgets. Shifty gravity and little patience.",
+        "cols": ["monsters", "tech"], "rw": [44, 30, 17, 8, 1], "count": 32, "w": 110, "d": 88, "h": 90, "hole": 0.23,
+        "grav": 1.15, "fric": 0.9, "bounce": 0.35, "grip": 0.85, "time": 20, "comp": 3, "level": 16, "cost": 2800,
+        "coinMul": 1.9, "cab": "#00897B", "neon": "#64FFDA", "bg": "#04201C",
+        "music": {"tempo": 120, "root": 53, "scale": "minor", "seed": 129, "wave": "saw"},
+    },
+    {
         "id": "m_vault", "name_es": "Camara Mitica", "name_en": "Mythic Vault",
         "desc_es": "La maquina final: mas legendarios, hueco pequeno y mucha paciencia.",
         "desc_en": "The final machine: more legendaries, a small hole, and lots of patience.",
@@ -326,7 +379,11 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     from extra_prizes import generate
     PRIZES.extend(generate(list(PRIZES)))
-    assert len(PRIZES) == 300, len(PRIZES)
+    assert len(PRIZES) == 500, len(PRIZES)
+    names = [p['name_en'] for p in PRIZES]
+    nes = [p['name_es'] for p in PRIZES]
+    dup = {n for n in names if names.count(n) > 1} | {n for n in nes if nes.count(n) > 1}
+    assert not dup, dup
     ids = [p["id"] for p in PRIZES]
     assert len(set(ids)) == len(ids)
     cols = {c[0] for c in COLLECTIONS}

@@ -437,4 +437,5 @@
     <string name="ed_audio_bundled">Elegir de los audios incluidos (%1$d)</string>
     <string name="ed_audio_bundled_title">Audios incluidos</string>
     <string name="next_song">Siguiente canción</string>
+    <string name="saving_image">Un momento...</string>
 </resources>

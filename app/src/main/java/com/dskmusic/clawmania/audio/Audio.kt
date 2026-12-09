@@ -393,7 +393,12 @@ class AudioEngine(private val ctx: Context, private val settings: Settings) {
     }
 
     private val queues = HashMap<String, ArrayDeque<String>>()
+    // La ultima pista se guarda entre arranques: al abrir la app nunca empieza por la misma que sono la vez anterior
+    // (con 2 pistas se alternan; con mas, barajado sin repetir).
+    private val musicPrefs by lazy { ctx.getSharedPreferences("music_state", Context.MODE_PRIVATE) }
     private var lastTrack: String? = null
+        get() = field ?: musicPrefs.getString("last", null).also { field = it }
+        set(v) { field = v; musicPrefs.edit().putString("last", v).apply() }
 
     /** Pistas incluidas: los audios sueltos en assets/sounds/music (sin subcarpetas). */
     val bundled: List<String> by lazy { bundledTracks() }

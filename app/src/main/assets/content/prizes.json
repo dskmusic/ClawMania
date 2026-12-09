@@ -3478,22 +3478,22 @@
   "r": 0,
   "shape": "bear",
   "col": [
-   "#C9C25B",
-   "#EEF2B0",
-   "#E8B45D"
+   "#E0A030",
+   "#FFE0A0",
+   "#8D5A1B"
   ],
   "f": [
    "ears_round",
    "eyes",
    "smile",
-   "bow"
+   "snout"
   ],
-  "size": 0.94,
-  "w": 1.0,
+  "size": 0.96,
+  "w": 0.85,
   "name_es": "Osito Miel",
   "name_en": "Honey Bear",
-  "desc_es": "Le encanta los abrazos.",
-  "desc_en": "Loves hugs."
+  "desc_es": "Su mundo gira en torno a los abrazos.",
+  "desc_en": "Its world revolves around hugs."
  },
  {
   "id": "plush_15",
@@ -3501,9 +3501,9 @@
   "r": 0,
   "shape": "bear",
   "col": [
-   "#FAF5F9",
-   "#FFF3C7",
-   "#F78EFF"
+   "#FF8FA3",
+   "#FFD0DA",
+   "#E53950"
   ],
   "f": [
    "ears_long",
@@ -3511,8 +3511,8 @@
    "smile",
    "cheeks"
   ],
-  "size": 0.95,
-  "w": 0.8,
+  "size": 1.0,
+  "w": 0.97,
   "name_es": "Conejo Fresa",
   "name_en": "Strawberry Bunny",
   "desc_es": "Siempre aparece cuando hay los abrazos.",
@@ -3524,22 +3524,21 @@
   "r": 0,
   "shape": "bear",
   "col": [
-   "#FF9DBE",
-   "#FFFFFF",
-   "#4FFFF8"
+   "#B8C4FF",
+   "#E8ECFF",
+   "#FFE082"
   ],
   "f": [
    "ears_point",
    "eyes",
    "smile",
-   "stripes",
    "whiskers"
   ],
-  "size": 1.06,
-  "w": 1.0,
+  "size": 1.04,
+  "w": 0.93,
   "name_es": "Gatita Luna",
   "name_en": "Moon Kitten",
-  "desc_es": "Un clasico de los abrazos que no te puedes perder.",
+  "desc_es": "Un clásico de los abrazos que no te puedes perder.",
   "desc_en": "A classic of hugs you can't miss."
  },
  {
@@ -3548,22 +3547,23 @@
   "r": 0,
   "shape": "bear",
   "col": [
-   "#FFFFFF",
-   "#332F2C",
-   "#8D57D9"
+   "#D9A25F",
+   "#F5DDB8",
+   "#8A5A2B"
   ],
   "f": [
-   "ears_round",
-   "eyes_patch",
+   "ears_drop",
+   "eyes",
    "smile",
-   "leaf"
+   "snout",
+   "tail"
   ],
-  "size": 1.02,
-  "w": 1.1,
+  "size": 0.98,
+  "w": 0.89,
   "name_es": "Perrito Churro",
   "name_en": "Churro Pup",
-  "desc_es": "Dicen que trae suerte a quien ama los abrazos.",
-  "desc_en": "They say it brings luck to those who love hugs."
+  "desc_es": "Dicen que trae suerte si lo tuyo es los abrazos.",
+  "desc_en": "They say it brings luck if you're into hugs."
  },
  {
   "id": "plush_18",
@@ -3571,23 +3571,22 @@
   "r": 0,
   "shape": "bear",
   "col": [
-   "#3D8DFF",
-   "#E0E6FF",
-   "#2A374B"
+   "#FFFFFF",
+   "#F5F5F5",
+   "#2B2B33"
   ],
   "f": [
-   "ears_point",
-   "eyes",
+   "ears_round",
+   "eyes_patch",
    "smile",
-   "tail",
    "cheeks"
   ],
-  "size": 1.03,
-  "w": 1.0,
+  "size": 1.02,
+  "w": 0.85,
   "name_es": "Panda Perezoso",
   "name_en": "Lazy Panda",
-  "desc_es": "Es el favorito de quienes aman los abrazos.",
-  "desc_en": "A favorite of anyone who loves hugs."
+  "desc_es": "Es el favorito de quienes viven por los abrazos.",
+  "desc_en": "A favorite of anyone who lives for hugs."
  },
  {
   "id": "plush_19",
@@ -3595,23 +3594,24 @@
   "r": 1,
   "shape": "bear",
   "col": [
-   "#CCFF7F",
-   "#EEFFD4",
-   "#5FD13D"
+   "#D2691E",
+   "#FFF1DC",
+   "#8A3F10"
   ],
   "f": [
-   "ears_round",
+   "ears_point",
    "eyes",
    "smile",
+   "tail",
    "snout",
    "cheeks"
   ],
-  "size": 1.13,
-  "w": 1.4,
+  "size": 1.05,
+  "w": 1.12,
   "name_es": "Zorro Canela",
   "name_en": "Cinnamon Fox",
-  "desc_es": "Nadie sabe de donde viene, solo que adora los abrazos.",
-  "desc_en": "Nobody knows where it comes from, only that it adores hugs."
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a los abrazos.",
+  "desc_en": "Nobody knows where it comes from, but it points to hugs."
  },
  {
   "id": "plush_20",
@@ -3619,54 +3619,9 @@
   "r": 1,
   "shape": "bear",
   "col": [
-   "#F24BEA",
-   "#FFB8F7",
-   "#B51D9C"
-  ],
-  "f": [
-   "mane",
-   "eyes",
-   "smile",
-   "snout"
-  ],
-  "size": 1.1,
-  "w": 1.0,
-  "name_es": "Koala Menta",
-  "name_en": "Mint Koala",
-  "desc_es": "Le encanta los abrazos.",
-  "desc_en": "Loves hugs."
- },
- {
-  "id": "plush_21",
-  "c": "plush",
-  "r": 1,
-  "shape": "cloud",
-  "col": [
-   "#FFFFFF",
-   "#F4D6DD",
-   "#2B2F33"
-  ],
-  "f": [
-   "eyes",
-   "smile",
-   "cheeks"
-  ],
-  "size": 1.17,
-  "w": 0.8,
-  "name_es": "Leon Dulce",
-  "name_en": "Sweet Lion",
-  "desc_es": "Siempre aparece cuando hay los abrazos.",
-  "desc_en": "Always shows up when there is hugs."
- },
- {
-  "id": "plush_22",
-  "c": "plush",
-  "r": 1,
-  "shape": "bear",
-  "col": [
-   "#B0BDC3",
-   "#E9EEF0",
-   "#5C6370"
+   "#8FD6C0",
+   "#DFF7EE",
+   "#2F6F5E"
   ],
   "f": [
    "ears_round",
@@ -3674,12 +3629,57 @@
    "smile",
    "snout"
   ],
+  "size": 1.09,
+  "w": 1.08,
+  "name_es": "Koala Menta",
+  "name_en": "Mint Koala",
+  "desc_es": "Compañero ideal para hablar de los abrazos.",
+  "desc_en": "The perfect companion for talking about hugs."
+ },
+ {
+  "id": "plush_21",
+  "c": "plush",
+  "r": 1,
+  "shape": "bear",
+  "col": [
+   "#F7B84B",
+   "#FFE3A0",
+   "#FF8A3D"
+  ],
+  "f": [
+   "mane",
+   "eyes",
+   "smile",
+   "snout"
+  ],
+  "size": 1.13,
+  "w": 1.04,
+  "name_es": "León Dulce",
+  "name_en": "Sweet Lion",
+  "desc_es": "Aparece en cualquier historia sobre los abrazos.",
+  "desc_en": "Shows up in every story about hugs."
+ },
+ {
+  "id": "plush_22",
+  "c": "plush",
+  "r": 1,
+  "shape": "cloud",
+  "col": [
+   "#DDEBFF",
+   "#FFFFFF",
+   "#FF9EB5"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
   "size": 1.07,
-  "w": 1.2,
+  "w": 1.0,
   "name_es": "Oveja Nube",
   "name_en": "Cloud Lamb",
-  "desc_es": "Un clasico de los abrazos que no te puedes perder.",
-  "desc_en": "A classic of hugs you can't miss."
+  "desc_es": "Su mundo gira en torno a los abrazos.",
+  "desc_en": "Its world revolves around hugs."
  },
  {
   "id": "plush_23",
@@ -3687,33 +3687,9 @@
   "r": 2,
   "shape": "bear",
   "col": [
-   "#3DD7DC",
-   "#CEFFFF",
-   "#FFDD6E"
-  ],
-  "f": [
-   "horns",
-   "wings",
-   "tail",
-   "eyes",
-   "smile"
-  ],
-  "size": 1.18,
-  "w": 1.2,
-  "name_es": "Unicornio Aurora",
-  "name_en": "Aurora Unicorn",
-  "desc_es": "Dicen que trae suerte a quien ama los abrazos.",
-  "desc_en": "They say it brings luck to those who love hugs."
- },
- {
-  "id": "plush_24",
-  "c": "plush",
-  "r": 2,
-  "shape": "bear",
-  "col": [
    "#FFFFFF",
-   "#FFDBCC",
-   "#FF88AC"
+   "#FFD6F0",
+   "#B388FF"
   ],
   "f": [
    "horns",
@@ -3721,14 +3697,40 @@
    "ears_point",
    "eyes",
    "smile",
-   "cheeks"
+   "cheeks",
+   "rainbow"
   ],
-  "size": 1.03,
-  "w": 1.0,
+  "size": 1.2,
+  "w": 1.27,
+  "name_es": "Unicornio Aurora",
+  "name_en": "Aurora Unicorn",
+  "desc_es": "Siempre aparece cuando hay los abrazos.",
+  "desc_en": "Always shows up when there is hugs."
+ },
+ {
+  "id": "plush_24",
+  "c": "plush",
+  "r": 2,
+  "shape": "dino",
+  "col": [
+   "#FF7043",
+   "#FFCCBC",
+   "#FFD54F"
+  ],
+  "f": [
+   "wings",
+   "horns",
+   "eyes",
+   "smile",
+   "tail",
+   "spikes"
+  ],
+  "size": 1.14,
+  "w": 1.23,
   "name_es": "Dragón Brasa",
   "name_en": "Ember Dragon",
-  "desc_es": "Es el favorito de quienes aman los abrazos.",
-  "desc_en": "A favorite of anyone who loves hugs."
+  "desc_es": "Un clásico de los abrazos que no te puedes perder.",
+  "desc_en": "A classic of hugs you can't miss."
  },
  {
   "id": "plush_25",
@@ -3736,24 +3738,23 @@
   "r": 3,
   "shape": "bear",
   "col": [
-   "#82FFBB",
-   "#FFFFFF",
-   "#52FF52"
+   "#5C6BC0",
+   "#C5CAE9",
+   "#FFEB3B"
   ],
   "f": [
-   "rainbow",
    "ears_round",
    "eyes",
    "smile",
-   "cheeks",
+   "glow",
    "halo"
   ],
-  "size": 1.25,
-  "w": 1.3,
+  "size": 1.27,
+  "w": 1.29,
   "name_es": "Oso Estelar",
   "name_en": "Star Bear",
-  "desc_es": "Nadie sabe de donde viene, solo que adora los abrazos.",
-  "desc_en": "Nobody knows where it comes from, only that it adores hugs."
+  "desc_es": "Dicen que trae suerte si lo tuyo es los abrazos.",
+  "desc_en": "They say it brings luck if you're into hugs."
  },
  {
   "id": "space_14",
@@ -3761,20 +3762,21 @@
   "r": 0,
   "shape": "rocket",
   "col": [
-   "#E2E0F0",
-   "#FFB563",
-   "#654FF7"
+   "#FFAB40",
+   "#FFF3E0",
+   "#D84315"
   ],
   "f": [
    "flame",
-   "star_mark"
+   "windows",
+   "wings"
   ],
-  "size": 0.94,
-  "w": 0.9,
+  "size": 0.96,
+  "w": 0.85,
   "name_es": "Cohete Turbo",
   "name_en": "Turbo Rocket",
-  "desc_es": "Le encanta las estrellas.",
-  "desc_en": "Loves the stars."
+  "desc_es": "Su mundo gira en torno a las estrellas.",
+  "desc_en": "Its world revolves around the stars."
  },
  {
   "id": "space_15",
@@ -3782,16 +3784,16 @@
   "r": 0,
   "shape": "moon",
   "col": [
-   "#A8FFAA",
-   "#7CF279",
-   "#2AB550"
+   "#CFD8FF",
+   "#9FA8DA",
+   "#5C6BC0"
   ],
   "f": [
    "eyes",
    "smile"
   ],
   "size": 1.0,
-  "w": 0.8,
+  "w": 0.97,
   "name_es": "Luna Bostezo",
   "name_en": "Yawning Moon",
   "desc_es": "Siempre aparece cuando hay las estrellas.",
@@ -3801,43 +3803,45 @@
   "id": "space_16",
   "c": "space",
   "r": 0,
-  "shape": "star",
+  "shape": "ball",
   "col": [
-   "#3BFFBE",
-   "#A7FFE2",
-   "#00FFAA"
+   "#E6C07B",
+   "#FFE9B0",
+   "#8D6E63"
   ],
   "f": [
+   "ring",
    "eyes",
    "smile"
   ],
-  "size": 1.06,
-  "w": 0.7,
-  "name_es": "Planeta Anillos",
-  "name_en": "Ringed Planet",
-  "desc_es": "Un clasico de las estrellas que no te puedes perder.",
+  "size": 1.04,
+  "w": 0.93,
+  "name_es": "Saturno Bebé",
+  "name_en": "Baby Saturn",
+  "desc_es": "Un clásico de las estrellas que no te puedes perder.",
   "desc_en": "A classic of the stars you can't miss."
  },
  {
   "id": "space_17",
   "c": "space",
   "r": 0,
-  "shape": "ball",
+  "shape": "drop",
   "col": [
-   "#65FFD0",
-   "#C3FFEC",
-   "#416D6D"
+   "#F48FB1",
+   "#FFE0EC",
+   "#AD1457"
   ],
   "f": [
-   "ring",
-   "stripes"
+   "flame",
+   "eyes",
+   "smile"
   ],
-  "size": 1.07,
-  "w": 1.0,
-  "name_es": "Estrella Fugaz",
-  "name_en": "Shooting Star",
-  "desc_es": "Dicen que trae suerte a quien ama las estrellas.",
-  "desc_en": "They say it brings luck to those who love the stars."
+  "size": 0.98,
+  "w": 0.89,
+  "name_es": "Cometa Rosa",
+  "name_en": "Pink Comet",
+  "desc_es": "Dicen que trae suerte si lo tuyo es las estrellas.",
+  "desc_en": "They say it brings luck if you're into the stars."
  },
  {
   "id": "space_18",
@@ -3845,162 +3849,95 @@
   "r": 0,
   "shape": "box",
   "col": [
-   "#C5BBB0",
-   "#6165FF",
-   "#645F45"
+   "#CFD8DC",
+   "#4FC3F7",
+   "#37474F"
   ],
   "f": [
    "antenna",
    "panels"
   ],
-  "size": 0.98,
-  "w": 0.9,
+  "size": 1.02,
+  "w": 0.85,
   "name_es": "Satélite Curioso",
   "name_en": "Curious Satellite",
-  "desc_es": "Es el favorito de quienes aman las estrellas.",
-  "desc_en": "A favorite of anyone who loves the stars."
+  "desc_es": "Es el favorito de quienes viven por las estrellas.",
+  "desc_en": "A favorite of anyone who lives for the stars."
  },
  {
   "id": "space_19",
   "c": "space",
   "r": 1,
-  "shape": "ball",
-  "col": [
-   "#EFF1EC",
-   "#EBFCBA",
-   "#9F43FF"
-  ],
-  "f": [
-   "visor",
-   "star_mark"
-  ],
-  "size": 1.03,
-  "w": 1.1,
-  "name_es": "Alien Gelatina",
-  "name_en": "Jelly Alien",
-  "desc_es": "Nadie sabe de donde viene, solo que adora las estrellas.",
-  "desc_en": "Nobody knows where it comes from, only that it adores the stars."
- },
- {
-  "id": "space_20",
-  "c": "space",
-  "r": 1,
-  "shape": "drop",
-  "col": [
-   "#96FF80",
-   "#E8FEE4",
-   "#00EA2F"
-  ],
-  "f": [
-   "flame",
-   "eyes",
-   "smile"
-  ],
-  "size": 1.0,
-  "w": 0.8,
-  "name_es": "Cometa Rosa",
-  "name_en": "Pink Comet",
-  "desc_es": "Le encanta las estrellas.",
-  "desc_en": "Loves the stars."
- },
- {
-  "id": "space_21",
-  "c": "space",
-  "r": 1,
-  "shape": "cloud",
-  "col": [
-   "#88C4FF",
-   "#C2C3E7",
-   "#14228C"
-  ],
-  "f": [
-   "stars",
-   "eyes",
-   "smile"
-  ],
-  "size": 1.27,
-  "w": 0.7,
-  "name_es": "Astronauta Mini",
-  "name_en": "Mini Astronaut",
-  "desc_es": "Siempre aparece cuando hay las estrellas.",
-  "desc_en": "Always shows up when there is the stars."
- },
- {
-  "id": "space_22",
-  "c": "space",
-  "r": 1,
   "shape": "blob",
   "col": [
-   "#87FF03",
-   "#D8FF9B",
-   "#21691E"
+   "#B388FF",
+   "#E1D5FF",
+   "#4527A0"
   ],
   "f": [
    "antenna",
    "eyes_big",
    "smile"
   ],
-  "size": 0.97,
-  "w": 0.9,
-  "name_es": "Nebulosa Dulce",
-  "name_en": "Sweet Nebula",
-  "desc_es": "Un clasico de las estrellas que no te puedes perder.",
-  "desc_en": "A classic of the stars you can't miss."
+  "size": 1.05,
+  "w": 1.12,
+  "name_es": "Alien Gelatina",
+  "name_en": "Jelly Alien",
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a las estrellas.",
+  "desc_en": "Nobody knows where it comes from, but it points to the stars."
  },
  {
-  "id": "space_23",
+  "id": "space_20",
   "c": "space",
-  "r": 2,
+  "r": 1,
   "shape": "ball",
   "col": [
-   "#271033",
-   "#C55FFF",
-   "#FF7F40"
+   "#FFFFFF",
+   "#90CAF9",
+   "#FF7043"
   ],
   "f": [
-   "ring",
+   "visor",
+   "star_mark"
+  ],
+  "size": 1.09,
+  "w": 1.08,
+  "name_es": "Cosmonauta Mini",
+  "name_en": "Mini Cosmonaut",
+  "desc_es": "Compañero ideal para hablar de las estrellas.",
+  "desc_en": "The perfect companion for talking about the stars."
+ },
+ {
+  "id": "space_21",
+  "c": "space",
+  "r": 1,
+  "shape": "star",
+  "col": [
+   "#FFD54F",
+   "#FFF59D",
+   "#FF8F00"
+  ],
+  "f": [
    "eyes",
    "smile",
-   "gloss"
+   "glow"
   ],
-  "size": 1.24,
-  "w": 1.5,
-  "name_es": "Sol Dormilón",
-  "name_en": "Sleepy Sun",
-  "desc_es": "Dicen que trae suerte a quien ama las estrellas.",
-  "desc_en": "They say it brings luck to those who love the stars."
+  "size": 1.13,
+  "w": 1.04,
+  "name_es": "Estrella Bailarina",
+  "name_en": "Dancing Star",
+  "desc_es": "Aparece en cualquier historia sobre las estrellas.",
+  "desc_en": "Shows up in every story about the stars."
  },
  {
-  "id": "space_24",
+  "id": "space_22",
   "c": "space",
-  "r": 2,
-  "shape": "disc",
-  "col": [
-   "#9E9E9E",
-   "#7696F0",
-   "#212121"
-  ],
-  "f": [
-   "dome",
-   "antenna",
-   "lights"
-  ],
-  "size": 1.22,
-  "w": 1.3,
-  "name_es": "Agujero Amable",
-  "name_en": "Friendly Black Hole",
-  "desc_es": "Es el favorito de quienes aman las estrellas.",
-  "desc_en": "A favorite of anyone who loves the stars."
- },
- {
-  "id": "space_25",
-  "c": "space",
-  "r": 3,
+  "r": 1,
   "shape": "ball",
   "col": [
-   "#07FF83",
-   "#4FFFC1",
-   "#00FF7C"
+   "#FFB300",
+   "#FFE082",
+   "#E65100"
   ],
   "f": [
    "rays",
@@ -4008,12 +3945,81 @@
    "smile",
    "cheeks"
   ],
-  "size": 1.3,
-  "w": 1.2,
+  "size": 1.07,
+  "w": 1.0,
+  "name_es": "Sol Dormilón",
+  "name_en": "Sleepy Sun",
+  "desc_es": "Su mundo gira en torno a las estrellas.",
+  "desc_en": "Its world revolves around the stars."
+ },
+ {
+  "id": "space_23",
+  "c": "space",
+  "r": 2,
+  "shape": "ball",
+  "col": [
+   "#FF4081",
+   "#FFC1E3",
+   "#7C4DFF"
+  ],
+  "f": [
+   "ring",
+   "stripes",
+   "eyes",
+   "smile",
+   "gloss"
+  ],
+  "size": 1.2,
+  "w": 1.27,
+  "name_es": "Planeta Gominola",
+  "name_en": "Gummy Planet",
+  "desc_es": "Siempre aparece cuando hay las estrellas.",
+  "desc_en": "Always shows up when there is the stars."
+ },
+ {
+  "id": "space_24",
+  "c": "space",
+  "r": 2,
+  "shape": "disc",
+  "col": [
+   "#90A4AE",
+   "#76FF03",
+   "#263238"
+  ],
+  "f": [
+   "dome",
+   "antenna",
+   "lights",
+   "glow"
+  ],
+  "size": 1.14,
+  "w": 1.23,
+  "name_es": "Platillo Estelar",
+  "name_en": "Star Saucer",
+  "desc_es": "Un clásico de las estrellas que no te puedes perder.",
+  "desc_en": "A classic of the stars you can't miss."
+ },
+ {
+  "id": "space_25",
+  "c": "space",
+  "r": 3,
+  "shape": "disc",
+  "col": [
+   "#7C4DFF",
+   "#E040FB",
+   "#00E5FF"
+  ],
+  "f": [
+   "swirl",
+   "gloss",
+   "glow"
+  ],
+  "size": 1.27,
+  "w": 1.29,
   "name_es": "Galaxia Espiral",
   "name_en": "Spiral Galaxy",
-  "desc_es": "Nadie sabe de donde viene, solo que adora las estrellas.",
-  "desc_en": "Nobody knows where it comes from, only that it adores the stars."
+  "desc_es": "Dicen que trae suerte si lo tuyo es las estrellas.",
+  "desc_en": "They say it brings luck if you're into the stars."
  },
  {
   "id": "ocean_14",
@@ -4021,22 +4027,22 @@
   "r": 0,
   "shape": "fish",
   "col": [
-   "#F2FF00",
-   "#FBFFBA",
-   "#FFFFFF"
+   "#4FC3F7",
+   "#B3E5FC",
+   "#0277BD"
   ],
   "f": [
    "eyes",
    "smile",
    "fins",
-   "stripes"
+   "spots"
   ],
-  "size": 0.89,
-  "w": 0.8,
+  "size": 0.96,
+  "w": 0.85,
   "name_es": "Pez Burbuja",
   "name_en": "Bubble Fish",
-  "desc_es": "Le encanta el mar.",
-  "desc_en": "Loves the sea."
+  "desc_es": "Su mundo gira en torno a el mar.",
+  "desc_en": "Its world revolves around the sea."
  },
  {
   "id": "ocean_15",
@@ -4044,9 +4050,9 @@
   "r": 0,
   "shape": "blob",
   "col": [
-   "#F4DD8F",
-   "#FCF7E6",
-   "#ADA814"
+   "#CE93D8",
+   "#F3E5F5",
+   "#6A1B9A"
   ],
   "f": [
    "tentacles",
@@ -4054,10 +4060,10 @@
    "smile",
    "glow"
   ],
-  "size": 1.05,
-  "w": 0.6,
-  "name_es": "Medusa Neon",
-  "name_en": "Neon Jellyfish",
+  "size": 1.0,
+  "w": 0.97,
+  "name_es": "Medusa Lunar",
+  "name_en": "Moon Jellyfish",
   "desc_es": "Siempre aparece cuando hay el mar.",
   "desc_en": "Always shows up when there is the sea."
  },
@@ -4065,43 +4071,46 @@
   "id": "ocean_16",
   "c": "ocean",
   "r": 0,
-  "shape": "star",
+  "shape": "drop",
   "col": [
-   "#43FF4D",
-   "#9CFFA1",
-   "#0CBF4A"
+   "#FF8A65",
+   "#FFCCBC",
+   "#D84315"
   ],
   "f": [
+   "fins",
    "eyes",
    "smile",
    "spots"
   ],
-  "size": 1.06,
-  "w": 0.8,
-  "name_es": "Estrella de Mar",
-  "name_en": "Sea Star",
-  "desc_es": "Un clasico de el mar que no te puedes perder.",
+  "size": 1.04,
+  "w": 0.93,
+  "name_es": "Caballito Coral",
+  "name_en": "Coral Seahorse",
+  "desc_es": "Un clásico de el mar que no te puedes perder.",
   "desc_en": "A classic of the sea you can't miss."
  },
  {
   "id": "ocean_17",
   "c": "ocean",
   "r": 0,
-  "shape": "disc",
+  "shape": "blob",
   "col": [
-   "#BCFFF4",
-   "#E3F9FF",
-   "#8FF4C7"
+   "#EF5350",
+   "#FFCDD2",
+   "#B71C1C"
   ],
   "f": [
-   "shellmark"
+   "claws",
+   "eyes",
+   "smile"
   ],
-  "size": 0.87,
-  "w": 0.9,
-  "name_es": "Cangrejo Bailon",
-  "name_en": "Dancing Crab",
-  "desc_es": "Dicen que trae suerte a quien ama el mar.",
-  "desc_en": "They say it brings luck to those who love the sea."
+  "size": 0.98,
+  "w": 0.89,
+  "name_es": "Langosta Bailona",
+  "name_en": "Dancing Lobster",
+  "desc_es": "Dicen que trae suerte si lo tuyo es el mar.",
+  "desc_en": "They say it brings luck if you're into the sea."
  },
  {
   "id": "ocean_18",
@@ -4109,44 +4118,43 @@
   "r": 0,
   "shape": "blob",
   "col": [
-   "#35CFE5",
-   "#8DEAFF",
-   "#1C78B7"
+   "#455A64",
+   "#90A4AE",
+   "#263238"
   ],
   "f": [
-   "claws",
+   "tentacles",
    "eyes",
    "smile"
   ],
-  "size": 1.03,
-  "w": 0.9,
-  "name_es": "Caballito Coral",
-  "name_en": "Coral Seahorse",
-  "desc_es": "Es el favorito de quienes aman el mar.",
-  "desc_en": "A favorite of anyone who loves the sea."
+  "size": 1.02,
+  "w": 0.85,
+  "name_es": "Pulpo Tinta",
+  "name_en": "Ink Octopus",
+  "desc_es": "Es el favorito de quienes viven por el mar.",
+  "desc_en": "A favorite of anyone who lives for the sea."
  },
  {
   "id": "ocean_19",
   "c": "ocean",
   "r": 1,
-  "shape": "ball",
+  "shape": "fish",
   "col": [
-   "#BB666E",
-   "#E6CBCE",
-   "#7D3F2E"
+   "#64B5F6",
+   "#E3F2FD",
+   "#1565C0"
   ],
   "f": [
-   "shellmark",
    "eyes",
    "smile",
    "fins"
   ],
-  "size": 1.08,
-  "w": 1.3,
-  "name_es": "Pulpo Tinta",
-  "name_en": "Ink Octopus",
-  "desc_es": "Nadie sabe de donde viene, solo que adora el mar.",
-  "desc_en": "Nobody knows where it comes from, only that it adores the sea."
+  "size": 1.05,
+  "w": 1.12,
+  "name_es": "Delfín Saltarín",
+  "name_en": "Leaping Dolphin",
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a el mar.",
+  "desc_en": "Nobody knows where it comes from, but it points to the sea."
  },
  {
   "id": "ocean_20",
@@ -4154,101 +4162,54 @@
   "r": 1,
   "shape": "ball",
   "col": [
-   "#FF58B7",
-   "#FFCAE8",
-   "#F92599"
+   "#26A69A",
+   "#B2DFDB",
+   "#00695C"
   ],
   "f": [
-   "spikes",
-   "eyes_big",
-   "smile",
-   "fins"
+   "shellmark",
+   "eyes",
+   "smile"
   ],
-  "size": 1.15,
-  "w": 1.0,
-  "name_es": "Delfín Salto",
-  "name_en": "Leaping Dolphin",
-  "desc_es": "Le encanta el mar.",
-  "desc_en": "Loves the sea."
+  "size": 1.09,
+  "w": 1.08,
+  "name_es": "Tortuga Lenta",
+  "name_en": "Slow Turtle",
+  "desc_es": "Compañero ideal para hablar de el mar.",
+  "desc_en": "The perfect companion for talking about the sea."
  },
  {
   "id": "ocean_21",
   "c": "ocean",
   "r": 1,
-  "shape": "fish",
+  "shape": "drop",
   "col": [
-   "#4FF799",
-   "#E4FEEF",
-   "#02A170"
+   "#5C9DFF",
+   "#DCEBFF",
+   "#1A4FA0"
   ],
   "f": [
+   "fins",
    "eyes",
    "smile",
-   "fins",
-   "beak"
+   "cheeks"
   ],
-  "size": 1.27,
-  "w": 1.1,
-  "name_es": "Tortuga Lenta",
-  "name_en": "Slow Turtle",
-  "desc_es": "Siempre aparece cuando hay el mar.",
-  "desc_en": "Always shows up when there is the sea."
+  "size": 1.13,
+  "w": 1.04,
+  "name_es": "Ballena Sonriente",
+  "name_en": "Smiling Whale",
+  "desc_es": "Aparece en cualquier historia sobre el mar.",
+  "desc_en": "Shows up in every story about the sea."
  },
  {
   "id": "ocean_22",
   "c": "ocean",
   "r": 1,
-  "shape": "blob",
-  "col": [
-   "#8675CD",
-   "#CEC8E9",
-   "#5527A0"
-  ],
-  "f": [
-   "tentacles",
-   "eyes",
-   "smile",
-   "cheeks"
-  ],
-  "size": 1.12,
-  "w": 1.0,
-  "name_es": "Ballena Sonriente",
-  "name_en": "Smiling Whale",
-  "desc_es": "Un clasico de el mar que no te puedes perder.",
-  "desc_en": "A classic of the sea you can't miss."
- },
- {
-  "id": "ocean_23",
-  "c": "ocean",
-  "r": 2,
-  "shape": "drop",
-  "col": [
-   "#E7FF4F",
-   "#FBFFE4",
-   "#D5F517"
-  ],
-  "f": [
-   "crown",
-   "fins",
-   "eyes",
-   "smile"
-  ],
-  "size": 1.13,
-  "w": 1.0,
-  "name_es": "Tiburon Gominola",
-  "name_en": "Gummy Shark",
-  "desc_es": "Dicen que trae suerte a quien ama el mar.",
-  "desc_en": "They say it brings luck to those who love the sea."
- },
- {
-  "id": "ocean_24",
-  "c": "ocean",
-  "r": 2,
   "shape": "fish",
   "col": [
-   "#7615C0",
-   "#C89AF9",
-   "#F7E3FD"
+   "#90A4AE",
+   "#ECEFF1",
+   "#455A64"
   ],
   "f": [
    "eyes",
@@ -4256,68 +4217,90 @@
    "fins",
    "spots"
   ],
-  "size": 1.32,
-  "w": 1.6,
+  "size": 1.07,
+  "w": 1.0,
+  "name_es": "Tiburón Gominola",
+  "name_en": "Gummy Shark",
+  "desc_es": "Su mundo gira en torno a el mar.",
+  "desc_en": "Its world revolves around the sea."
+ },
+ {
+  "id": "ocean_23",
+  "c": "ocean",
+  "r": 2,
+  "shape": "fish",
+  "col": [
+   "#80DEEA",
+   "#F8BBD0",
+   "#AB47BC"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "fins",
+   "stripes"
+  ],
+  "size": 1.2,
+  "w": 1.27,
   "name_es": "Sirena Perla",
   "name_en": "Pearl Mermaid",
-  "desc_es": "Es el favorito de quienes aman el mar.",
-  "desc_en": "A favorite of anyone who loves the sea."
+  "desc_es": "Siempre aparece cuando hay el mar.",
+  "desc_en": "Always shows up when there is the sea."
+ },
+ {
+  "id": "ocean_24",
+  "c": "ocean",
+  "r": 2,
+  "shape": "blob",
+  "col": [
+   "#7E57C2",
+   "#D1C4E9",
+   "#311B92"
+  ],
+  "f": [
+   "tentacles",
+   "eyes_big",
+   "spikes"
+  ],
+  "size": 1.14,
+  "w": 1.23,
+  "name_es": "Kraken Pequeño",
+  "name_en": "Tiny Kraken",
+  "desc_es": "Un clásico de el mar que no te puedes perder.",
+  "desc_en": "A classic of the sea you can't miss."
  },
  {
   "id": "ocean_25",
   "c": "ocean",
   "r": 3,
-  "shape": "blob",
+  "shape": "ball",
   "col": [
-   "#560089",
-   "#B288CB",
-   "#300033"
+   "#FFFFFF",
+   "#E1F5FE",
+   "#B39DDB"
   ],
   "f": [
-   "tentacles",
-   "crown",
+   "gloss",
+   "glow",
    "eyes",
-   "smile",
-   "glow"
+   "smile"
   ],
-  "size": 1.4,
-  "w": 1.5,
-  "name_es": "Kraken Pequeno",
-  "name_en": "Tiny Kraken",
-  "desc_es": "Nadie sabe de donde viene, solo que adora el mar.",
-  "desc_en": "Nobody knows where it comes from, only that it adores the sea."
+  "size": 1.27,
+  "w": 1.29,
+  "name_es": "Perla Gigante",
+  "name_en": "Giant Pearl",
+  "desc_es": "Dicen que trae suerte si lo tuyo es el mar.",
+  "desc_en": "They say it brings luck if you're into the sea."
  },
  {
   "id": "kawaii_14",
   "c": "kawaii",
   "r": 0,
-  "shape": "tri",
-  "col": [
-   "#FFFFFF",
-   "#212121",
-   "#FFFA80"
-  ],
-  "f": [
-   "eyes",
-   "smile",
-   "cheeks"
-  ],
-  "size": 0.94,
-  "w": 0.9,
-  "name_es": "Donut Sonrisa",
-  "name_en": "Smile Donut",
-  "desc_es": "Le encanta los postres.",
-  "desc_en": "Loves desserts."
- },
- {
-  "id": "kawaii_15",
-  "c": "kawaii",
-  "r": 0,
   "shape": "disc",
   "col": [
-   "#F8EEBB",
-   "#C9FFBA",
-   "#FFFFFF"
+   "#E0A56B",
+   "#8D4B2F",
+   "#FFEB3B"
   ],
   "f": [
    "sprinkles",
@@ -4325,160 +4308,22 @@
    "eyes",
    "smile"
   ],
-  "size": 1.05,
-  "w": 0.9,
-  "name_es": "Onigiri Feliz",
-  "name_en": "Happy Onigiri",
-  "desc_es": "Siempre aparece cuando hay los postres.",
-  "desc_en": "Always shows up when there is desserts."
+  "size": 0.96,
+  "w": 0.85,
+  "name_es": "Donut Sonrisa",
+  "name_en": "Smile Donut",
+  "desc_es": "Su mundo gira en torno a los postres.",
+  "desc_en": "Its world revolves around desserts."
  },
  {
-  "id": "kawaii_16",
+  "id": "kawaii_15",
   "c": "kawaii",
   "r": 0,
-  "shape": "cup",
-  "col": [
-   "#ACF062",
-   "#BAFFD6",
-   "#2FD342"
-  ],
-  "f": [
-   "eyes",
-   "smile",
-   "cheeks",
-   "sprinkles"
-  ],
-  "size": 1.06,
-  "w": 0.9,
-  "name_es": "Helado Pastel",
-  "name_en": "Pastel Ice Cream",
-  "desc_es": "Un clasico de los postres que no te puedes perder.",
-  "desc_en": "A classic of desserts you can't miss."
- },
- {
-  "id": "kawaii_17",
-  "c": "kawaii",
-  "r": 0,
-  "shape": "box",
-  "col": [
-   "#B2F4FF",
-   "#5FE9FF",
-   "#487479"
-  ],
-  "f": [
-   "eyes",
-   "smile",
-   "cheeks",
-   "bite"
-  ],
-  "size": 0.97,
-  "w": 0.8,
-  "name_es": "Cupcake Brillo",
-  "name_en": "Sparkle Cupcake",
-  "desc_es": "Dicen que trae suerte a quien ama los postres.",
-  "desc_en": "They say it brings luck to those who love desserts."
- },
- {
-  "id": "kawaii_18",
-  "c": "kawaii",
-  "r": 0,
-  "shape": "drop",
-  "col": [
-   "#4074FF",
-   "#BACAFF",
-   "#0029E6"
-  ],
-  "f": [
-   "eyes",
-   "smile",
-   "cheeks",
-   "leaf"
-  ],
-  "size": 0.98,
-  "w": 0.8,
-  "name_es": "Sushi Gatito",
-  "name_en": "Kitty Sushi",
-  "desc_es": "Es el favorito de quienes aman los postres.",
-  "desc_en": "A favorite of anyone who loves desserts."
- },
- {
-  "id": "kawaii_19",
-  "c": "kawaii",
-  "r": 1,
-  "shape": "cone",
-  "col": [
-   "#B280FF",
-   "#C1DFF8",
-   "#FFFFFF"
-  ],
-  "f": [
-   "eyes",
-   "smile",
-   "cheeks",
-   "sprinkles"
-  ],
-  "size": 0.99,
-  "w": 0.9,
-  "name_es": "Pizza Risueña",
-  "name_en": "Giggly Pizza",
-  "desc_es": "Nadie sabe de donde viene, solo que adora los postres.",
-  "desc_en": "Nobody knows where it comes from, only that it adores desserts."
- },
- {
-  "id": "kawaii_20",
-  "c": "kawaii",
-  "r": 1,
-  "shape": "cup",
-  "col": [
-   "#D799D3",
-   "#FFE3FA",
-   "#4E2E4C"
-  ],
-  "f": [
-   "eyes",
-   "smile",
-   "cheeks",
-   "pearls"
-  ],
-  "size": 1.1,
-  "w": 1.1,
-  "name_es": "Taza Espuma",
-  "name_en": "Foam Cup",
-  "desc_es": "Le encanta los postres.",
-  "desc_en": "Loves desserts."
- },
- {
-  "id": "kawaii_21",
-  "c": "kawaii",
-  "r": 1,
-  "shape": "tri",
-  "col": [
-   "#FF2830",
-   "#EF60CF",
-   "#FFC59D"
-  ],
-  "f": [
-   "eyes",
-   "smile",
-   "cheeks",
-   "spots"
-  ],
-  "size": 1.06,
-  "w": 1.0,
-  "name_es": "Galleta Chispas",
-  "name_en": "Chip Cookie",
-  "desc_es": "Siempre aparece cuando hay los postres.",
-  "desc_en": "Always shows up when there is desserts."
- },
- {
-  "id": "kawaii_22",
-  "c": "kawaii",
-  "r": 1,
   "shape": "capsule",
   "col": [
    "#FFFFFF",
-   "#212121",
-   "#FF7B43"
+   "#FF8A65",
+   "#263238"
   ],
   "f": [
    "eyes",
@@ -4486,58 +4331,218 @@
    "cheeks",
    "stripes"
   ],
-  "size": 0.97,
-  "w": 1.0,
-  "name_es": "Tarta Fresita",
-  "name_en": "Berry Cake",
-  "desc_es": "Un clasico de los postres que no te puedes perder.",
-  "desc_en": "A classic of desserts you can't miss."
+  "size": 1.0,
+  "w": 0.97,
+  "name_es": "Sushi Gatito",
+  "name_en": "Kitty Sushi",
+  "desc_es": "Siempre aparece cuando hay los postres.",
+  "desc_en": "Always shows up when there is desserts."
  },
  {
-  "id": "kawaii_23",
+  "id": "kawaii_16",
   "c": "kawaii",
-  "r": 2,
-  "shape": "cup",
+  "r": 0,
+  "shape": "cone",
   "col": [
-   "#FFC980",
-   "#E3FF8E",
-   "#8089EA"
+   "#A8E6CF",
+   "#FFD3B6",
+   "#FF8B94"
   ],
   "f": [
-   "rainbow",
+   "sprinkles",
    "eyes",
    "smile",
    "cheeks"
   ],
-  "size": 1.29,
-  "w": 1.2,
-  "name_es": "Boba Estrella",
-  "name_en": "Star Boba",
-  "desc_es": "Dicen que trae suerte a quien ama los postres.",
-  "desc_en": "They say it brings luck to those who love desserts."
+  "size": 1.04,
+  "w": 0.93,
+  "name_es": "Helado Pastel",
+  "name_en": "Pastel Ice Cream",
+  "desc_es": "Un clásico de los postres que no te puedes perder.",
+  "desc_en": "A classic of desserts you can't miss."
  },
  {
-  "id": "kawaii_24",
+  "id": "kawaii_17",
   "c": "kawaii",
-  "r": 2,
-  "shape": "blob",
+  "r": 0,
+  "shape": "cup",
   "col": [
+   "#90CAF9",
    "#FFFFFF",
-   "#F5F5F5",
-   "#BCFF80"
+   "#FF4081"
   ],
   "f": [
    "eyes",
    "smile",
    "cheeks",
-   "bow"
+   "sprinkles"
   ],
-  "size": 1.08,
+  "size": 0.98,
+  "w": 0.89,
+  "name_es": "Cupcake Brillo",
+  "name_en": "Sparkle Cupcake",
+  "desc_es": "Dicen que trae suerte si lo tuyo es los postres.",
+  "desc_en": "They say it brings luck if you're into desserts."
+ },
+ {
+  "id": "kawaii_18",
+  "c": "kawaii",
+  "r": 0,
+  "shape": "tri",
+  "col": [
+   "#FFCA28",
+   "#FFF59D",
+   "#E65100"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks",
+   "spots"
+  ],
+  "size": 1.02,
+  "w": 0.85,
+  "name_es": "Nacho Sonrisa",
+  "name_en": "Smiling Nacho",
+  "desc_es": "Es el favorito de quienes viven por los postres.",
+  "desc_en": "A favorite of anyone who lives for desserts."
+ },
+ {
+  "id": "kawaii_19",
+  "c": "kawaii",
+  "r": 1,
+  "shape": "cup",
+  "col": [
+   "#FFFFFF",
+   "#D7A86E",
+   "#6D4C41"
+  ],
+  "f": [
+   "steam",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.05,
+  "w": 1.12,
+  "name_es": "Taza Espuma",
+  "name_en": "Foam Cup",
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a los postres.",
+  "desc_en": "Nobody knows where it comes from, but it points to desserts."
+ },
+ {
+  "id": "kawaii_20",
+  "c": "kawaii",
+  "r": 1,
+  "shape": "disc",
+  "col": [
+   "#D9A066",
+   "#5D4037",
+   "#FFFFFF"
+  ],
+  "f": [
+   "sprinkles",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.09,
+  "w": 1.08,
+  "name_es": "Galleta Chispas",
+  "name_en": "Chip Cookie",
+  "desc_es": "Compañero ideal para hablar de los postres.",
+  "desc_en": "The perfect companion for talking about desserts."
+ },
+ {
+  "id": "kawaii_21",
+  "c": "kawaii",
+  "r": 1,
+  "shape": "cup",
+  "col": [
+   "#FFE0B2",
+   "#FF5252",
+   "#B71C1C"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks",
+   "pearls"
+  ],
+  "size": 1.13,
+  "w": 1.04,
+  "name_es": "Tarta Fresita",
+  "name_en": "Berry Tart",
+  "desc_es": "Aparece en cualquier historia sobre los postres.",
+  "desc_en": "Shows up in every story about desserts."
+ },
+ {
+  "id": "kawaii_22",
+  "c": "kawaii",
+  "r": 1,
+  "shape": "cup",
+  "col": [
+   "#BCAAA4",
+   "#EFEBE9",
+   "#5D4037"
+  ],
+  "f": [
+   "pearls",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.07,
   "w": 1.0,
+  "name_es": "Boba Chocolate",
+  "name_en": "Choco Boba",
+  "desc_es": "Su mundo gira en torno a los postres.",
+  "desc_en": "Its world revolves around desserts."
+ },
+ {
+  "id": "kawaii_23",
+  "c": "kawaii",
+  "r": 2,
+  "shape": "disc",
+  "col": [
+   "#FFFFFF",
+   "#FFC107",
+   "#FFB300"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks",
+   "gloss"
+  ],
+  "size": 1.2,
+  "w": 1.27,
   "name_es": "Huevo Frito Feliz",
   "name_en": "Happy Fried Egg",
-  "desc_es": "Es el favorito de quienes aman los postres.",
-  "desc_en": "A favorite of anyone who loves desserts."
+  "desc_es": "Siempre aparece cuando hay los postres.",
+  "desc_en": "Always shows up when there is desserts."
+ },
+ {
+  "id": "kawaii_24",
+  "c": "kawaii",
+  "r": 2,
+  "shape": "tri",
+  "col": [
+   "#FF5252",
+   "#66BB6A",
+   "#212121"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks",
+   "spots"
+  ],
+  "size": 1.14,
+  "w": 1.23,
+  "name_es": "Sandía Rebanada",
+  "name_en": "Watermelon Slice",
+  "desc_es": "Un clásico de los postres que no te puedes perder.",
+  "desc_en": "A classic of desserts you can't miss."
  },
  {
   "id": "kawaii_25",
@@ -4545,23 +4550,24 @@
   "r": 3,
   "shape": "cup",
   "col": [
-   "#4DFFA3",
-   "#E3FFF1",
-   "#15D868"
+   "#FFD54F",
+   "#FFF3E0",
+   "#FF6E40"
   ],
   "f": [
    "crown",
+   "candles",
    "eyes",
    "smile",
    "cheeks",
-   "steam"
+   "rainbow"
   ],
-  "size": 1.3,
-  "w": 1.3,
+  "size": 1.27,
+  "w": 1.29,
   "name_es": "Banquete Mini",
   "name_en": "Mini Feast",
-  "desc_es": "Nadie sabe de donde viene, solo que adora los postres.",
-  "desc_en": "Nobody knows where it comes from, only that it adores desserts."
+  "desc_es": "Dicen que trae suerte si lo tuyo es los postres.",
+  "desc_en": "They say it brings luck if you're into desserts."
  },
  {
   "id": "robots_14",
@@ -4569,31 +4575,31 @@
   "r": 0,
   "shape": "robot",
   "col": [
-   "#9092AE",
-   "#D0D1DC",
-   "#8BFF4F"
+   "#B0BEC5",
+   "#FFB300",
+   "#455A64"
   ],
   "f": [
-   "antenna",
+   "gears",
    "eyes_big",
-   "screen"
+   "antenna"
   ],
-  "size": 0.94,
-  "w": 1.0,
+  "size": 0.96,
+  "w": 0.85,
   "name_es": "Robot Tuerca",
   "name_en": "Nut Robot",
-  "desc_es": "Le encanta los engranajes.",
-  "desc_en": "Loves gears."
+  "desc_es": "Su mundo gira en torno a los engranajes.",
+  "desc_en": "Its world revolves around gears."
  },
  {
   "id": "robots_15",
   "c": "robots",
   "r": 0,
-  "shape": "capsule",
+  "shape": "box",
   "col": [
-   "#8480CB",
-   "#E3E2F2",
-   "#220069"
+   "#90CAF9",
+   "#E3F2FD",
+   "#1565C0"
   ],
   "f": [
    "antenna",
@@ -4601,7 +4607,7 @@
    "smile"
   ],
   "size": 1.0,
-  "w": 0.9,
+  "w": 0.97,
   "name_es": "Cubito Bip",
   "name_en": "Beep Cube",
   "desc_es": "Siempre aparece cuando hay los engranajes.",
@@ -4613,63 +4619,65 @@
   "r": 0,
   "shape": "disc",
   "col": [
-   "#65FF86",
-   "#C3FFD0",
-   "#4F3740"
+   "#CFD8DC",
+   "#69F0AE",
+   "#37474F"
   ],
   "f": [
    "propellers",
-   "eyes_big"
+   "eyes_big",
+   "lights"
   ],
-  "size": 1.06,
-  "w": 0.7,
+  "size": 1.04,
+  "w": 0.93,
   "name_es": "Dron Amigo",
   "name_en": "Friendly Drone",
-  "desc_es": "Un clasico de los engranajes que no te puedes perder.",
+  "desc_es": "Un clásico de los engranajes que no te puedes perder.",
   "desc_en": "A classic of gears you can't miss."
  },
  {
   "id": "robots_17",
   "c": "robots",
   "r": 0,
-  "shape": "box",
+  "shape": "capsule",
   "col": [
-   "#C5B0B5",
-   "#9CFFDE",
-   "#7A5654"
+   "#66BB6A",
+   "#C8E6C9",
+   "#1B5E20"
   ],
   "f": [
-   "slots",
    "eyes_big",
-   "smile"
+   "smile",
+   "stripes"
   ],
-  "size": 1.02,
-  "w": 1.1,
-  "name_es": "Latita Pila",
-  "name_en": "Battery Tin",
-  "desc_es": "Dicen que trae suerte a quien ama los engranajes.",
-  "desc_en": "They say it brings luck to those who love gears."
+  "size": 0.98,
+  "w": 0.89,
+  "name_es": "Latita Reciclada",
+  "name_en": "Recycled Can",
+  "desc_es": "Dicen que trae suerte si lo tuyo es los engranajes.",
+  "desc_en": "They say it brings luck if you're into gears."
  },
  {
   "id": "robots_18",
   "c": "robots",
   "r": 0,
-  "shape": "disc",
+  "shape": "robot",
   "col": [
-   "#F5AF42",
-   "#FBE5C1",
-   "#C0BF15"
+   "#FFAB91",
+   "#FFE0B2",
+   "#BF360C"
   ],
   "f": [
-   "eyes_big",
-   "lights"
+   "antenna",
+   "screen",
+   "eyes_big"
   ],
-  "size": 1.13,
-  "w": 1.0,
+  "size": 1.02,
+  "w": 0.85,
   "name_es": "Robot Antena",
   "name_en": "Antenna Robot",
-  "desc_es": "Es el favorito de quienes aman los engranajes.",
-  "desc_en": "A favorite of anyone who loves gears."
+  "desc_es": "Es el favorito de quienes viven por los engranajes.",
+  "desc_en": "A favorite of anyone who lives for gears."
  },
  {
   "id": "robots_19",
@@ -4677,44 +4685,43 @@
   "r": 1,
   "shape": "robot",
   "col": [
-   "#9DDBAD",
-   "#E8F6ED",
-   "#27A05D"
+   "#7986CB",
+   "#C5CAE9",
+   "#283593"
   ],
   "f": [
-   "ears_point",
-   "tail",
-   "eyes_big",
-   "whiskers"
+   "visor",
+   "gears",
+   "antenna"
   ],
-  "size": 0.94,
-  "w": 0.9,
+  "size": 1.05,
+  "w": 1.12,
   "name_es": "Mecano Alegre",
   "name_en": "Cheerful Mecha",
-  "desc_es": "Nadie sabe de donde viene, solo que adora los engranajes.",
-  "desc_en": "Nobody knows where it comes from, only that it adores gears."
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a los engranajes.",
+  "desc_en": "Nobody knows where it comes from, but it points to gears."
  },
  {
   "id": "robots_20",
   "c": "robots",
   "r": 1,
-  "shape": "robot",
+  "shape": "box",
   "col": [
-   "#FF4DFD",
-   "#FFBAFE",
-   "#E600D6"
+   "#263238",
+   "#69F0AE",
+   "#00BFA5"
   ],
   "f": [
-   "visor",
-   "antenna",
-   "gears"
+   "panels",
+   "slots",
+   "eyes_big"
   ],
-  "size": 1.1,
-  "w": 1.3,
+  "size": 1.09,
+  "w": 1.08,
   "name_es": "Chip Veloz",
   "name_en": "Fast Chip",
-  "desc_es": "Le encanta los engranajes.",
-  "desc_en": "Loves gears."
+  "desc_es": "Compañero ideal para hablar de los engranajes.",
+  "desc_en": "The perfect companion for talking about gears."
  },
  {
   "id": "robots_21",
@@ -4722,43 +4729,44 @@
   "r": 1,
   "shape": "robot",
   "col": [
-   "#FF6158",
-   "#FFCDCA",
-   "#F51727"
+   "#ECEFF1",
+   "#80D8FF",
+   "#455A64"
   ],
   "f": [
-   "bolt",
+   "halo",
+   "screen",
    "eyes_big",
-   "screen"
+   "gloss"
   ],
-  "size": 1.06,
-  "w": 1.0,
+  "size": 1.13,
+  "w": 1.04,
   "name_es": "Androide Nube",
   "name_en": "Cloud Android",
-  "desc_es": "Siempre aparece cuando hay los engranajes.",
-  "desc_en": "Always shows up when there is gears."
+  "desc_es": "Aparece en cualquier historia sobre los engranajes.",
+  "desc_en": "Shows up in every story about gears."
  },
  {
   "id": "robots_22",
   "c": "robots",
   "r": 1,
-  "shape": "robot",
+  "shape": "box",
   "col": [
-   "#A17F80",
-   "#D7CACA",
-   "#5D4037"
+   "#42A5F5",
+   "#FFEB3B",
+   "#0D47A1"
   ],
   "f": [
-   "ears_point",
-   "tail",
-   "eyes_big"
+   "slots",
+   "eyes_big",
+   "smile"
   ],
-  "size": 1.02,
-  "w": 1.1,
-  "name_es": "Robot Cocinero",
-  "name_en": "Chef Robot",
-  "desc_es": "Un clasico de los engranajes que no te puedes perder.",
-  "desc_en": "A classic of gears you can't miss."
+  "size": 1.07,
+  "w": 1.0,
+  "name_es": "Robot Cartero",
+  "name_en": "Mail Robot",
+  "desc_es": "Su mundo gira en torno a los engranajes.",
+  "desc_en": "Its world revolves around gears."
  },
  {
   "id": "robots_23",
@@ -4766,22 +4774,22 @@
   "r": 2,
   "shape": "robot",
   "col": [
-   "#80A7EA",
-   "#E3EBFA",
-   "#000EC1"
+   "#FFC107",
+   "#FFF8E1",
+   "#FF6F00"
   ],
   "f": [
-   "gloss",
-   "eyes_big",
-   "halo",
-   "screen"
+   "visor",
+   "horns",
+   "gears",
+   "gloss"
   ],
-  "size": 1.18,
-  "w": 1.1,
+  "size": 1.2,
+  "w": 1.27,
   "name_es": "Centinela Dorado",
   "name_en": "Golden Sentinel",
-  "desc_es": "Dicen que trae suerte a quien ama los engranajes.",
-  "desc_en": "They say it brings luck to those who love gears."
+  "desc_es": "Siempre aparece cuando hay los engranajes.",
+  "desc_en": "Always shows up when there is gears."
  },
  {
   "id": "robots_24",
@@ -4789,22 +4797,22 @@
   "r": 2,
   "shape": "robot",
   "col": [
-   "#CCEF50",
-   "#FAFFD2",
-   "#212121"
+   "#1976D2",
+   "#90CAF9",
+   "#0D47A1"
   ],
   "f": [
-   "horns",
    "visor",
+   "bolt",
    "gears",
    "antenna"
   ],
-  "size": 1.32,
-  "w": 1.8,
-  "name_es": "Titan Pixel",
-  "name_en": "Pixel Titan",
-  "desc_es": "Es el favorito de quienes aman los engranajes.",
-  "desc_en": "A favorite of anyone who loves gears."
+  "size": 1.14,
+  "w": 1.23,
+  "name_es": "Titán Cobalto",
+  "name_en": "Cobalt Titan",
+  "desc_es": "Un clásico de los engranajes que no te puedes perder.",
+  "desc_en": "A classic of gears you can't miss."
  },
  {
   "id": "robots_25",
@@ -4812,23 +4820,22 @@
   "r": 3,
   "shape": "robot",
   "col": [
-   "#4FFFB5",
-   "#E4FFF4",
-   "#00FF8D"
+   "#212121",
+   "#7C4DFF",
+   "#FFD600"
   ],
   "f": [
-   "crown",
+   "halo",
    "visor",
-   "antenna",
-   "gears",
+   "glitch",
    "gloss"
   ],
-  "size": 1.4,
-  "w": 1.7,
+  "size": 1.27,
+  "w": 1.29,
   "name_es": "Robot Eclipse",
   "name_en": "Eclipse Robot",
-  "desc_es": "Nadie sabe de donde viene, solo que adora los engranajes.",
-  "desc_en": "Nobody knows where it comes from, only that it adores gears."
+  "desc_es": "Dicen que trae suerte si lo tuyo es los engranajes.",
+  "desc_en": "They say it brings luck if you're into gears."
  },
  {
   "id": "dino_14",
@@ -4836,9 +4843,9 @@
   "r": 0,
   "shape": "dino",
   "col": [
-   "#66BBA0",
-   "#CBE6DD",
-   "#2E7D7B"
+   "#66BB6A",
+   "#C8E6C9",
+   "#33691E"
   ],
   "f": [
    "eyes",
@@ -4846,12 +4853,12 @@
    "tail",
    "spikes"
   ],
-  "size": 0.99,
-  "w": 1.0,
-  "name_es": "Rex Chiquito",
-  "name_en": "Little Rex",
-  "desc_es": "Le encanta la prehistoria.",
-  "desc_en": "Loves prehistory."
+  "size": 0.96,
+  "w": 0.85,
+  "name_es": "Tiranito Verde",
+  "name_en": "Green Tyrant",
+  "desc_es": "Su mundo gira en torno a la prehistoria.",
+  "desc_en": "Its world revolves around prehistory."
  },
  {
   "id": "dino_15",
@@ -4859,9 +4866,9 @@
   "r": 0,
   "shape": "dino",
   "col": [
-   "#79FF4D",
-   "#CBFFBA",
-   "#2CE600"
+   "#42A5F5",
+   "#BBDEFB",
+   "#1565C0"
   ],
   "f": [
    "eyes",
@@ -4869,10 +4876,10 @@
    "horns",
    "tail"
   ],
-  "size": 1.05,
-  "w": 1.1,
-  "name_es": "Trice Verde",
-  "name_en": "Green Trice",
+  "size": 1.0,
+  "w": 0.97,
+  "name_es": "Tricera Azul",
+  "name_en": "Blue Trike",
   "desc_es": "Siempre aparece cuando hay la prehistoria.",
   "desc_en": "Always shows up when there is prehistory."
  },
@@ -4882,52 +4889,32 @@
   "r": 0,
   "shape": "dino",
   "col": [
-   "#A24DB6",
-   "#D8B6DF",
-   "#690060"
+   "#F06292",
+   "#FFC1E3",
+   "#AD1457"
   ],
   "f": [
    "eyes",
    "smile",
-   "tail",
-   "longneck"
+   "spikes",
+   "tail"
   ],
-  "size": 1.17,
-  "w": 1.0,
+  "size": 1.04,
+  "w": 0.93,
   "name_es": "Estegosaurio Flor",
   "name_en": "Flower Stego",
-  "desc_es": "Un clasico de la prehistoria que no te puedes perder.",
+  "desc_es": "Un clásico de la prehistoria que no te puedes perder.",
   "desc_en": "A classic of prehistory you can't miss."
  },
  {
   "id": "dino_17",
   "c": "dino",
   "r": 0,
-  "shape": "drop",
-  "col": [
-   "#E0E0E0",
-   "#C4AAD6",
-   "#752E7D"
-  ],
-  "f": [
-   "spots"
-  ],
-  "size": 0.92,
-  "w": 0.9,
-  "name_es": "Raptor Veloz",
-  "name_en": "Swift Raptor",
-  "desc_es": "Dicen que trae suerte a quien ama la prehistoria.",
-  "desc_en": "They say it brings luck to those who love prehistory."
- },
- {
-  "id": "dino_18",
-  "c": "dino",
-  "r": 0,
   "shape": "dino",
   "col": [
-   "#8FF4E6",
-   "#E6FCF9",
-   "#0E8884"
+   "#FF8A65",
+   "#FFE0B2",
+   "#BF360C"
   ],
   "f": [
    "eyes",
@@ -4935,12 +4922,34 @@
    "tail",
    "feathers"
   ],
-  "size": 1.03,
-  "w": 0.9,
-  "name_es": "Huevo Moteado",
-  "name_en": "Spotted Egg",
-  "desc_es": "Es el favorito de quienes aman la prehistoria.",
-  "desc_en": "A favorite of anyone who loves prehistory."
+  "size": 0.98,
+  "w": 0.89,
+  "name_es": "Raptor Veloz",
+  "name_en": "Swift Raptor",
+  "desc_es": "Dicen que trae suerte si lo tuyo es la prehistoria.",
+  "desc_en": "They say it brings luck if you're into prehistory."
+ },
+ {
+  "id": "dino_18",
+  "c": "dino",
+  "r": 0,
+  "shape": "drop",
+  "col": [
+   "#C5E1A5",
+   "#FFF9C4",
+   "#689F38"
+  ],
+  "f": [
+   "stripes",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.02,
+  "w": 0.85,
+  "name_es": "Huevo Rayado",
+  "name_en": "Striped Egg",
+  "desc_es": "Es el favorito de quienes viven por la prehistoria.",
+  "desc_en": "A favorite of anyone who lives for prehistory."
  },
  {
   "id": "dino_19",
@@ -4948,22 +4957,22 @@
   "r": 1,
   "shape": "dino",
   "col": [
-   "#D9F629",
-   "#F3FCBA",
-   "#439B01"
+   "#9CCC65",
+   "#DCEDC8",
+   "#558B2F"
   ],
   "f": [
-   "wings",
-   "beak",
    "eyes",
-   "smile"
+   "smile",
+   "longneck",
+   "tail"
   ],
-  "size": 1.03,
-  "w": 0.8,
+  "size": 1.05,
+  "w": 1.12,
   "name_es": "Braqui Largo",
   "name_en": "Long Brachi",
-  "desc_es": "Nadie sabe de donde viene, solo que adora la prehistoria.",
-  "desc_en": "Nobody knows where it comes from, only that it adores prehistory."
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a la prehistoria.",
+  "desc_en": "Nobody knows where it comes from, but it points to prehistory."
  },
  {
   "id": "dino_20",
@@ -4971,44 +4980,45 @@
   "r": 1,
   "shape": "dino",
   "col": [
-   "#AF50EF",
-   "#E8D2FF",
-   "#A51CB7"
+   "#90CAF9",
+   "#E3F2FD",
+   "#1976D2"
   ],
   "f": [
+   "wings",
+   "beak",
    "eyes",
-   "smile",
-   "tail",
-   "sail"
+   "smile"
   ],
-  "size": 1.2,
-  "w": 1.3,
+  "size": 1.09,
+  "w": 1.08,
   "name_es": "Ptero Nube",
   "name_en": "Cloud Ptero",
-  "desc_es": "Le encanta la prehistoria.",
-  "desc_en": "Loves prehistory."
+  "desc_es": "Compañero ideal para hablar de la prehistoria.",
+  "desc_en": "The perfect companion for talking about prehistory."
  },
  {
   "id": "dino_21",
   "c": "dino",
   "r": 1,
-  "shape": "ball",
+  "shape": "dino",
   "col": [
-   "#FFE2E1",
-   "#D5C189",
-   "#7D8B2F"
+   "#8D6E63",
+   "#D7CCC8",
+   "#4E342E"
   ],
   "f": [
-   "shellmark",
    "eyes",
-   "smile"
+   "armor",
+   "spikes",
+   "tail"
   ],
-  "size": 1.06,
-  "w": 0.9,
+  "size": 1.13,
+  "w": 1.04,
   "name_es": "Anquilo Casco",
   "name_en": "Helmet Anky",
-  "desc_es": "Siempre aparece cuando hay la prehistoria.",
-  "desc_en": "Always shows up when there is prehistory."
+  "desc_es": "Aparece en cualquier historia sobre la prehistoria.",
+  "desc_en": "Shows up in every story about prehistory."
  },
  {
   "id": "dino_22",
@@ -5016,22 +5026,22 @@
   "r": 1,
   "shape": "dino",
   "col": [
-   "#8D6663",
-   "#D7CBCA",
-   "#3E2A23"
+   "#EFEBE9",
+   "#BCAAA4",
+   "#6D4C41"
   ],
   "f": [
+   "bones",
    "eyes",
-   "spikes",
    "tail",
-   "armor"
+   "spikes"
   ],
-  "size": 1.16,
-  "w": 1.6,
-  "name_es": "Dino Fosil",
+  "size": 1.07,
+  "w": 1.0,
+  "name_es": "Dino Fósil",
   "name_en": "Fossil Dino",
-  "desc_es": "Un clasico de la prehistoria que no te puedes perder.",
-  "desc_en": "A classic of prehistory you can't miss."
+  "desc_es": "Su mundo gira en torno a la prehistoria.",
+  "desc_en": "Its world revolves around prehistory."
  },
  {
   "id": "dino_23",
@@ -5039,23 +5049,22 @@
   "r": 2,
   "shape": "dino",
   "col": [
-   "#80A7EA",
-   "#E3EBFA",
-   "#000EC1"
+   "#26A69A",
+   "#B2DFDB",
+   "#004D40"
   ],
   "f": [
-   "gloss",
+   "sail",
    "eyes",
    "smile",
-   "tail",
-   "spikes"
+   "tail"
   ],
-  "size": 1.24,
-  "w": 1.2,
+  "size": 1.2,
+  "w": 1.27,
   "name_es": "Espino Vela",
   "name_en": "Sail Spino",
-  "desc_es": "Dicen que trae suerte a quien ama la prehistoria.",
-  "desc_en": "They say it brings luck to those who love prehistory."
+  "desc_es": "Siempre aparece cuando hay la prehistoria.",
+  "desc_en": "Always shows up when there is prehistory."
  },
  {
   "id": "dino_24",
@@ -5063,23 +5072,24 @@
   "r": 2,
   "shape": "dino",
   "col": [
-   "#56FF00",
-   "#A7FF8E",
-   "#59BF0C"
+   "#FFD54F",
+   "#FFF8E1",
+   "#FF8F00"
   ],
   "f": [
    "crown",
+   "gloss",
    "eyes",
    "smile",
    "tail",
    "spikes"
   ],
-  "size": 1.32,
-  "w": 1.7,
+  "size": 1.14,
+  "w": 1.23,
   "name_es": "Rex Dorado",
   "name_en": "Golden Rex",
-  "desc_es": "Es el favorito de quienes aman la prehistoria.",
-  "desc_en": "A favorite of anyone who loves prehistory."
+  "desc_es": "Un clásico de la prehistoria que no te puedes perder.",
+  "desc_en": "A classic of prehistory you can't miss."
  },
  {
   "id": "dino_25",
@@ -5087,24 +5097,24 @@
   "r": 3,
   "shape": "dino",
   "col": [
-   "#4FFFBA",
-   "#E4FFF5",
-   "#00FF95"
+   "#5C6BC0",
+   "#B39DDB",
+   "#FFEB3B"
   ],
   "f": [
-   "bones",
+   "wings",
    "gloss",
    "eyes",
+   "smile",
    "tail",
-   "spikes",
-   "crown"
+   "spikes"
   ],
-  "size": 1.4,
-  "w": 1.8,
+  "size": 1.27,
+  "w": 1.29,
   "name_es": "Dino Cósmico",
   "name_en": "Cosmic Dino",
-  "desc_es": "Nadie sabe de donde viene, solo que adora la prehistoria.",
-  "desc_en": "Nobody knows where it comes from, only that it adores prehistory."
+  "desc_es": "Dicen que trae suerte si lo tuyo es la prehistoria.",
+  "desc_en": "They say it brings luck if you're into prehistory."
  },
  {
   "id": "music_14",
@@ -5112,21 +5122,21 @@
   "r": 0,
   "shape": "ball",
   "col": [
-   "#FB40AA",
-   "#F8CEC1",
-   "#9A1B5B"
+   "#CE93D8",
+   "#F3E5F5",
+   "#6A1B9A"
   ],
   "f": [
    "note",
    "eyes",
    "smile"
   ],
-  "size": 0.89,
-  "w": 0.8,
-  "name_es": "Nota Saltarina",
-  "name_en": "Jumping Note",
-  "desc_es": "Le encanta la musica.",
-  "desc_en": "Loves music."
+  "size": 0.96,
+  "w": 0.85,
+  "name_es": "Corchea Bailona",
+  "name_en": "Dancing Eighth",
+  "desc_es": "Su mundo gira en torno a la música.",
+  "desc_en": "Its world revolves around music."
  },
  {
   "id": "music_15",
@@ -5134,42 +5144,42 @@
   "r": 0,
   "shape": "disc",
   "col": [
-   "#B9EF50",
-   "#F5FFD2",
-   "#57B71C"
+   "#EF5350",
+   "#FFCDD2",
+   "#B71C1C"
   ],
   "f": [
    "drumhead",
    "eyes",
    "smile"
   ],
-  "size": 1.1,
-  "w": 1.1,
-  "name_es": "Tambor Pum",
+  "size": 1.0,
+  "w": 0.97,
+  "name_es": "Bombo Pum",
   "name_en": "Boom Drum",
-  "desc_es": "Siempre aparece cuando hay la musica.",
+  "desc_es": "Siempre aparece cuando hay la música.",
   "desc_en": "Always shows up when there is music."
  },
  {
   "id": "music_16",
   "c": "music",
   "r": 0,
-  "shape": "capsule",
+  "shape": "ball",
   "col": [
-   "#4DFFAC",
-   "#BAFFDF",
-   "#00E688"
+   "#29B6F6",
+   "#B3E5FC",
+   "#01579B"
   ],
   "f": [
-   "stripes",
+   "headphones",
    "eyes",
    "smile"
   ],
-  "size": 1.01,
-  "w": 0.8,
+  "size": 1.04,
+  "w": 0.93,
   "name_es": "Casco Beat",
   "name_en": "Beat Headphones",
-  "desc_es": "Un clasico de la musica que no te puedes perder.",
+  "desc_es": "Un clásico de la música que no te puedes perder.",
   "desc_en": "A classic of music you can't miss."
  },
  {
@@ -5178,63 +5188,65 @@
   "r": 0,
   "shape": "box",
   "col": [
-   "#C2B057",
-   "#E9E3C8",
-   "#3B7CFF"
+   "#ECEFF1",
+   "#FF4081",
+   "#263238"
   ],
   "f": [
-   "knobs",
-   "keys"
+   "keys",
+   "knobs"
   ],
-  "size": 0.97,
-  "w": 1.0,
-  "name_es": "Teclado Mini",
+  "size": 0.98,
+  "w": 0.89,
+  "name_es": "Pianito Mini",
   "name_en": "Mini Keys",
-  "desc_es": "Dicen que trae suerte a quien ama la musica.",
-  "desc_en": "They say it brings luck to those who love music."
+  "desc_es": "Dicen que trae suerte si lo tuyo es la música.",
+  "desc_en": "They say it brings luck if you're into music."
  },
  {
   "id": "music_18",
   "c": "music",
   "r": 0,
-  "shape": "ball",
+  "shape": "disc",
   "col": [
-   "#DA5526",
-   "#F2C7B8",
-   "#643100"
+   "#FFB74D",
+   "#FFE0B2",
+   "#E65100"
   ],
   "f": [
-   "headphones",
+   "drumhead",
    "eyes",
-   "smile"
+   "smile",
+   "glow"
   ],
-  "size": 1.03,
-  "w": 0.9,
-  "name_es": "Maraca Alegre",
-  "name_en": "Happy Maraca",
-  "desc_es": "Es el favorito de quienes aman la musica.",
-  "desc_en": "A favorite of anyone who loves music."
+  "size": 1.02,
+  "w": 0.85,
+  "name_es": "Pandereta Feliz",
+  "name_en": "Happy Tambourine",
+  "desc_es": "Es el favorito de quienes viven por la música.",
+  "desc_en": "A favorite of anyone who lives for music."
  },
  {
   "id": "music_19",
   "c": "music",
   "r": 1,
-  "shape": "box",
+  "shape": "capsule",
   "col": [
-   "#FFFFFF",
-   "#212121",
-   "#405FFF"
+   "#FFB74D",
+   "#FFE0B2",
+   "#6D4C41"
   ],
   "f": [
-   "keys",
-   "rainbow"
+   "strings",
+   "eyes",
+   "smile"
   ],
-  "size": 1.13,
-  "w": 1.2,
-  "name_es": "Guitarra Dulce",
-  "name_en": "Sweet Guitar",
-  "desc_es": "Nadie sabe de donde viene, solo que adora la musica.",
-  "desc_en": "Nobody knows where it comes from, only that it adores music."
+  "size": 1.05,
+  "w": 1.12,
+  "name_es": "Ukelele Dulce",
+  "name_en": "Sweet Ukulele",
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a la música.",
+  "desc_en": "Nobody knows where it comes from, but it points to music."
  },
  {
   "id": "music_20",
@@ -5242,20 +5254,21 @@
   "r": 1,
   "shape": "disc",
   "col": [
-   "#212121",
-   "#53D2FB",
+   "#263238",
+   "#FF4081",
    "#FFFFFF"
   ],
   "f": [
    "grooves",
+   "hole",
    "gloss"
   ],
-  "size": 1.1,
-  "w": 1.0,
-  "name_es": "Disco Vinilo",
-  "name_en": "Vinyl Disc",
-  "desc_es": "Le encanta la musica.",
-  "desc_en": "Loves music."
+  "size": 1.09,
+  "w": 1.08,
+  "name_es": "Disco Pop",
+  "name_en": "Pop Record",
+  "desc_es": "Compañero ideal para hablar de la música.",
+  "desc_en": "The perfect companion for talking about music."
  },
  {
   "id": "music_21",
@@ -5263,88 +5276,89 @@
   "r": 1,
   "shape": "box",
   "col": [
-   "#547A66",
-   "#DE53FF",
-   "#FF7F3B"
+   "#311B92",
+   "#00E5FF",
+   "#FF4081"
   ],
   "f": [
-   "pads",
-   "eyes",
-   "smile"
+   "knobs",
+   "keys",
+   "gloss"
   ],
-  "size": 1.17,
-  "w": 1.1,
-  "name_es": "Sinte Neon",
+  "size": 1.13,
+  "w": 1.04,
+  "name_es": "Sinte Neón",
   "name_en": "Neon Synth",
-  "desc_es": "Siempre aparece cuando hay la musica.",
-  "desc_en": "Always shows up when there is music."
+  "desc_es": "Aparece en cualquier historia sobre la música.",
+  "desc_en": "Shows up in every story about music."
  },
  {
   "id": "music_22",
   "c": "music",
   "r": 1,
-  "shape": "capsule",
+  "shape": "cone",
   "col": [
-   "#FF4347",
-   "#FFC3C4",
-   "#3E2823"
+   "#FFD54F",
+   "#FFF59D",
+   "#FF8F00"
   ],
   "f": [
-   "strings",
+   "stars",
    "eyes",
-   "smile"
+   "smile",
+   "gloss"
   ],
   "size": 1.07,
-  "w": 1.1,
+  "w": 1.0,
   "name_es": "Trompeta Sol",
   "name_en": "Sun Trumpet",
-  "desc_es": "Un clasico de la musica que no te puedes perder.",
-  "desc_en": "A classic of music you can't miss."
+  "desc_es": "Su mundo gira en torno a la música.",
+  "desc_en": "Its world revolves around music."
  },
  {
   "id": "music_23",
   "c": "music",
   "r": 2,
-  "shape": "blob",
+  "shape": "box",
   "col": [
-   "#BC47A0",
-   "#E7C2DE",
-   "#8C147B"
+   "#37474F",
+   "#E040FB",
+   "#76FF03"
   ],
   "f": [
-   "tentacles",
-   "headphones",
-   "eyes",
+   "knobs",
+   "eyes_big",
    "smile"
   ],
-  "size": 1.34,
-  "w": 1.2,
+  "size": 1.2,
+  "w": 1.27,
   "name_es": "Altavoz Latido",
   "name_en": "Heartbeat Speaker",
-  "desc_es": "Dicen que trae suerte a quien ama la musica.",
-  "desc_en": "They say it brings luck to those who love music."
+  "desc_es": "Siempre aparece cuando hay la música.",
+  "desc_en": "Always shows up when there is music."
  },
  {
   "id": "music_24",
   "c": "music",
   "r": 2,
-  "shape": "box",
+  "shape": "capsule",
   "col": [
-   "#40374F",
-   "#76AEF0",
-   "#C5FF52"
+   "#FF8A65",
+   "#FFE0B2",
+   "#4E342E"
   ],
   "f": [
-   "knobs",
-   "cables",
-   "keys"
+   "strings",
+   "eyes",
+   "smile",
+   "gloss"
   ],
-  "size": 1.22,
-  "w": 1.5,
-  "name_es": "Violin Aurora",
+  "size": 1.14,
+  "w": 1.23,
+  "name_es": "Violín Aurora",
   "name_en": "Aurora Violin",
-  "desc_es": "Es el favorito de quienes aman la musica.",
-  "desc_en": "A favorite of anyone who loves music."
+  "desc_es": "Un clásico de la música que no te puedes perder.",
+  "desc_en": "A classic of music you can't miss."
  },
  {
   "id": "music_25",
@@ -5352,457 +5366,31 @@
   "r": 3,
   "shape": "box",
   "col": [
-   "#4FFFBD",
-   "#E4FFF5",
-   "#00FF99"
+   "#1A237E",
+   "#FFFFFF",
+   "#FFD54F"
   ],
   "f": [
-   "knobs",
    "keys",
    "crown",
    "gloss"
   ],
-  "size": 1.4,
-  "w": 1.6,
+  "size": 1.27,
+  "w": 1.29,
   "name_es": "Piano Estelar",
   "name_en": "Starry Piano",
-  "desc_es": "Nadie sabe de donde viene, solo que adora la musica.",
-  "desc_en": "Nobody knows where it comes from, only that it adores music."
- },
- {
-  "id": "retro_14",
-  "c": "retro",
-  "r": 0,
-  "shape": "pixel",
-  "col": [
-   "#FF5317",
-   "#FFC98D",
-   "#FFFFFF"
-  ],
-  "f": [],
-  "size": 0.94,
-  "w": 0.8,
-  "name_es": "Invasor Pixel",
-  "name_en": "Pixel Invader",
-  "desc_es": "Le encanta los videojuegos.",
-  "desc_en": "Loves video games.",
-  "px": "11111111/.111111./21111112/21111112/111..111/11111111/.121121./11.11.11"
- },
- {
-  "id": "retro_15",
-  "c": "retro",
-  "r": 0,
-  "shape": "pixel",
-  "col": [
-   "#00FF05",
-   "#A7FFAE",
-   "#15FF00"
-  ],
-  "f": [],
-  "size": 0.95,
-  "w": 0.9,
-  "name_es": "Fantasma 8 bits",
-  "name_en": "8-bit Ghost",
-  "desc_es": "Siempre aparece cuando hay los videojuegos.",
-  "desc_en": "Always shows up when there is video games.",
-  "px": "12211221/122..221/12111121/11.11.11/1.1..1.1/111..111/12....21/.212212."
- },
- {
-  "id": "retro_16",
-  "c": "retro",
-  "r": 0,
-  "shape": "pixel",
-  "col": [
-   "#32D500",
-   "#9FFF8D",
-   "#372E7D"
-  ],
-  "f": [],
-  "size": 1.06,
-  "w": 0.8,
-  "name_es": "Moneda Giratoria",
-  "name_en": "Spinning Coin",
-  "desc_es": "Un clasico de los videojuegos que no te puedes perder.",
-  "desc_en": "A classic of video games you can't miss.",
-  "px": "12....21/12111121/11211211/1..11..1/11111111/.1.11.1./11122111/.121121."
- },
- {
-  "id": "retro_17",
-  "c": "retro",
-  "r": 0,
-  "shape": "pixel",
-  "col": [
-   "#0308FF",
-   "#9BA6FF",
-   "#511B5E"
-  ],
-  "f": [],
-  "size": 0.97,
-  "w": 0.9,
-  "name_es": "Espada Pixel",
-  "name_en": "Pixel Sword",
-  "desc_es": "Dicen que trae suerte a quien ama los videojuegos.",
-  "desc_en": "They say it brings luck to those who love video games.",
-  "px": "2.2112.2/.121121./11122111/22111122/21111112/11211211/1..11..1/11122111"
- },
- {
-  "id": "retro_18",
-  "c": "retro",
-  "r": 0,
-  "shape": "pixel",
-  "col": [
-   "#603BFF",
-   "#D4CAFF",
-   "#2F00FF"
-  ],
-  "f": [],
-  "size": 1.03,
-  "w": 0.8,
-  "name_es": "Cohete Retro",
-  "name_en": "Retro Rocket",
-  "desc_es": "Es el favorito de quienes aman los videojuegos.",
-  "desc_en": "A favorite of anyone who loves video games.",
-  "px": "111..111/1.1111.1/11111111/22.11.22/1..11..1/11111111/1.1111.1/1.1111.1"
- },
- {
-  "id": "retro_19",
-  "c": "retro",
-  "r": 1,
-  "shape": "pixel",
-  "col": [
-   "#CCFF40",
-   "#F7FEE4",
-   "#212121"
-  ],
-  "f": [],
-  "size": 0.99,
-  "w": 0.9,
-  "name_es": "Slime Verde",
-  "name_en": "Green Slime",
-  "desc_es": "Nadie sabe de donde viene, solo que adora los videojuegos.",
-  "desc_en": "Nobody knows where it comes from, only that it adores video games.",
-  "px": ".121121./12211221/11222211/1......1/21111112/1.1111.1/12122121/11211211"
- },
- {
-  "id": "retro_20",
-  "c": "retro",
-  "r": 1,
-  "shape": "pixel",
-  "col": [
-   "#FF4FC3",
-   "#FFE4F6",
-   "#5D3759"
-  ],
-  "f": [],
-  "size": 1.0,
-  "w": 0.9,
-  "name_es": "Cartucho Mini",
-  "name_en": "Mini Cartridge",
-  "desc_es": "Le encanta los videojuegos.",
-  "desc_en": "Loves video games.",
-  "px": ".112211./21211212/21222212/.112211./.111111./12.22.21/.122221./21.22.12"
- },
- {
-  "id": "retro_21",
-  "c": "retro",
-  "r": 1,
-  "shape": "pixel",
-  "col": [
-   "#88CEFF",
-   "#E8F0F6",
-   "#4D91FF"
-  ],
-  "f": [],
-  "size": 1.06,
-  "w": 0.9,
-  "name_es": "Joystick Veloz",
-  "name_en": "Speedy Joystick",
-  "desc_es": "Siempre aparece cuando hay los videojuegos.",
-  "desc_en": "Always shows up when there is video games.",
-  "px": "11....11/212..212/.112211./22211222/11222211/12122121/12111121/11.11.11"
- },
- {
-  "id": "retro_22",
-  "c": "retro",
-  "r": 1,
-  "shape": "pixel",
-  "col": [
-   "#00E649",
-   "#BFF6C4",
-   "#FF172B"
-  ],
-  "f": [],
-  "size": 1.02,
-  "w": 1.0,
-  "name_es": "Heroe Pixel",
-  "name_en": "Pixel Hero",
-  "desc_es": "Un clasico de los videojuegos que no te puedes perder.",
-  "desc_en": "A classic of video games you can't miss.",
-  "px": ".11..11./11.11.11/11111111/11.11.11/11111111/12111121/11111111/.1.11.1."
- },
- {
-  "id": "retro_23",
-  "c": "retro",
-  "r": 2,
-  "shape": "pixel",
-  "col": [
-   "#EFA150",
-   "#FFE4D2",
-   "#212121"
-  ],
-  "f": [],
-  "size": 1.24,
-  "w": 1.2,
-  "name_es": "Jefe Final",
-  "name_en": "Final Boss",
-  "desc_es": "Dicen que trae suerte a quien ama los videojuegos.",
-  "desc_en": "They say it brings luck to those who love video games.",
-  "px": "1.1111.1/22122122/..1..1../.11..11./11111111/11122111/22111122/.1.11.1."
- },
- {
-  "id": "retro_24",
-  "c": "retro",
-  "r": 2,
-  "shape": "pixel",
-  "col": [
-   "#D5CFDC",
-   "#9F93AE",
-   "#00FF20"
-  ],
-  "f": [],
-  "size": 1.13,
-  "w": 1.2,
-  "name_es": "Princesa 8 bits",
-  "name_en": "8-bit Princess",
-  "desc_es": "Es el favorito de quienes aman los videojuegos.",
-  "desc_en": "A favorite of anyone who loves video games.",
-  "px": ".1....1./1.2112.1/.1.11.1./.121121./121..121/21.11.12/1.1111.1/11211211"
- },
- {
-  "id": "retro_25",
-  "c": "retro",
-  "r": 3,
-  "shape": "pixel",
-  "col": [
-   "#07FF83",
-   "#BBFFDD",
-   "#59E91E"
-  ],
-  "f": [],
-  "size": 1.4,
-  "w": 1.4,
-  "name_es": "Mago Glitch",
-  "name_en": "Glitch Wizard",
-  "desc_es": "Nadie sabe de donde viene, solo que adora los videojuegos.",
-  "desc_en": "Nobody knows where it comes from, only that it adores video games.",
-  "px": "21111112/.1....1./.221122./21111112/.112211./12111121/11111111/11.11.11"
+  "desc_es": "Dicen que trae suerte si lo tuyo es la música.",
+  "desc_en": "They say it brings luck if you're into music."
  },
  {
   "id": "fantasy_14",
   "c": "fantasy",
   "r": 0,
-  "shape": "bear",
-  "col": [
-   "#FFFFFF",
-   "#FFCCDC",
-   "#FF88F5"
-  ],
-  "f": [
-   "horns",
-   "ears_point",
-   "eyes",
-   "smile"
-  ],
-  "size": 0.94,
-  "w": 1.0,
-  "name_es": "Hada Chispa",
-  "name_en": "Spark Fairy",
-  "desc_es": "Le encanta la magia.",
-  "desc_en": "Loves magic."
- },
- {
-  "id": "fantasy_15",
-  "c": "fantasy",
-  "r": 0,
-  "shape": "drop",
-  "col": [
-   "#FF4DA7",
-   "#FF94C0",
-   "#E7CEBE"
-  ],
-  "f": [
-   "bubbles",
-   "gloss"
-  ],
-  "size": 0.95,
-  "w": 0.9,
-  "name_es": "Gnomo Seta",
-  "name_en": "Mushroom Gnome",
-  "desc_es": "Siempre aparece cuando hay la magia.",
-  "desc_en": "Always shows up when there is magic."
- },
- {
-  "id": "fantasy_16",
-  "c": "fantasy",
-  "r": 0,
-  "shape": "star",
-  "col": [
-   "#D8CB93",
-   "#F5F2E7",
-   "#3BE2FF"
-  ],
-  "f": [
-   "wand",
-   "eyes",
-   "smile"
-  ],
-  "size": 1.06,
-  "w": 0.8,
-  "name_es": "Poción Burbuja",
-  "name_en": "Bubble Potion",
-  "desc_es": "Un clasico de la magia que no te puedes perder.",
-  "desc_en": "A classic of magic you can't miss."
- },
- {
-  "id": "fantasy_17",
-  "c": "fantasy",
-  "r": 0,
-  "shape": "drop",
-  "col": [
-   "#CB80AC",
-   "#F2E2EB",
-   "#43F7FF"
-  ],
-  "f": [
-   "spots",
-   "eyes",
-   "smile"
-  ],
-  "size": 0.97,
-  "w": 1.0,
-  "name_es": "Varita Mini",
-  "name_en": "Mini Wand",
-  "desc_es": "Dicen que trae suerte a quien ama la magia.",
-  "desc_en": "They say it brings luck to those who love magic."
- },
- {
-  "id": "fantasy_18",
-  "c": "fantasy",
-  "r": 0,
-  "shape": "cone",
-  "col": [
-   "#35D4E5",
-   "#D2FFFE",
-   "#FFFFFF"
-  ],
-  "f": [
-   "spots",
-   "eyes",
-   "smile"
-  ],
-  "size": 1.03,
-  "w": 0.9,
-  "name_es": "Duende Trebol",
-  "name_en": "Clover Elf",
-  "desc_es": "Es el favorito de quienes aman la magia.",
-  "desc_en": "A favorite of anyone who loves magic."
- },
- {
-  "id": "fantasy_19",
-  "c": "fantasy",
-  "r": 1,
-  "shape": "box",
-  "col": [
-   "#A0E51E",
-   "#E8FBC1",
-   "#F54FFF"
-  ],
-  "f": [
-   "emblem",
-   "eyes",
-   "smile"
-  ],
-  "size": 1.03,
-  "w": 1.4,
-  "name_es": "Fénix Ceniza",
-  "name_en": "Ash Phoenix",
-  "desc_es": "Nadie sabe de donde viene, solo que adora la magia.",
-  "desc_en": "Nobody knows where it comes from, only that it adores magic."
- },
- {
-  "id": "fantasy_20",
-  "c": "fantasy",
-  "r": 1,
-  "shape": "bear",
-  "col": [
-   "#FF28CF",
-   "#FFE4F9",
-   "#6D416C"
-  ],
-  "f": [
-   "wings",
-   "beak",
-   "ears_point",
-   "eyes",
-   "smile"
-  ],
-  "size": 1.1,
-  "w": 1.0,
-  "name_es": "Grifo Nube",
-  "name_en": "Cloud Griffin",
-  "desc_es": "Le encanta la magia.",
-  "desc_en": "Loves magic."
- },
- {
-  "id": "fantasy_21",
-  "c": "fantasy",
-  "r": 1,
-  "shape": "box",
-  "col": [
-   "#1B369A",
-   "#C3C2E7",
-   "#FF764F"
-  ],
-  "f": [
-   "emblem",
-   "star_mark"
-  ],
-  "size": 1.06,
-  "w": 1.1,
-  "name_es": "Cristal Mistico",
-  "name_en": "Mystic Crystal",
-  "desc_es": "Siempre aparece cuando hay la magia.",
-  "desc_en": "Always shows up when there is magic."
- },
- {
-  "id": "fantasy_22",
-  "c": "fantasy",
-  "r": 1,
-  "shape": "gem",
-  "col": [
-   "#26D2DA",
-   "#B8F0F2",
-   "#004964"
-  ],
-  "f": [
-   "gloss"
-  ],
-  "size": 0.97,
-  "w": 1.2,
-  "name_es": "Bruja Dulce",
-  "name_en": "Sweet Witch",
-  "desc_es": "Un clasico de la magia que no te puedes perder.",
-  "desc_en": "A classic of magic you can't miss."
- },
- {
-  "id": "fantasy_23",
-  "c": "fantasy",
-  "r": 2,
   "shape": "blob",
   "col": [
-   "#F8C5BB",
-   "#FCEAE6",
-   "#EC9040"
+   "#F8BBD0",
+   "#FFF59D",
+   "#FF4081"
   ],
   "f": [
    "wings",
@@ -5811,22 +5399,202 @@
    "smile",
    "cheeks"
   ],
-  "size": 1.03,
-  "w": 0.6,
-  "name_es": "Dragón Zafiro",
-  "name_en": "Sapphire Dragon",
-  "desc_es": "Dicen que trae suerte a quien ama la magia.",
-  "desc_en": "They say it brings luck to those who love magic."
+  "size": 0.96,
+  "w": 0.85,
+  "name_es": "Hada Chispa",
+  "name_en": "Spark Fairy",
+  "desc_es": "Su mundo gira en torno a la magia.",
+  "desc_en": "Its world revolves around magic."
  },
  {
-  "id": "fantasy_24",
+  "id": "fantasy_15",
+  "c": "fantasy",
+  "r": 0,
+  "shape": "cone",
+  "col": [
+   "#E53935",
+   "#ECEFF1",
+   "#FFD54F"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.0,
+  "w": 0.97,
+  "name_es": "Gnomo Barbudo",
+  "name_en": "Bearded Gnome",
+  "desc_es": "Siempre aparece cuando hay la magia.",
+  "desc_en": "Always shows up when there is magic."
+ },
+ {
+  "id": "fantasy_16",
+  "c": "fantasy",
+  "r": 0,
+  "shape": "drop",
+  "col": [
+   "#9C27B0",
+   "#E1BEE7",
+   "#FFEB3B"
+  ],
+  "f": [
+   "bubbles",
+   "gloss"
+  ],
+  "size": 1.04,
+  "w": 0.93,
+  "name_es": "Elixir Violeta",
+  "name_en": "Violet Elixir",
+  "desc_es": "Un clásico de la magia que no te puedes perder.",
+  "desc_en": "A classic of magic you can't miss."
+ },
+ {
+  "id": "fantasy_17",
+  "c": "fantasy",
+  "r": 0,
+  "shape": "star",
+  "col": [
+   "#80DEEA",
+   "#E0F7FA",
+   "#00ACC1"
+  ],
+  "f": [
+   "wand",
+   "gloss",
+   "glow"
+  ],
+  "size": 0.98,
+  "w": 0.89,
+  "name_es": "Cetro de Hielo",
+  "name_en": "Ice Scepter",
+  "desc_es": "Dicen que trae suerte si lo tuyo es la magia.",
+  "desc_en": "They say it brings luck if you're into magic."
+ },
+ {
+  "id": "fantasy_18",
+  "c": "fantasy",
+  "r": 0,
+  "shape": "bear",
+  "col": [
+   "#66BB6A",
+   "#C8E6C9",
+   "#2E7D32"
+  ],
+  "f": [
+   "ears_point",
+   "leaf",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.02,
+  "w": 0.85,
+  "name_es": "Duende Trébol",
+  "name_en": "Clover Elf",
+  "desc_es": "Es el favorito de quienes viven por la magia.",
+  "desc_en": "A favorite of anyone who lives for magic."
+ },
+ {
+  "id": "fantasy_19",
+  "c": "fantasy",
+  "r": 1,
+  "shape": "drop",
+  "col": [
+   "#90A4AE",
+   "#ECEFF1",
+   "#FF7043"
+  ],
+  "f": [
+   "flame",
+   "wings",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.05,
+  "w": 1.12,
+  "name_es": "Fénix Ceniza",
+  "name_en": "Ash Phoenix",
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a la magia.",
+  "desc_en": "Nobody knows where it comes from, but it points to magic."
+ },
+ {
+  "id": "fantasy_20",
+  "c": "fantasy",
+  "r": 1,
+  "shape": "bear",
+  "col": [
+   "#FFFFFF",
+   "#BBDEFB",
+   "#64B5F6"
+  ],
+  "f": [
+   "wings",
+   "ears_point",
+   "eyes",
+   "smile",
+   "mane"
+  ],
+  "size": 1.09,
+  "w": 1.08,
+  "name_es": "Pegaso Nube",
+  "name_en": "Cloud Pegasus",
+  "desc_es": "Compañero ideal para hablar de la magia.",
+  "desc_en": "The perfect companion for talking about magic."
+ },
+ {
+  "id": "fantasy_21",
+  "c": "fantasy",
+  "r": 1,
+  "shape": "gem",
+  "col": [
+   "#B388FF",
+   "#E1D5FF",
+   "#7C4DFF"
+  ],
+  "f": [
+   "gloss",
+   "glow"
+  ],
+  "size": 1.13,
+  "w": 1.04,
+  "name_es": "Cristal Místico",
+  "name_en": "Mystic Crystal",
+  "desc_es": "Aparece en cualquier historia sobre la magia.",
+  "desc_en": "Shows up in every story about magic."
+ },
+ {
+  "id": "fantasy_22",
+  "c": "fantasy",
+  "r": 1,
+  "shape": "cone",
+  "col": [
+   "#7E57C2",
+   "#D1C4E9",
+   "#FFD54F"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks",
+   "stars"
+  ],
+  "size": 1.07,
+  "w": 1.0,
+  "name_es": "Bruja Dulce",
+  "name_en": "Sweet Witch",
+  "desc_es": "Su mundo gira en torno a la magia.",
+  "desc_en": "Its world revolves around magic."
+ },
+ {
+  "id": "fantasy_23",
   "c": "fantasy",
   "r": 2,
   "shape": "dino",
   "col": [
-   "#0050C8",
-   "#BFDCF6",
-   "#1B385E"
+   "#1E88E5",
+   "#BBDEFB",
+   "#FFD54F"
   ],
   "f": [
    "wings",
@@ -5834,38 +5602,63 @@
    "eyes",
    "smile",
    "tail",
-   "spikes"
+   "spikes",
+   "gloss"
   ],
-  "size": 1.32,
-  "w": 1.5,
+  "size": 1.2,
+  "w": 1.27,
+  "name_es": "Dragón Zafiro",
+  "name_en": "Sapphire Dragon",
+  "desc_es": "Siempre aparece cuando hay la magia.",
+  "desc_en": "Always shows up when there is magic."
+ },
+ {
+  "id": "fantasy_24",
+  "c": "fantasy",
+  "r": 2,
+  "shape": "blob",
+  "col": [
+   "#F48FB1",
+   "#FFE0EC",
+   "#7C4DFF"
+  ],
+  "f": [
+   "crown",
+   "wings",
+   "eyes",
+   "smile",
+   "cheeks",
+   "glow"
+  ],
+  "size": 1.14,
+  "w": 1.23,
   "name_es": "Reina Aurora",
   "name_en": "Aurora Queen",
-  "desc_es": "Es el favorito de quienes aman la magia.",
-  "desc_en": "A favorite of anyone who loves magic."
+  "desc_es": "Un clásico de la magia que no te puedes perder.",
+  "desc_en": "A classic of magic you can't miss."
  },
  {
   "id": "fantasy_25",
   "c": "fantasy",
   "r": 3,
-  "shape": "drop",
+  "shape": "cone",
   "col": [
-   "#00FF1E",
-   "#8DFFB2",
-   "#02D500"
+   "#3949AB",
+   "#9FA8DA",
+   "#FFD54F"
   ],
   "f": [
-   "flame",
-   "wings",
-   "crown",
+   "stars",
    "eyes",
-   "smile"
+   "smile",
+   "gloss"
   ],
-  "size": 1.35,
-  "w": 1.1,
+  "size": 1.27,
+  "w": 1.29,
   "name_es": "Mago Estelar",
   "name_en": "Star Wizard",
-  "desc_es": "Nadie sabe de donde viene, solo que adora la magia.",
-  "desc_en": "Nobody knows where it comes from, only that it adores magic."
+  "desc_es": "Dicen que trae suerte si lo tuyo es la magia.",
+  "desc_en": "They say it brings luck if you're into magic."
  },
  {
   "id": "vehicles_14",
@@ -5873,20 +5666,20 @@
   "r": 0,
   "shape": "car",
   "col": [
-   "#F49B36",
-   "#FFE2D2",
-   "#212121"
+   "#42A5F5",
+   "#BBDEFB",
+   "#263238"
   ],
   "f": [
    "wheels",
    "windows"
   ],
-  "size": 0.94,
-  "w": 1.0,
-  "name_es": "Cochecito Rojo",
-  "name_en": "Little Red Car",
-  "desc_es": "Le encanta la carretera.",
-  "desc_en": "Loves the road."
+  "size": 0.96,
+  "w": 0.85,
+  "name_es": "Cochecito Azul",
+  "name_en": "Little Blue Car",
+  "desc_es": "Su mundo gira en torno a la carretera.",
+  "desc_en": "Its world revolves around the road."
  },
  {
   "id": "vehicles_15",
@@ -5894,18 +5687,18 @@
   "r": 0,
   "shape": "car",
   "col": [
-   "#27FF00",
-   "#9AFF8E",
-   "#212121"
+   "#FFCA28",
+   "#FFF59D",
+   "#263238"
   ],
   "f": [
    "wheels",
-   "bed"
+   "two"
   ],
-  "size": 1.1,
-  "w": 1.3,
-  "name_es": "Moto Chispa",
-  "name_en": "Spark Bike",
+  "size": 1.0,
+  "w": 0.97,
+  "name_es": "Scooter Chispa",
+  "name_en": "Spark Scooter",
   "desc_es": "Siempre aparece cuando hay la carretera.",
   "desc_en": "Always shows up when there is the road."
  },
@@ -5915,125 +5708,129 @@
   "r": 0,
   "shape": "car",
   "col": [
-   "#F542D3",
-   "#FBC1F0",
-   "#212121"
+   "#FFC107",
+   "#FFF3E0",
+   "#263238"
   ],
   "f": [
    "wheels",
-   "two"
+   "windows"
   ],
-  "size": 1.01,
-  "w": 0.8,
-  "name_es": "Autobus Feliz",
+  "size": 1.04,
+  "w": 0.93,
+  "name_es": "Autobús Feliz",
   "name_en": "Happy Bus",
-  "desc_es": "Un clasico de la carretera que no te puedes perder.",
+  "desc_es": "Un clásico de la carretera que no te puedes perder.",
   "desc_en": "A classic of the road you can't miss."
  },
  {
   "id": "vehicles_17",
   "c": "vehicles",
   "r": 0,
-  "shape": "tri",
+  "shape": "car",
   "col": [
-   "#FFFFFF",
-   "#FDE6E8",
-   "#F9A990"
+   "#66BB6A",
+   "#C8E6C9",
+   "#33691E"
   ],
   "f": [
-   "folds"
+   "wheels",
+   "windows"
   ],
-  "size": 0.92,
-  "w": 0.5,
+  "size": 0.98,
+  "w": 0.89,
   "name_es": "Tractor Verde",
   "name_en": "Green Tractor",
-  "desc_es": "Dicen que trae suerte a quien ama la carretera.",
-  "desc_en": "They say it brings luck to those who love the road."
+  "desc_es": "Dicen que trae suerte si lo tuyo es la carretera.",
+  "desc_en": "They say it brings luck if you're into the road."
  },
  {
   "id": "vehicles_18",
   "c": "vehicles",
   "r": 0,
-  "shape": "blob",
+  "shape": "car",
   "col": [
-   "#423BFF",
-   "#AAA7FF",
-   "#0900FF"
+   "#EF5350",
+   "#FFCDD2",
+   "#263238"
   ],
   "f": [
-   "beak",
-   "eyes",
-   "smile"
+   "wheels",
+   "windows",
+   "wagon"
   ],
-  "size": 1.03,
-  "w": 0.8,
-  "name_es": "Tren Chuchu",
-  "name_en": "Choo-choo Train",
-  "desc_es": "Es el favorito de quienes aman la carretera.",
-  "desc_en": "A favorite of anyone who loves the road."
+  "size": 1.02,
+  "w": 0.85,
+  "name_es": "Tranvía Roja",
+  "name_en": "Red Tram",
+  "desc_es": "Es el favorito de quienes viven por la carretera.",
+  "desc_en": "A favorite of anyone who lives for the road."
  },
  {
   "id": "vehicles_19",
   "c": "vehicles",
   "r": 1,
-  "shape": "capsule",
+  "shape": "rocket",
   "col": [
-   "#E23BFF",
-   "#F7CAFF",
-   "#212121"
+   "#FF9800",
+   "#FFE0B2",
+   "#1976D2"
   ],
   "f": [
    "windows",
-   "propeller"
+   "wings",
+   "flame"
   ],
-  "size": 1.03,
-  "w": 1.2,
-  "name_es": "Avión Papel",
-  "name_en": "Paper Plane",
-  "desc_es": "Nadie sabe de donde viene, solo que adora la carretera.",
-  "desc_en": "Nobody knows where it comes from, only that it adores the road."
+  "size": 1.05,
+  "w": 1.12,
+  "name_es": "Avioneta Naranja",
+  "name_en": "Orange Plane",
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a la carretera.",
+  "desc_en": "Nobody knows where it comes from, but it points to the road."
  },
  {
   "id": "vehicles_20",
   "c": "vehicles",
   "r": 1,
-  "shape": "drop",
+  "shape": "tri",
   "col": [
-   "#361EE9",
-   "#C7C1F8",
-   "#794878"
+   "#FFFFFF",
+   "#90CAF9",
+   "#1565C0"
   ],
   "f": [
-   "basket",
-   "stripes"
+   "folds",
+   "eyes",
+   "smile"
   ],
-  "size": 1.2,
-  "w": 0.7,
-  "name_es": "Barco Pirata",
-  "name_en": "Pirate Boat",
-  "desc_es": "Le encanta la carretera.",
-  "desc_en": "Loves the road."
+  "size": 1.09,
+  "w": 1.08,
+  "name_es": "Velero Alegre",
+  "name_en": "Happy Sailboat",
+  "desc_es": "Compañero ideal para hablar de la carretera.",
+  "desc_en": "The perfect companion for talking about the road."
  },
  {
   "id": "vehicles_21",
   "c": "vehicles",
   "r": 1,
-  "shape": "disc",
+  "shape": "car",
   "col": [
-   "#FF43C9",
-   "#FFC3EE",
-   "#374F47"
+   "#F8BBD0",
+   "#FFFFFF",
+   "#E91E63"
   ],
   "f": [
-   "rotor",
+   "bed",
+   "wheels",
    "windows"
   ],
-  "size": 1.17,
-  "w": 1.0,
+  "size": 1.13,
+  "w": 1.04,
   "name_es": "Camión Helado",
   "name_en": "Ice Cream Truck",
-  "desc_es": "Siempre aparece cuando hay la carretera.",
-  "desc_en": "Always shows up when there is the road."
+  "desc_es": "Aparece en cualquier historia sobre la carretera.",
+  "desc_en": "Shows up in every story about the road."
  },
  {
   "id": "vehicles_22",
@@ -6041,53 +5838,31 @@
   "r": 1,
   "shape": "car",
   "col": [
-   "#96C34A",
-   "#E1EDCC",
-   "#212121"
+   "#FFD600",
+   "#FFF59D",
+   "#263238"
   ],
   "f": [
    "wheels",
    "windows",
-   "wagon"
+   "spoiler"
   ],
-  "size": 1.12,
-  "w": 1.3,
-  "name_es": "Taxi Dorado",
-  "name_en": "Golden Taxi",
-  "desc_es": "Un clasico de la carretera que no te puedes perder.",
-  "desc_en": "A classic of the road you can't miss."
+  "size": 1.07,
+  "w": 1.0,
+  "name_es": "Taxi Amarillo",
+  "name_en": "Yellow Taxi",
+  "desc_es": "Su mundo gira en torno a la carretera.",
+  "desc_en": "Its world revolves around the road."
  },
  {
   "id": "vehicles_23",
   "c": "vehicles",
   "r": 2,
-  "shape": "rocket",
-  "col": [
-   "#FFFFFF",
-   "#3E70F6",
-   "#FFCD52"
-  ],
-  "f": [
-   "flame",
-   "wings",
-   "windows"
-  ],
-  "size": 1.34,
-  "w": 1.2,
-  "name_es": "Bolido Turbo",
-  "name_en": "Turbo Racer",
-  "desc_es": "Dicen que trae suerte a quien ama la carretera.",
-  "desc_en": "They say it brings luck to those who love the road."
- },
- {
-  "id": "vehicles_24",
-  "c": "vehicles",
-  "r": 2,
   "shape": "car",
   "col": [
-   "#FF4DC5",
-   "#E9C8DB",
-   "#212121"
+   "#7C4DFF",
+   "#D1C4FF",
+   "#00E5FF"
   ],
   "f": [
    "wheels",
@@ -6095,35 +5870,56 @@
    "flame",
    "spoiler"
   ],
-  "size": 1.17,
-  "w": 1.3,
+  "size": 1.2,
+  "w": 1.27,
+  "name_es": "Bólido Cometa",
+  "name_en": "Comet Racer",
+  "desc_es": "Siempre aparece cuando hay la carretera.",
+  "desc_en": "Always shows up when there is the road."
+ },
+ {
+  "id": "vehicles_24",
+  "c": "vehicles",
+  "r": 2,
+  "shape": "rocket",
+  "col": [
+   "#1A237E",
+   "#7986CB",
+   "#FFEB3B"
+  ],
+  "f": [
+   "flame",
+   "wings",
+   "windows"
+  ],
+  "size": 1.14,
+  "w": 1.23,
   "name_es": "Nave Cometa",
   "name_en": "Comet Ship",
-  "desc_es": "Es el favorito de quienes aman la carretera.",
-  "desc_en": "A favorite of anyone who loves the road."
+  "desc_es": "Un clásico de la carretera que no te puedes perder.",
+  "desc_en": "A classic of the road you can't miss."
  },
  {
   "id": "vehicles_25",
   "c": "vehicles",
   "r": 3,
-  "shape": "car",
+  "shape": "capsule",
   "col": [
-   "#4FFFAB",
-   "#E4FFF2",
-   "#212121"
+   "#FFC107",
+   "#FFF8E1",
+   "#6D4C41"
   ],
   "f": [
-   "wheels",
    "windows",
-   "gloss",
-   "crown"
+   "propeller",
+   "gloss"
   ],
-  "size": 1.4,
-  "w": 1.6,
-  "name_es": "Globo Aerostático",
-  "name_en": "Hot Air Balloon",
-  "desc_es": "Nadie sabe de donde viene, solo que adora la carretera.",
-  "desc_en": "Nobody knows where it comes from, only that it adores the road."
+  "size": 1.27,
+  "w": 1.29,
+  "name_es": "Zepelín Dorado",
+  "name_en": "Golden Zeppelin",
+  "desc_es": "Dicen que trae suerte si lo tuyo es la carretera.",
+  "desc_en": "They say it brings luck if you're into the road."
  },
  {
   "id": "pets_14",
@@ -6131,23 +5927,23 @@
   "r": 0,
   "shape": "bear",
   "col": [
-   "#D7D66E",
-   "#FEFFE3",
-   "#5D5C37"
+   "#FFFFFF",
+   "#8D6E63",
+   "#3E2723"
   ],
   "f": [
    "ears_drop",
-   "eyes",
+   "eyes_patch",
    "smile",
-   "tail",
-   "snout"
+   "snout",
+   "tail"
   ],
-  "size": 0.94,
-  "w": 1.0,
-  "name_es": "Perrito Pelota",
-  "name_en": "Ball Puppy",
-  "desc_es": "Le encanta jugar en casa.",
-  "desc_en": "Loves playing at home."
+  "size": 0.96,
+  "w": 0.85,
+  "name_es": "Cachorro Manchas",
+  "name_en": "Spotty Pup",
+  "desc_es": "Su mundo gira en torno a jugar en casa.",
+  "desc_en": "Its world revolves around playing at home."
  },
  {
   "id": "pets_15",
@@ -6155,19 +5951,19 @@
   "r": 0,
   "shape": "bear",
   "col": [
-   "#BDBDBD",
-   "#FFFFFF",
-   "#212121"
+   "#FFB74D",
+   "#FFE0B2",
+   "#E53935"
   ],
   "f": [
    "ears_point",
    "eyes",
    "smile",
    "whiskers",
-   "socks"
+   "tail"
   ],
-  "size": 0.95,
-  "w": 0.8,
+  "size": 1.0,
+  "w": 0.97,
   "name_es": "Gatito Lana",
   "name_en": "Yarn Kitten",
   "desc_es": "Siempre aparece cuando hay jugar en casa.",
@@ -6177,35 +5973,11 @@
   "id": "pets_16",
   "c": "pets",
   "r": 0,
-  "shape": "ball",
-  "col": [
-   "#80FFBF",
-   "#E3FFF1",
-   "#00E67E"
-  ],
-  "f": [
-   "ears_round",
-   "eyes",
-   "smile",
-   "cheeks",
-   "wheel"
-  ],
-  "size": 1.01,
-  "w": 0.8,
-  "name_es": "Pajarito Trino",
-  "name_en": "Chirpy Bird",
-  "desc_es": "Un clasico de jugar en casa que no te puedes perder.",
-  "desc_en": "A classic of playing at home you can't miss."
- },
- {
-  "id": "pets_17",
-  "c": "pets",
-  "r": 0,
   "shape": "blob",
   "col": [
-   "#F66472",
-   "#FBC1C6",
-   "#0089FF"
+   "#FFEB3B",
+   "#FFF59D",
+   "#FF9800"
   ],
   "f": [
    "beak",
@@ -6213,67 +5985,114 @@
    "eyes",
    "smile"
   ],
-  "size": 0.92,
-  "w": 0.7,
-  "name_es": "Hámster Bola",
-  "name_en": "Ball Hamster",
-  "desc_es": "Dicen que trae suerte a quien ama jugar en casa.",
-  "desc_en": "They say it brings luck to those who love playing at home."
+  "size": 1.04,
+  "w": 0.93,
+  "name_es": "Canario Feliz",
+  "name_en": "Happy Canary",
+  "desc_es": "Un clásico de jugar en casa que no te puedes perder.",
+  "desc_en": "A classic of playing at home you can't miss."
+ },
+ {
+  "id": "pets_17",
+  "c": "pets",
+  "r": 0,
+  "shape": "ball",
+  "col": [
+   "#FFCC80",
+   "#FFF3E0",
+   "#8D6E63"
+  ],
+  "f": [
+   "ears_round",
+   "eyes",
+   "smile",
+   "cheeks",
+   "snout"
+  ],
+  "size": 0.98,
+  "w": 0.89,
+  "name_es": "Cobaya Bola",
+  "name_en": "Ball Guinea Pig",
+  "desc_es": "Dicen que trae suerte si lo tuyo es jugar en casa.",
+  "desc_en": "They say it brings luck if you're into playing at home."
  },
  {
   "id": "pets_18",
   "c": "pets",
   "r": 0,
-  "shape": "fish",
+  "shape": "ball",
   "col": [
-   "#0708FF",
-   "#BBBBFF",
-   "#0005FF"
+   "#AED581",
+   "#F1F8E9",
+   "#558B2F"
   ],
   "f": [
-   "fins",
+   "shellmark",
    "eyes",
    "smile"
   ],
-  "size": 0.98,
-  "w": 0.8,
-  "name_es": "Tortuga Hoja",
-  "name_en": "Leaf Turtle",
-  "desc_es": "Es el favorito de quienes aman jugar en casa.",
-  "desc_en": "A favorite of anyone who loves playing at home."
+  "size": 1.02,
+  "w": 0.85,
+  "name_es": "Caracol Verde",
+  "name_en": "Green Snail",
+  "desc_es": "Es el favorito de quienes viven por jugar en casa.",
+  "desc_en": "A favorite of anyone who lives for playing at home."
  },
  {
   "id": "pets_19",
   "c": "pets",
   "r": 1,
-  "shape": "bear",
+  "shape": "blob",
   "col": [
-   "#FFFFFF",
-   "#D2E2FF",
-   "#8FADF4"
+   "#FFEE58",
+   "#FFF9C4",
+   "#FB8C00"
   ],
   "f": [
-   "ears_long",
+   "beak",
+   "wings",
    "eyes",
-   "smile",
-   "cheeks"
+   "smile"
   ],
-  "size": 0.94,
-  "w": 0.9,
-  "name_es": "Conejillo Heno",
-  "name_en": "Hay Guinea Pig",
-  "desc_es": "Nadie sabe de donde viene, solo que adora jugar en casa.",
-  "desc_en": "Nobody knows where it comes from, only that it adores playing at home."
+  "size": 1.05,
+  "w": 1.12,
+  "name_es": "Pollito Dorado",
+  "name_en": "Golden Chick",
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a jugar en casa.",
+  "desc_en": "Nobody knows where it comes from, but it points to playing at home."
  },
  {
   "id": "pets_20",
   "c": "pets",
   "r": 1,
+  "shape": "fish",
+  "col": [
+   "#FF7043",
+   "#FFFFFF",
+   "#212121"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "fins",
+   "stripes"
+  ],
+  "size": 1.09,
+  "w": 1.08,
+  "name_es": "Pez Payaso",
+  "name_en": "Clownfish",
+  "desc_es": "Compañero ideal para hablar de jugar en casa.",
+  "desc_en": "The perfect companion for talking about playing at home."
+ },
+ {
+  "id": "pets_21",
+  "c": "pets",
+  "r": 1,
   "shape": "blob",
   "col": [
-   "#9E35E5",
-   "#FF371C",
-   "#FF3B67"
+   "#29B6F6",
+   "#FFF59D",
+   "#0277BD"
   ],
   "f": [
    "beak",
@@ -6282,80 +6101,60 @@
    "eyes",
    "smile"
   ],
-  "size": 1.1,
-  "w": 0.9,
-  "name_es": "Pez Dorado",
-  "name_en": "Goldfish",
-  "desc_es": "Le encanta jugar en casa.",
-  "desc_en": "Loves playing at home."
- },
- {
-  "id": "pets_21",
-  "c": "pets",
-  "r": 1,
-  "shape": "ball",
-  "col": [
-   "#8D637F",
-   "#D7CAD2",
-   "#3E2330"
-  ],
-  "f": [
-   "spikes",
-   "eyes",
-   "smile",
-   "snout"
-  ],
-  "size": 1.11,
-  "w": 1.0,
-  "name_es": "Loro Charlatan",
-  "name_en": "Chatty Parrot",
-  "desc_es": "Siempre aparece cuando hay jugar en casa.",
-  "desc_en": "Always shows up when there is playing at home."
+  "size": 1.13,
+  "w": 1.04,
+  "name_es": "Periquito Azul",
+  "name_en": "Blue Budgie",
+  "desc_es": "Aparece en cualquier historia sobre jugar en casa.",
+  "desc_en": "Shows up in every story about playing at home."
  },
  {
   "id": "pets_22",
   "c": "pets",
   "r": 1,
-  "shape": "ball",
+  "shape": "bear",
   "col": [
-   "#9EC34A",
-   "#E3EDCC",
-   "#28691E"
+   "#A1887F",
+   "#FFE0B2",
+   "#5D4037"
   ],
   "f": [
-   "shellmark",
+   "ears_round",
    "eyes",
-   "smile"
+   "smile",
+   "tail",
+   "cheeks"
   ],
   "size": 1.07,
-  "w": 1.2,
-  "name_es": "Erizo Manzana",
-  "name_en": "Apple Hedgehog",
-  "desc_es": "Un clasico de jugar en casa que no te puedes perder.",
-  "desc_en": "A classic of playing at home you can't miss."
+  "w": 1.0,
+  "name_es": "Ardilla Nuez",
+  "name_en": "Nut Squirrel",
+  "desc_es": "Su mundo gira en torno a jugar en casa.",
+  "desc_en": "Its world revolves around playing at home."
  },
  {
   "id": "pets_23",
   "c": "pets",
   "r": 2,
-  "shape": "blob",
+  "shape": "bear",
   "col": [
-   "#BAFF3B",
-   "#E0FFA7",
-   "#CFFF00"
+   "#A1662F",
+   "#D7A86E",
+   "#4E342E"
   ],
   "f": [
-   "beak",
+   "ears_drop",
    "eyes",
    "smile",
-   "bow"
+   "snout",
+   "tail"
   ],
-  "size": 1.24,
-  "w": 0.9,
-  "name_es": "Cobaya Zen",
-  "name_en": "Zen Cavy",
-  "desc_es": "Dicen que trae suerte a quien ama jugar en casa.",
-  "desc_en": "They say it brings luck to those who love playing at home."
+  "size": 1.2,
+  "w": 1.27,
+  "name_es": "Perro Salchicha",
+  "name_en": "Sausage Dog",
+  "desc_es": "Siempre aparece cuando hay jugar en casa.",
+  "desc_en": "Always shows up when there is playing at home."
  },
  {
   "id": "pets_24",
@@ -6363,66 +6162,71 @@
   "r": 2,
   "shape": "bear",
   "col": [
-   "#87789C",
-   "#EFECF1",
-   "#332638"
+   "#5C6BC0",
+   "#C5CAE9",
+   "#FFEB3B"
   ],
   "f": [
-   "ears_round",
-   "eyes_patch",
-   "tail",
-   "smile"
+   "ears_point",
+   "eyes",
+   "smile",
+   "whiskers",
+   "glow",
+   "halo"
   ],
-  "size": 1.13,
-  "w": 1.2,
-  "name_es": "Gato Astronauta",
-  "name_en": "Astro Cat",
-  "desc_es": "Es el favorito de quienes aman jugar en casa.",
-  "desc_en": "A favorite of anyone who loves playing at home."
+  "size": 1.14,
+  "w": 1.23,
+  "name_es": "Gato Estelar",
+  "name_en": "Star Cat",
+  "desc_es": "Un clásico de jugar en casa que no te puedes perder.",
+  "desc_en": "A classic of playing at home you can't miss."
  },
  {
   "id": "pets_25",
   "c": "pets",
   "r": 3,
-  "shape": "capsule",
+  "shape": "bear",
   "col": [
-   "#FFFFFF",
-   "#8EFFD0",
-   "#00FFD4"
+   "#FFD54F",
+   "#FFF8E1",
+   "#FF8F00"
   ],
   "f": [
-   "bone",
-   "gloss",
-   "crown"
+   "ears_drop",
+   "eyes",
+   "smile",
+   "snout",
+   "tail",
+   "glow",
+   "halo"
   ],
-  "size": 1.4,
-  "w": 1.3,
-  "name_es": "Perro Corona",
-  "name_en": "Crown Dog",
-  "desc_es": "Nadie sabe de donde viene, solo que adora jugar en casa.",
-  "desc_en": "Nobody knows where it comes from, only that it adores playing at home."
+  "size": 1.27,
+  "w": 1.29,
+  "name_es": "Perro Dorado",
+  "name_en": "Golden Dog",
+  "desc_es": "Dicen que trae suerte si lo tuyo es jugar en casa.",
+  "desc_en": "They say it brings luck if you're into playing at home."
  },
  {
   "id": "festive_14",
   "c": "festive",
   "r": 0,
-  "shape": "ball",
+  "shape": "box",
   "col": [
-   "#FFDD00",
-   "#FFFF53",
-   "#1E6941"
+   "#43A047",
+   "#C8E6C9",
+   "#FFD54F"
   ],
   "f": [
-   "jack",
-   "eyes",
-   "smile"
+   "ribbon",
+   "bow"
   ],
-  "size": 1.03,
-  "w": 1.1,
-  "name_es": "Regalo Lazo",
-  "name_en": "Ribbon Gift",
-  "desc_es": "Le encanta las fiestas.",
-  "desc_en": "Loves parties."
+  "size": 0.96,
+  "w": 0.85,
+  "name_es": "Regalo Verde",
+  "name_en": "Green Gift",
+  "desc_es": "Su mundo gira en torno a las fiestas.",
+  "desc_en": "Its world revolves around parties."
  },
  {
   "id": "festive_15",
@@ -6430,42 +6234,49 @@
   "r": 0,
   "shape": "blob",
   "col": [
+   "#37474F",
    "#FFFFFF",
-   "#E0E0E0",
-   "#212121"
+   "#FF9800"
   ],
   "f": [
+   "beak",
+   "wings",
    "eyes",
    "smile",
    "cheeks"
   ],
   "size": 1.0,
-  "w": 0.6,
-  "name_es": "Muñeco de Nieve",
-  "name_en": "Snowman",
+  "w": 0.97,
+  "name_es": "Pingüino Navideño",
+  "name_en": "Christmas Penguin",
   "desc_es": "Siempre aparece cuando hay las fiestas.",
-  "desc_en": "Always shows up when there is parties."
+  "desc_en": "Always shows up when there is parties.",
+  "season": "xmas"
  },
  {
   "id": "festive_16",
   "c": "festive",
   "r": 0,
-  "shape": "tri",
+  "shape": "bear",
   "col": [
-   "#2E2E7D",
-   "#6E6FBB",
-   "#4FFEFF"
+   "#37474F",
+   "#B0BEC5",
+   "#FF9800"
   ],
   "f": [
-   "ornaments",
-   "star_mark"
+   "ears_point",
+   "eyes",
+   "smile",
+   "whiskers",
+   "tail"
   ],
-  "size": 1.17,
-  "w": 0.9,
-  "name_es": "Calabaza Risa",
-  "name_en": "Giggly Pumpkin",
-  "desc_es": "Un clasico de las fiestas que no te puedes perder.",
-  "desc_en": "A classic of parties you can't miss."
+  "size": 1.04,
+  "w": 0.93,
+  "name_es": "Gato Negro",
+  "name_en": "Black Cat",
+  "desc_es": "Un clásico de las fiestas que no te puedes perder.",
+  "desc_en": "A classic of parties you can't miss.",
+  "season": "halloween"
  },
  {
   "id": "festive_17",
@@ -6473,119 +6284,3306 @@
   "r": 0,
   "shape": "ball",
   "col": [
-   "#FFFFFF",
-   "#FDE6E9",
-   "#43FFFB"
+   "#FFD54F",
+   "#FFF59D",
+   "#E53935"
   ],
   "f": [
-   "snow",
-   "eyes",
-   "smile",
-   "scarf"
+   "gloss",
+   "star_mark"
   ],
-  "size": 1.07,
-  "w": 1.0,
-  "name_es": "Arbolito Luces",
-  "name_en": "Light Tree",
-  "desc_es": "Dicen que trae suerte a quien ama las fiestas.",
-  "desc_en": "They say it brings luck to those who love parties."
+  "size": 0.98,
+  "w": 0.89,
+  "name_es": "Cascabel Navideño",
+  "name_en": "Jingle Bell",
+  "desc_es": "Dicen que trae suerte si lo tuyo es las fiestas.",
+  "desc_en": "They say it brings luck if you're into parties.",
+  "season": "xmas"
  },
  {
   "id": "festive_18",
   "c": "festive",
   "r": 0,
-  "shape": "box",
+  "shape": "heart",
   "col": [
-   "#35B1E5",
-   "#D2F7FF",
-   "#8A4FFF"
+   "#6D4C41",
+   "#BCAAA4",
+   "#FF4081"
   ],
   "f": [
-   "ribbon",
-   "bow"
+   "eyes",
+   "smile",
+   "cheeks"
   ],
-  "size": 1.08,
-  "w": 1.0,
-  "name_es": "Corazón San Valentin",
-  "name_en": "Valentine Heart",
-  "desc_es": "Es el favorito de quienes aman las fiestas.",
-  "desc_en": "A favorite of anyone who loves parties."
+  "size": 1.02,
+  "w": 0.85,
+  "name_es": "Corazón de Chocolate",
+  "name_en": "Chocolate Heart",
+  "desc_es": "Es el favorito de quienes viven por las fiestas.",
+  "desc_en": "A favorite of anyone who lives for parties.",
+  "season": "valentine"
  },
  {
   "id": "festive_19",
   "c": "festive",
   "r": 1,
-  "shape": "drop",
+  "shape": "bear",
   "col": [
-   "#8FBAF4",
-   "#EEA7FF",
-   "#BBFA81"
+   "#FFFFFF",
+   "#F8BBD0",
+   "#81D4FA"
   ],
   "f": [
-   "stripes",
+   "ears_long",
    "eyes",
-   "smile"
+   "smile",
+   "cheeks",
+   "bow"
   ],
-  "size": 0.94,
-  "w": 0.9,
-  "name_es": "Huevo Pascua",
-  "name_en": "Easter Egg",
-  "desc_es": "Nadie sabe de donde viene, solo que adora las fiestas.",
-  "desc_en": "Nobody knows where it comes from, only that it adores parties."
+  "size": 1.05,
+  "w": 1.12,
+  "name_es": "Conejo de Pascua",
+  "name_en": "Easter Bunny",
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a las fiestas.",
+  "desc_en": "Nobody knows where it comes from, but it points to parties.",
+  "season": "spring"
  },
  {
   "id": "festive_20",
   "c": "festive",
   "r": 1,
+  "shape": "drop",
+  "col": [
+   "#FF4081",
+   "#FFC1E3",
+   "#FFFFFF"
+  ],
+  "f": [
+   "gloss",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.09,
+  "w": 1.08,
+  "name_es": "Globo Fiesta",
+  "name_en": "Party Balloon",
+  "desc_es": "Compañero ideal para hablar de las fiestas.",
+  "desc_en": "The perfect companion for talking about parties."
+ },
+ {
+  "id": "festive_21",
+  "c": "festive",
+  "r": 1,
+  "shape": "cone",
+  "col": [
+   "#FFD54F",
+   "#FFF8E1",
+   "#FF8F00"
+  ],
+  "f": [
+   "gloss",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.13,
+  "w": 1.04,
+  "name_es": "Campana Dorada",
+  "name_en": "Golden Bell",
+  "desc_es": "Aparece en cualquier historia sobre las fiestas.",
+  "desc_en": "Shows up in every story about parties."
+ },
+ {
+  "id": "festive_22",
+  "c": "festive",
+  "r": 1,
+  "shape": "star",
+  "col": [
+   "#FF9800",
+   "#FFEB3B",
+   "#7C4DFF"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "spots"
+  ],
+  "size": 1.07,
+  "w": 1.0,
+  "name_es": "Piñata Alegre",
+  "name_en": "Happy Piñata",
+  "desc_es": "Su mundo gira en torno a las fiestas.",
+  "desc_en": "Its world revolves around parties."
+ },
+ {
+  "id": "festive_23",
+  "c": "festive",
+  "r": 2,
+  "shape": "rocket",
+  "col": [
+   "#E91E63",
+   "#FFEB3B",
+   "#00E5FF"
+  ],
+  "f": [
+   "flame",
+   "star_mark"
+  ],
+  "size": 1.2,
+  "w": 1.27,
+  "name_es": "Cohete de Fiesta",
+  "name_en": "Party Rocket",
+  "desc_es": "Siempre aparece cuando hay las fiestas.",
+  "desc_en": "Always shows up when there is parties."
+ },
+ {
+  "id": "festive_24",
+  "c": "festive",
+  "r": 2,
+  "shape": "bear",
+  "col": [
+   "#FFFFFF",
+   "#FFF59D",
+   "#FFD54F"
+  ],
+  "f": [
+   "wings",
+   "halo",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.14,
+  "w": 1.23,
+  "name_es": "Ángel de Navidad",
+  "name_en": "Christmas Angel",
+  "desc_es": "Un clásico de las fiestas que no te puedes perder.",
+  "desc_en": "A classic of parties you can't miss.",
+  "season": "xmas"
+ },
+ {
+  "id": "festive_25",
+  "c": "festive",
+  "r": 3,
+  "shape": "car",
+  "col": [
+   "#C62828",
+   "#FFD54F",
+   "#2E7D32"
+  ],
+  "f": [
+   "bed",
+   "gloss",
+   "crown"
+  ],
+  "size": 1.27,
+  "w": 1.29,
+  "name_es": "Trineo Mágico",
+  "name_en": "Magic Sleigh",
+  "desc_es": "Dicen que trae suerte si lo tuyo es las fiestas.",
+  "desc_en": "They say it brings luck if you're into parties.",
+  "season": "xmas"
+ },
+ {
+  "id": "sweets_01",
+  "c": "sweets",
+  "r": 0,
+  "shape": "drop",
+  "col": [
+   "#FF4081",
+   "#FFC1E3",
+   "#FFFFFF"
+  ],
+  "f": [
+   "gloss",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 0.96,
+  "w": 0.85,
+  "name_es": "Caramelo Fresa",
+  "name_en": "Strawberry Candy",
+  "desc_es": "Su mundo gira en torno a los dulces.",
+  "desc_en": "Its world revolves around sweets."
+ },
+ {
+  "id": "sweets_02",
+  "c": "sweets",
+  "r": 0,
   "shape": "disc",
   "col": [
-   "#431EE9",
+   "#7C4DFF",
    "#FFFFFF",
-   "#FF3B72"
+   "#FF4081"
   ],
   "f": [
    "swirl",
    "stick"
   ],
   "size": 1.0,
-  "w": 0.8,
-  "name_es": "Gorro Fiesta",
-  "name_en": "Party Hat",
-  "desc_es": "Le encanta las fiestas.",
-  "desc_en": "Loves parties."
+  "w": 0.97,
+  "name_es": "Piruleta Arcoíris",
+  "name_en": "Rainbow Lollipop",
+  "desc_es": "Siempre aparece cuando hay los dulces.",
+  "desc_en": "Always shows up when there is sweets."
  },
  {
-  "id": "festive_21",
-  "c": "festive",
-  "r": 1,
-  "shape": "blob",
+  "id": "sweets_03",
+  "c": "sweets",
+  "r": 0,
+  "shape": "bear",
   "col": [
-   "#1B2F9A",
-   "#9F9AD8",
-   "#FF3900"
+   "#FF5252",
+   "#FFCDD2",
+   "#B71C1C"
   ],
   "f": [
+   "ears_round",
+   "eyes",
+   "smile",
+   "cheeks",
+   "gloss"
+  ],
+  "size": 1.04,
+  "w": 0.93,
+  "name_es": "Gominola Osito",
+  "name_en": "Gummy Bear",
+  "desc_es": "Un clásico de los dulces que no te puedes perder.",
+  "desc_en": "A classic of sweets you can't miss."
+ },
+ {
+  "id": "sweets_04",
+  "c": "sweets",
+  "r": 0,
+  "shape": "box",
+  "col": [
+   "#6D4C41",
+   "#A1887F",
+   "#FFD54F"
+  ],
+  "f": [
+   "bite",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 0.98,
+  "w": 0.89,
+  "name_es": "Chocolatina",
+  "name_en": "Chocolate Bar",
+  "desc_es": "Dicen que trae suerte si lo tuyo es los dulces.",
+  "desc_en": "They say it brings luck if you're into sweets."
+ },
+ {
+  "id": "sweets_05",
+  "c": "sweets",
+  "r": 0,
+  "shape": "cone",
+  "col": [
+   "#E0B070",
+   "#FFF3D6",
+   "#8D5A2B"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks",
+   "sprinkles"
+  ],
+  "size": 1.02,
+  "w": 0.85,
+  "name_es": "Barquillo Crujiente",
+  "name_en": "Crispy Wafer",
+  "desc_es": "Es el favorito de quienes viven por los dulces.",
+  "desc_en": "A favorite of anyone who lives for sweets."
+ },
+ {
+  "id": "sweets_06",
+  "c": "sweets",
+  "r": 0,
+  "shape": "ball",
+  "col": [
+   "#8E24AA",
+   "#E1BEE7",
+   "#FFD54F"
+  ],
+  "f": [
+   "gloss",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 0.96,
+  "w": 0.97,
+  "name_es": "Bombón Brillante",
+  "name_en": "Shiny Bonbon",
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a los dulces.",
+  "desc_en": "Nobody knows where it comes from, but it points to sweets."
+ },
+ {
+  "id": "sweets_07",
+  "c": "sweets",
+  "r": 0,
+  "shape": "cup",
+  "col": [
+   "#FFE0B2",
+   "#FFFFFF",
+   "#E91E63"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks",
+   "sprinkles"
+  ],
+  "size": 1.0,
+  "w": 0.93,
+  "name_es": "Magdalena Vainilla",
+  "name_en": "Vanilla Muffin",
+  "desc_es": "Compañero ideal para hablar de los dulces.",
+  "desc_en": "The perfect companion for talking about sweets."
+ },
+ {
+  "id": "sweets_08",
+  "c": "sweets",
+  "r": 0,
+  "shape": "ball",
+  "col": [
+   "#F48FB1",
+   "#FCE4EC",
+   "#AD1457"
+  ],
+  "f": [
+   "gloss",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.04,
+  "w": 0.89,
+  "name_es": "Chicle Globo",
+  "name_en": "Bubble Gum",
+  "desc_es": "Aparece en cualquier historia sobre los dulces.",
+  "desc_en": "Shows up in every story about sweets."
+ },
+ {
+  "id": "sweets_09",
+  "c": "sweets",
+  "r": 0,
+  "shape": "cloud",
+  "col": [
+   "#F8BBD0",
+   "#B3E5FC",
+   "#FF80AB"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 0.98,
+  "w": 0.85,
+  "name_es": "Algodón de Azúcar",
+  "name_en": "Cotton Candy",
+  "desc_es": "Su mundo gira en torno a los dulces.",
+  "desc_en": "Its world revolves around sweets."
+ },
+ {
+  "id": "sweets_10",
+  "c": "sweets",
+  "r": 0,
+  "shape": "disc",
+  "col": [
+   "#FFFFFF",
+   "#69F0AE",
+   "#00C853"
+  ],
+  "f": [
+   "swirl",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.02,
+  "w": 0.97,
+  "name_es": "Caramelo Menta",
+  "name_en": "Mint Candy",
+  "desc_es": "Siempre aparece cuando hay los dulces.",
+  "desc_en": "Always shows up when there is sweets."
+ },
+ {
+  "id": "sweets_11",
+  "c": "sweets",
+  "r": 1,
+  "shape": "box",
+  "col": [
+   "#FFC107",
+   "#FFE082",
+   "#8D5A2B"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.05,
+  "w": 1.08,
+  "name_es": "Gofre Dorado",
+  "name_en": "Golden Waffle",
+  "desc_es": "Un clásico de los dulces que no te puedes perder.",
+  "desc_en": "A classic of sweets you can't miss."
+ },
+ {
+  "id": "sweets_12",
+  "c": "sweets",
+  "r": 1,
+  "shape": "cone",
+  "col": [
+   "#FFD180",
+   "#FFF3E0",
+   "#6D4C41"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.09,
+  "w": 1.04,
+  "name_es": "Flan Tembloroso",
+  "name_en": "Wobbly Flan",
+  "desc_es": "Dicen que trae suerte si lo tuyo es los dulces.",
+  "desc_en": "They say it brings luck if you're into sweets."
+ },
+ {
+  "id": "sweets_13",
+  "c": "sweets",
+  "r": 1,
+  "shape": "capsule",
+  "col": [
+   "#D9A066",
+   "#FFE0B2",
+   "#8D5A2B"
+  ],
+  "f": [
+   "stripes",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.13,
+  "w": 1.0,
+  "name_es": "Churro Feliz",
+  "name_en": "Happy Churro",
+  "desc_es": "Es el favorito de quienes viven por los dulces.",
+  "desc_en": "A favorite of anyone who lives for sweets."
+ },
+ {
+  "id": "sweets_14",
+  "c": "sweets",
+  "r": 1,
+  "shape": "cone",
+  "col": [
+   "#FF8FA3",
+   "#FFE0B2",
+   "#6D4C41"
+  ],
+  "f": [
+   "sprinkles",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.07,
+  "w": 1.12,
+  "name_es": "Helado Triple",
+  "name_en": "Triple Scoop",
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a los dulces.",
+  "desc_en": "Nobody knows where it comes from, but it points to sweets."
+ },
+ {
+  "id": "sweets_15",
+  "c": "sweets",
+  "r": 1,
+  "shape": "tri",
+  "col": [
+   "#FFE082",
+   "#FFF8E1",
+   "#E53935"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.11,
+  "w": 1.08,
+  "name_es": "Tarta de Queso",
+  "name_en": "Cheesecake Slice",
+  "desc_es": "Compañero ideal para hablar de los dulces.",
+  "desc_en": "The perfect companion for talking about sweets."
+ },
+ {
+  "id": "sweets_16",
+  "c": "sweets",
+  "r": 1,
+  "shape": "star",
+  "col": [
+   "#FFD54F",
+   "#FFF59D",
+   "#FF6F00"
+  ],
+  "f": [
+   "gloss",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.05,
+  "w": 1.04,
+  "name_es": "Caramelo Estrella",
+  "name_en": "Star Candy",
+  "desc_es": "Aparece en cualquier historia sobre los dulces.",
+  "desc_en": "Shows up in every story about sweets."
+ },
+ {
+  "id": "sweets_17",
+  "c": "sweets",
+  "r": 1,
+  "shape": "disc",
+  "col": [
+   "#F8BBD0",
+   "#FFFFFF",
+   "#F48FB1"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "gloss"
+  ],
+  "size": 1.09,
+  "w": 1.0,
+  "name_es": "Macaron Rosa",
+  "name_en": "Pink Macaron",
+  "desc_es": "Su mundo gira en torno a los dulces.",
+  "desc_en": "Its world revolves around sweets."
+ },
+ {
+  "id": "sweets_18",
+  "c": "sweets",
+  "r": 1,
+  "shape": "cup",
+  "col": [
+   "#FFF59D",
+   "#FFFFFF",
+   "#FF5252"
+  ],
+  "f": [
+   "rainbow",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.13,
+  "w": 1.12,
+  "name_es": "Bizcocho Arcoíris",
+  "name_en": "Rainbow Sponge",
+  "desc_es": "Siempre aparece cuando hay los dulces.",
+  "desc_en": "Always shows up when there is sweets."
+ },
+ {
+  "id": "sweets_19",
+  "c": "sweets",
+  "r": 2,
+  "shape": "cup",
+  "col": [
+   "#FFFFFF",
+   "#F8BBD0",
+   "#FFD54F"
+  ],
+  "f": [
+   "candles",
+   "crown",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.16,
+  "w": 1.23,
+  "name_es": "Pastel de Boda",
+  "name_en": "Wedding Cake",
+  "desc_es": "Un clásico de los dulces que no te puedes perder.",
+  "desc_en": "A classic of sweets you can't miss."
+ },
+ {
+  "id": "sweets_20",
+  "c": "sweets",
+  "r": 2,
+  "shape": "drop",
+  "col": [
+   "#5D4037",
+   "#A1887F",
+   "#FFD54F"
+  ],
+  "f": [
+   "bubbles",
+   "gloss",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.2,
+  "w": 1.19,
+  "name_es": "Fuente de Chocolate",
+  "name_en": "Chocolate Fountain",
+  "desc_es": "Dicen que trae suerte si lo tuyo es los dulces.",
+  "desc_en": "They say it brings luck if you're into sweets."
+ },
+ {
+  "id": "sweets_21",
+  "c": "sweets",
+  "r": 2,
+  "shape": "dino",
+  "col": [
+   "#FF4081",
+   "#FFC1E3",
+   "#FFEB3B"
+  ],
+  "f": [
+   "wings",
+   "horns",
+   "eyes",
+   "smile",
+   "tail",
+   "spikes"
+  ],
+  "size": 1.14,
+  "w": 1.15,
+  "name_es": "Dragón de Caramelo",
+  "name_en": "Candy Dragon",
+  "desc_es": "Es el favorito de quienes viven por los dulces.",
+  "desc_en": "A favorite of anyone who lives for sweets."
+ },
+ {
+  "id": "sweets_22",
+  "c": "sweets",
+  "r": 2,
+  "shape": "cloud",
+  "col": [
+   "#E1BEE7",
+   "#B3E5FC",
+   "#FFD54F"
+  ],
+  "f": [
+   "stars",
+   "gloss",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.18,
+  "w": 1.27,
+  "name_es": "Nube de Azúcar Real",
+  "name_en": "Royal Sugar Cloud",
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a los dulces.",
+  "desc_en": "Nobody knows where it comes from, but it points to sweets."
+ },
+ {
+  "id": "sweets_23",
+  "c": "sweets",
+  "r": 3,
+  "shape": "drop",
+  "col": [
+   "#FFD54F",
+   "#FFF8E1",
+   "#FF8F00"
+  ],
+  "f": [
+   "crown",
+   "gloss",
+   "glow",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.31,
+  "w": 1.33,
+  "name_es": "Caramelo Dorado",
+  "name_en": "Golden Candy",
+  "desc_es": "Compañero ideal para hablar de los dulces.",
+  "desc_en": "The perfect companion for talking about sweets."
+ },
+ {
+  "id": "sweets_24",
+  "c": "sweets",
+  "r": 3,
+  "shape": "bear",
+  "col": [
+   "#FF4081",
+   "#FFC1E3",
+   "#FFD54F"
+  ],
+  "f": [
+   "halo",
+   "glow",
+   "ears_round",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.25,
+  "w": 1.29,
+  "name_es": "Gominola Celestial",
+  "name_en": "Celestial Gummy",
+  "desc_es": "Aparece en cualquier historia sobre los dulces.",
+  "desc_en": "Shows up in every story about sweets."
+ },
+ {
+  "id": "sweets_25",
+  "c": "sweets",
+  "r": 4,
+  "shape": "gem",
+  "col": [
+   "#7C4DFF",
+   "#FF80AB",
+   "#00E5FF"
+  ],
+  "f": [
+   "gloss",
+   "glow"
+  ],
+  "size": 1.38,
+  "w": 0.9,
+  "name_es": "Dulce Misterioso",
+  "name_en": "Mystery Sweet",
+  "desc_es": "Su mundo gira en torno a los dulces.",
+  "desc_en": "Its world revolves around sweets."
+ },
+ {
+  "id": "farm_01",
+  "c": "farm",
+  "r": 0,
+  "shape": "blob",
+  "col": [
+   "#FFEB3B",
+   "#FFF59D",
+   "#FF9800"
+  ],
+  "f": [
+   "beak",
+   "wings",
+   "eyes",
+   "smile"
+  ],
+  "size": 0.96,
+  "w": 0.85,
+  "name_es": "Pollito Pío",
+  "name_en": "Peeping Chick",
+  "desc_es": "Su mundo gira en torno a la granja.",
+  "desc_en": "Its world revolves around the farm."
+ },
+ {
+  "id": "farm_02",
+  "c": "farm",
+  "r": 0,
+  "shape": "bear",
+  "col": [
+   "#FFFFFF",
+   "#212121",
+   "#F8BBD0"
+  ],
+  "f": [
+   "ears_drop",
+   "eyes_patch",
+   "smile",
+   "snout"
+  ],
+  "size": 1.0,
+  "w": 0.97,
+  "name_es": "Vaquita Manchas",
+  "name_en": "Spotted Cow",
+  "desc_es": "Siempre aparece cuando hay la granja.",
+  "desc_en": "Always shows up when there is the farm."
+ },
+ {
+  "id": "farm_03",
+  "c": "farm",
+  "r": 0,
+  "shape": "bear",
+  "col": [
+   "#F8A5C2",
+   "#FFD1DC",
+   "#E91E63"
+  ],
+  "f": [
+   "ears_point",
+   "eyes",
+   "smile",
+   "snout",
+   "cheeks"
+  ],
+  "size": 1.04,
+  "w": 0.93,
+  "name_es": "Cerdito Rosa",
+  "name_en": "Pink Piglet",
+  "desc_es": "Un clásico de la granja que no te puedes perder.",
+  "desc_en": "A classic of the farm you can't miss."
+ },
+ {
+  "id": "farm_04",
+  "c": "farm",
+  "r": 0,
+  "shape": "bear",
+  "col": [
+   "#F5F5F5",
+   "#BCAAA4",
+   "#5D4037"
+  ],
+  "f": [
+   "horns",
+   "ears_drop",
+   "eyes",
+   "smile",
+   "snout"
+  ],
+  "size": 0.98,
+  "w": 0.89,
+  "name_es": "Cabrita Saltarina",
+  "name_en": "Jumping Kid",
+  "desc_es": "Dicen que trae suerte si lo tuyo es la granja.",
+  "desc_en": "They say it brings luck if you're into the farm."
+ },
+ {
+  "id": "farm_05",
+  "c": "farm",
+  "r": 0,
+  "shape": "blob",
+  "col": [
+   "#FFF176",
+   "#FFFDE7",
+   "#FF8F00"
+  ],
+  "f": [
+   "beak",
    "wings",
    "eyes",
    "smile",
    "cheeks"
   ],
-  "size": 1.06,
-  "w": 0.7,
-  "name_es": "Campana Dorada",
-  "name_en": "Golden Bell",
-  "desc_es": "Siempre aparece cuando hay las fiestas.",
-  "desc_en": "Always shows up when there is parties."
+  "size": 1.02,
+  "w": 0.85,
+  "name_es": "Patito Feliz",
+  "name_en": "Happy Duckling",
+  "desc_es": "Es el favorito de quienes viven por la granja.",
+  "desc_en": "A favorite of anyone who lives for the farm."
  },
  {
-  "id": "festive_22",
-  "c": "festive",
-  "r": 1,
-  "shape": "heart",
+  "id": "farm_06",
+  "c": "farm",
+  "r": 0,
+  "shape": "blob",
   "col": [
-   "#FF4099",
-   "#F8C1DB",
+   "#E57373",
+   "#FFCDD2",
+   "#FFB300"
+  ],
+  "f": [
+   "beak",
+   "wings",
+   "tail",
+   "eyes",
+   "smile"
+  ],
+  "size": 0.96,
+  "w": 0.97,
+  "name_es": "Gallina Roja",
+  "name_en": "Red Hen",
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a la granja.",
+  "desc_en": "Nobody knows where it comes from, but it points to the farm."
+ },
+ {
+  "id": "farm_07",
+  "c": "farm",
+  "r": 0,
+  "shape": "bear",
+  "col": [
+   "#A1662F",
+   "#D7A86E",
+   "#4E342E"
+  ],
+  "f": [
+   "mane",
+   "ears_point",
+   "eyes",
+   "smile",
+   "snout",
+   "tail"
+  ],
+  "size": 1.0,
+  "w": 0.93,
+  "name_es": "Caballito Trote",
+  "name_en": "Trotting Pony",
+  "desc_es": "Compañero ideal para hablar de la granja.",
+  "desc_en": "The perfect companion for talking about the farm."
+ },
+ {
+  "id": "farm_08",
+  "c": "farm",
+  "r": 0,
+  "shape": "cone",
+  "col": [
+   "#FF9800",
+   "#FFE0B2",
+   "#4CAF50"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.04,
+  "w": 0.89,
+  "name_es": "Zanahoria Alegre",
+  "name_en": "Happy Carrot",
+  "desc_es": "Aparece en cualquier historia sobre la granja.",
+  "desc_en": "Shows up in every story about the farm."
+ },
+ {
+  "id": "farm_09",
+  "c": "farm",
+  "r": 0,
+  "shape": "capsule",
+  "col": [
+   "#FFD54F",
+   "#FFF59D",
+   "#7CB342"
+  ],
+  "f": [
+   "stripes",
+   "eyes",
+   "smile"
+  ],
+  "size": 0.98,
+  "w": 0.85,
+  "name_es": "Maíz Dorado",
+  "name_en": "Golden Corn",
+  "desc_es": "Su mundo gira en torno a la granja.",
+  "desc_en": "Its world revolves around the farm."
+ },
+ {
+  "id": "farm_10",
+  "c": "farm",
+  "r": 0,
+  "shape": "drop",
+  "col": [
+   "#FFF3E0",
+   "#FFE0B2",
+   "#A1887F"
+  ],
+  "f": [
+   "spots",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.02,
+  "w": 0.97,
+  "name_es": "Huevo de Granja",
+  "name_en": "Farm Egg",
+  "desc_es": "Siempre aparece cuando hay la granja.",
+  "desc_en": "Always shows up when there is the farm."
+ },
+ {
+  "id": "farm_11",
+  "c": "farm",
+  "r": 1,
+  "shape": "bear",
+  "col": [
+   "#9E9E9E",
+   "#E0E0E0",
+   "#424242"
+  ],
+  "f": [
+   "ears_long",
+   "eyes",
+   "smile",
+   "snout"
+  ],
+  "size": 1.05,
+  "w": 1.08,
+  "name_es": "Burro Orejón",
+  "name_en": "Big-eared Donkey",
+  "desc_es": "Un clásico de la granja que no te puedes perder.",
+  "desc_en": "A classic of the farm you can't miss."
+ },
+ {
+  "id": "farm_12",
+  "c": "farm",
+  "r": 1,
+  "shape": "blob",
+  "col": [
+   "#FF7043",
+   "#FFCCBC",
+   "#FFD600"
+  ],
+  "f": [
+   "beak",
+   "wings",
+   "crown",
+   "tail",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.09,
+  "w": 1.04,
+  "name_es": "Gallo Madrugador",
+  "name_en": "Early Rooster",
+  "desc_es": "Dicen que trae suerte si lo tuyo es la granja.",
+  "desc_en": "They say it brings luck if you're into the farm."
+ },
+ {
+  "id": "farm_13",
+  "c": "farm",
+  "r": 1,
+  "shape": "cone",
+  "col": [
+   "#D7A86E",
+   "#FFE082",
+   "#6D4C41"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks",
+   "spots"
+  ],
+  "size": 1.13,
+  "w": 1.0,
+  "name_es": "Espantapájaros Risueño",
+  "name_en": "Cheerful Scarecrow",
+  "desc_es": "Es el favorito de quienes viven por la granja.",
+  "desc_en": "A favorite of anyone who lives for the farm."
+ },
+ {
+  "id": "farm_14",
+  "c": "farm",
+  "r": 1,
+  "shape": "car",
+  "col": [
+   "#E53935",
+   "#FFCDD2",
+   "#263238"
+  ],
+  "f": [
+   "wheels",
+   "windows"
+  ],
+  "size": 1.07,
+  "w": 1.12,
+  "name_es": "Tractor Rojo",
+  "name_en": "Red Tractor",
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a la granja.",
+  "desc_en": "Nobody knows where it comes from, but it points to the farm."
+ },
+ {
+  "id": "farm_15",
+  "c": "farm",
+  "r": 1,
+  "shape": "bear",
+  "col": [
+   "#BCAAA4",
+   "#FFFFFF",
+   "#5D4037"
+  ],
+  "f": [
+   "ears_long",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.11,
+  "w": 1.08,
+  "name_es": "Conejo Granjero",
+  "name_en": "Farm Rabbit",
+  "desc_es": "Compañero ideal para hablar de la granja.",
+  "desc_en": "The perfect companion for talking about the farm."
+ },
+ {
+  "id": "farm_16",
+  "c": "farm",
+  "r": 1,
+  "shape": "cloud",
+  "col": [
+   "#455A64",
+   "#CFD8DC",
+   "#FF80AB"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.05,
+  "w": 1.04,
+  "name_es": "Oveja Negra",
+  "name_en": "Black Sheep",
+  "desc_es": "Aparece en cualquier historia sobre la granja.",
+  "desc_en": "Shows up in every story about the farm."
+ },
+ {
+  "id": "farm_17",
+  "c": "farm",
+  "r": 1,
+  "shape": "disc",
+  "col": [
+   "#FFB300",
+   "#FFE082",
+   "#8D5A2B"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "gloss"
+  ],
+  "size": 1.09,
+  "w": 1.0,
+  "name_es": "Panal Dulce",
+  "name_en": "Sweet Honeycomb",
+  "desc_es": "Su mundo gira en torno a la granja.",
+  "desc_en": "Its world revolves around the farm."
+ },
+ {
+  "id": "farm_18",
+  "c": "farm",
+  "r": 1,
+  "shape": "ball",
+  "col": [
+   "#A1887F",
+   "#FFE0B2",
+   "#558B2F"
+  ],
+  "f": [
+   "shellmark",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.13,
+  "w": 1.12,
+  "name_es": "Caracol del Huerto",
+  "name_en": "Garden Snail",
+  "desc_es": "Siempre aparece cuando hay la granja.",
+  "desc_en": "Always shows up when there is the farm."
+ },
+ {
+  "id": "farm_19",
+  "c": "farm",
+  "r": 2,
+  "shape": "box",
+  "col": [
+   "#C62828",
+   "#FFEBEE",
    "#FFFFFF"
+  ],
+  "f": [
+   "panels",
+   "eyes_big",
+   "smile"
+  ],
+  "size": 1.16,
+  "w": 1.23,
+  "name_es": "Granero Mágico",
+  "name_en": "Magic Barn",
+  "desc_es": "Un clásico de la granja que no te puedes perder.",
+  "desc_en": "A classic of the farm you can't miss."
+ },
+ {
+  "id": "farm_20",
+  "c": "farm",
+  "r": 2,
+  "shape": "bear",
+  "col": [
+   "#FFFFFF",
+   "#212121",
+   "#90CAF9"
+  ],
+  "f": [
+   "wings",
+   "ears_drop",
+   "eyes_patch",
+   "smile",
+   "snout"
+  ],
+  "size": 1.2,
+  "w": 1.19,
+  "name_es": "Vaca Voladora",
+  "name_en": "Flying Cow",
+  "desc_es": "Dicen que trae suerte si lo tuyo es la granja.",
+  "desc_en": "They say it brings luck if you're into the farm."
+ },
+ {
+  "id": "farm_21",
+  "c": "farm",
+  "r": 2,
+  "shape": "bear",
+  "col": [
+   "#F48FB1",
+   "#FFD1DC",
+   "#FFD54F"
+  ],
+  "f": [
+   "halo",
+   "glow",
+   "ears_point",
+   "eyes",
+   "smile",
+   "snout",
+   "cheeks"
+  ],
+  "size": 1.14,
+  "w": 1.15,
+  "name_es": "Cerdo Real",
+  "name_en": "Royal Pig",
+  "desc_es": "Es el favorito de quienes viven por la granja.",
+  "desc_en": "A favorite of anyone who lives for the farm."
+ },
+ {
+  "id": "farm_22",
+  "c": "farm",
+  "r": 2,
+  "shape": "blob",
+  "col": [
+   "#00ACC1",
+   "#80DEEA",
+   "#7C4DFF"
+  ],
+  "f": [
+   "beak",
+   "tail",
+   "wings",
+   "eyes",
+   "smile",
+   "crown"
+  ],
+  "size": 1.18,
+  "w": 1.27,
+  "name_es": "Pavo Real",
+  "name_en": "Peacock",
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a la granja.",
+  "desc_en": "Nobody knows where it comes from, but it points to the farm."
+ },
+ {
+  "id": "farm_23",
+  "c": "farm",
+  "r": 3,
+  "shape": "blob",
+  "col": [
+   "#FFD54F",
+   "#FFF8E1",
+   "#FF8F00"
+  ],
+  "f": [
+   "beak",
+   "wings",
+   "crown",
+   "gloss",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.31,
+  "w": 1.33,
+  "name_es": "Gallina de Huevos de Oro",
+  "name_en": "Golden Egg Hen",
+  "desc_es": "Compañero ideal para hablar de la granja.",
+  "desc_en": "The perfect companion for talking about the farm."
+ },
+ {
+  "id": "farm_24",
+  "c": "farm",
+  "r": 3,
+  "shape": "bear",
+  "col": [
+   "#FFFFFF",
+   "#FFC1E3",
+   "#FFEB3B"
+  ],
+  "f": [
+   "horns",
+   "mane",
+   "ears_point",
+   "eyes",
+   "smile",
+   "rainbow"
+  ],
+  "size": 1.25,
+  "w": 1.29,
+  "name_es": "Poni Arcoíris",
+  "name_en": "Rainbow Pony",
+  "desc_es": "Aparece en cualquier historia sobre la granja.",
+  "desc_en": "Shows up in every story about the farm."
+ },
+ {
+  "id": "farm_25",
+  "c": "farm",
+  "r": 4,
+  "shape": "blob",
+  "col": [
+   "#B0BEC5",
+   "#ECEFF1",
+   "#7C4DFF"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "glow",
+   "gloss"
+  ],
+  "size": 1.38,
+  "w": 0.9,
+  "name_es": "Espantapájaros Fantasma",
+  "name_en": "Ghost Scarecrow",
+  "desc_es": "Su mundo gira en torno a la granja.",
+  "desc_en": "Its world revolves around the farm."
+ },
+ {
+  "id": "safari_01",
+  "c": "safari",
+  "r": 0,
+  "shape": "dino",
+  "col": [
+   "#FFCA28",
+   "#FFF8E1",
+   "#8D5A2B"
+  ],
+  "f": [
+   "longneck",
+   "eyes",
+   "smile"
+  ],
+  "size": 0.96,
+  "w": 0.85,
+  "name_es": "Jirafa Manchas",
+  "name_en": "Spotted Giraffe",
+  "desc_es": "Su mundo gira en torno a la sabana.",
+  "desc_en": "Its world revolves around the savanna."
+ },
+ {
+  "id": "safari_02",
+  "c": "safari",
+  "r": 0,
+  "shape": "bear",
+  "col": [
+   "#FFFFFF",
+   "#212121",
+   "#90A4AE"
+  ],
+  "f": [
+   "mane",
+   "ears_round",
+   "eyes",
+   "smile",
+   "snout",
+   "stripes"
+  ],
+  "size": 1.0,
+  "w": 0.97,
+  "name_es": "Cebra Rayas",
+  "name_en": "Striped Zebra",
+  "desc_es": "Siempre aparece cuando hay la sabana.",
+  "desc_en": "Always shows up when there is the savanna."
+ },
+ {
+  "id": "safari_03",
+  "c": "safari",
+  "r": 0,
+  "shape": "bear",
+  "col": [
+   "#B0BEC5",
+   "#ECEFF1",
+   "#607D8B"
+  ],
+  "f": [
+   "ears_round",
+   "eyes",
+   "smile",
+   "snout",
+   "cheeks"
+  ],
+  "size": 1.04,
+  "w": 0.93,
+  "name_es": "Elefante Trompita",
+  "name_en": "Trunk Elephant",
+  "desc_es": "Un clásico de la sabana que no te puedes perder.",
+  "desc_en": "A classic of the savanna you can't miss."
+ },
+ {
+  "id": "safari_04",
+  "c": "safari",
+  "r": 0,
+  "shape": "bear",
+  "col": [
+   "#A1662F",
+   "#FFE0B2",
+   "#5D4037"
+  ],
+  "f": [
+   "ears_round",
+   "eyes",
+   "smile",
+   "snout",
+   "tail",
+   "cheeks"
+  ],
+  "size": 0.98,
+  "w": 0.89,
+  "name_es": "Mono Travieso",
+  "name_en": "Naughty Monkey",
+  "desc_es": "Dicen que trae suerte si lo tuyo es la sabana.",
+  "desc_en": "They say it brings luck if you're into the savanna."
+ },
+ {
+  "id": "safari_05",
+  "c": "safari",
+  "r": 0,
+  "shape": "ball",
+  "col": [
+   "#B39DDB",
+   "#EDE7F6",
+   "#7E57C2"
+  ],
+  "f": [
+   "ears_round",
+   "eyes",
+   "smile",
+   "snout",
+   "cheeks"
+  ],
+  "size": 1.02,
+  "w": 0.85,
+  "name_es": "Hipopótamo Bebé",
+  "name_en": "Baby Hippo",
+  "desc_es": "Es el favorito de quienes viven por la sabana.",
+  "desc_en": "A favorite of anyone who lives for the savanna."
+ },
+ {
+  "id": "safari_06",
+  "c": "safari",
+  "r": 0,
+  "shape": "bear",
+  "col": [
+   "#9E9E9E",
+   "#E0E0E0",
+   "#424242"
+  ],
+  "f": [
+   "horns",
+   "ears_round",
+   "eyes",
+   "smile",
+   "snout"
+  ],
+  "size": 0.96,
+  "w": 0.97,
+  "name_es": "Rinoceronte Mini",
+  "name_en": "Mini Rhino",
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a la sabana.",
+  "desc_en": "Nobody knows where it comes from, but it points to the savanna."
+ },
+ {
+  "id": "safari_07",
+  "c": "safari",
+  "r": 0,
+  "shape": "bear",
+  "col": [
+   "#D7B58A",
+   "#FFF3E0",
+   "#5D4037"
+  ],
+  "f": [
+   "ears_round",
+   "eyes_patch",
+   "smile",
+   "snout",
+   "tail"
+  ],
+  "size": 1.0,
+  "w": 0.93,
+  "name_es": "Suricata Vigía",
+  "name_en": "Lookout Meerkat",
+  "desc_es": "Compañero ideal para hablar de la sabana.",
+  "desc_en": "The perfect companion for talking about the savanna."
+ },
+ {
+  "id": "safari_08",
+  "c": "safari",
+  "r": 0,
+  "shape": "dino",
+  "col": [
+   "#66BB6A",
+   "#C8E6C9",
+   "#33691E"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "tail",
+   "spikes"
+  ],
+  "size": 1.04,
+  "w": 0.89,
+  "name_es": "Cocodrilo Sonriente",
+  "name_en": "Smiling Croc",
+  "desc_es": "Aparece en cualquier historia sobre la sabana.",
+  "desc_en": "Shows up in every story about the savanna."
+ },
+ {
+  "id": "safari_09",
+  "c": "safari",
+  "r": 0,
+  "shape": "blob",
+  "col": [
+   "#F48FB1",
+   "#FFE0EC",
+   "#E91E63"
+  ],
+  "f": [
+   "beak",
+   "wings",
+   "eyes",
+   "smile",
+   "tail"
+  ],
+  "size": 0.98,
+  "w": 0.85,
+  "name_es": "Flamenco Rosa",
+  "name_en": "Pink Flamingo",
+  "desc_es": "Su mundo gira en torno a la sabana.",
+  "desc_en": "Its world revolves around the savanna."
+ },
+ {
+  "id": "safari_10",
+  "c": "safari",
+  "r": 0,
+  "shape": "blob",
+  "col": [
+   "#263238",
+   "#FFFFFF",
+   "#FF9800"
+  ],
+  "f": [
+   "beak",
+   "wings",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.02,
+  "w": 0.97,
+  "name_es": "Tucán Pico",
+  "name_en": "Toucan",
+  "desc_es": "Siempre aparece cuando hay la sabana.",
+  "desc_en": "Always shows up when there is the savanna."
+ },
+ {
+  "id": "safari_11",
+  "c": "safari",
+  "r": 1,
+  "shape": "bear",
+  "col": [
+   "#F2B84B",
+   "#FFE9B0",
+   "#5D4037"
+  ],
+  "f": [
+   "ears_round",
+   "eyes",
+   "smile",
+   "snout",
+   "whiskers",
+   "tail"
+  ],
+  "size": 1.05,
+  "w": 1.08,
+  "name_es": "Leopardo Manchas",
+  "name_en": "Leopard",
+  "desc_es": "Un clásico de la sabana que no te puedes perder.",
+  "desc_en": "A classic of the savanna you can't miss."
+ },
+ {
+  "id": "safari_12",
+  "c": "safari",
+  "r": 1,
+  "shape": "bear",
+  "col": [
+   "#FFC107",
+   "#FFF3C4",
+   "#5D4037"
+  ],
+  "f": [
+   "ears_round",
+   "eyes",
+   "smile",
+   "snout",
+   "tail",
+   "stripes"
+  ],
+  "size": 1.09,
+  "w": 1.04,
+  "name_es": "Guepardo Veloz",
+  "name_en": "Swift Cheetah",
+  "desc_es": "Dicen que trae suerte si lo tuyo es la sabana.",
+  "desc_en": "They say it brings luck if you're into the savanna."
+ },
+ {
+  "id": "safari_13",
+  "c": "safari",
+  "r": 1,
+  "shape": "bear",
+  "col": [
+   "#546E7A",
+   "#B0BEC5",
+   "#263238"
+  ],
+  "f": [
+   "ears_round",
+   "eyes",
+   "smile",
+   "snout",
+   "cheeks"
+  ],
+  "size": 1.13,
+  "w": 1.0,
+  "name_es": "Gorila Amable",
+  "name_en": "Gentle Gorilla",
+  "desc_es": "Es el favorito de quienes viven por la sabana.",
+  "desc_en": "A favorite of anyone who lives for the savanna."
+ },
+ {
+  "id": "safari_14",
+  "c": "safari",
+  "r": 1,
+  "shape": "bear",
+  "col": [
+   "#D2A66B",
+   "#F2D9A7",
+   "#8D5A2B"
+  ],
+  "f": [
+   "ears_round",
+   "eyes",
+   "smile",
+   "snout",
+   "tail"
+  ],
+  "size": 1.07,
+  "w": 1.12,
+  "name_es": "Camello Dromedario",
+  "name_en": "Dromedary Camel",
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a la sabana.",
+  "desc_en": "Nobody knows where it comes from, but it points to the savanna."
+ },
+ {
+  "id": "safari_15",
+  "c": "safari",
+  "r": 1,
+  "shape": "blob",
+  "col": [
+   "#E53935",
+   "#FFEB3B",
+   "#1976D2"
+  ],
+  "f": [
+   "beak",
+   "wings",
+   "tail",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.11,
+  "w": 1.08,
+  "name_es": "Guacamayo Selvático",
+  "name_en": "Jungle Macaw",
+  "desc_es": "Compañero ideal para hablar de la sabana.",
+  "desc_en": "The perfect companion for talking about the savanna."
+ },
+ {
+  "id": "safari_16",
+  "c": "safari",
+  "r": 1,
+  "shape": "capsule",
+  "col": [
+   "#9CCC65",
+   "#DCEDC8",
+   "#558B2F"
+  ],
+  "f": [
+   "stripes",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.05,
+  "w": 1.04,
+  "name_es": "Serpiente Cascabel",
+  "name_en": "Rattlesnake",
+  "desc_es": "Aparece en cualquier historia sobre la sabana.",
+  "desc_en": "Shows up in every story about the savanna."
+ },
+ {
+  "id": "safari_17",
+  "c": "safari",
+  "r": 1,
+  "shape": "dino",
+  "col": [
+   "#26C6DA",
+   "#B2EBF2",
+   "#FFEB3B"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "tail",
+   "spikes"
+  ],
+  "size": 1.09,
+  "w": 1.0,
+  "name_es": "Camaleón Turquesa",
+  "name_en": "Turquoise Chameleon",
+  "desc_es": "Su mundo gira en torno a la sabana.",
+  "desc_en": "Its world revolves around the savanna."
+ },
+ {
+  "id": "safari_18",
+  "c": "safari",
+  "r": 1,
+  "shape": "bear",
+  "col": [
+   "#37474F",
+   "#78909C",
+   "#7C4DFF"
+  ],
+  "f": [
+   "ears_point",
+   "eyes",
+   "smile",
+   "whiskers",
+   "tail",
+   "glow"
+  ],
+  "size": 1.13,
+  "w": 1.12,
+  "name_es": "Pantera Noche",
+  "name_en": "Night Panther",
+  "desc_es": "Siempre aparece cuando hay la sabana.",
+  "desc_en": "Always shows up when there is the savanna."
+ },
+ {
+  "id": "safari_19",
+  "c": "safari",
+  "r": 2,
+  "shape": "bear",
+  "col": [
+   "#FFB300",
+   "#FFE082",
+   "#E65100"
+  ],
+  "f": [
+   "mane",
+   "eyes",
+   "smile",
+   "snout",
+   "halo"
+  ],
+  "size": 1.16,
+  "w": 1.23,
+  "name_es": "León Rey",
+  "name_en": "Lion King",
+  "desc_es": "Un clásico de la sabana que no te puedes perder.",
+  "desc_en": "A classic of the savanna you can't miss."
+ },
+ {
+  "id": "safari_20",
+  "c": "safari",
+  "r": 2,
+  "shape": "bear",
+  "col": [
+   "#7986CB",
+   "#C5CAE9",
+   "#FFEB3B"
+  ],
+  "f": [
+   "ears_round",
+   "eyes",
+   "smile",
+   "snout",
+   "glow",
+   "halo"
+  ],
+  "size": 1.2,
+  "w": 1.19,
+  "name_es": "Elefante Estelar",
+  "name_en": "Star Elephant",
+  "desc_es": "Dicen que trae suerte si lo tuyo es la sabana.",
+  "desc_en": "They say it brings luck if you're into the savanna."
+ },
+ {
+  "id": "safari_21",
+  "c": "safari",
+  "r": 2,
+  "shape": "dino",
+  "col": [
+   "#8D6E63",
+   "#D7CCC8",
+   "#FFD54F"
+  ],
+  "f": [
+   "crown",
+   "eyes",
+   "smile",
+   "tail",
+   "spikes"
+  ],
+  "size": 1.14,
+  "w": 1.15,
+  "name_es": "Komodo Real",
+  "name_en": "Royal Komodo",
+  "desc_es": "Es el favorito de quienes viven por la sabana.",
+  "desc_en": "A favorite of anyone who lives for the savanna."
+ },
+ {
+  "id": "safari_22",
+  "c": "safari",
+  "r": 2,
+  "shape": "bear",
+  "col": [
+   "#FFFFFF",
+   "#FF80AB",
+   "#40C4FF"
+  ],
+  "f": [
+   "mane",
+   "ears_round",
+   "eyes",
+   "smile",
+   "stripes",
+   "rainbow"
+  ],
+  "size": 1.18,
+  "w": 1.27,
+  "name_es": "Cebra Arcoíris",
+  "name_en": "Rainbow Zebra",
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a la sabana.",
+  "desc_en": "Nobody knows where it comes from, but it points to the savanna."
+ },
+ {
+  "id": "safari_23",
+  "c": "safari",
+  "r": 3,
+  "shape": "bear",
+  "col": [
+   "#FFB300",
+   "#FFE0B2",
+   "#4E342E"
+  ],
+  "f": [
+   "ears_round",
+   "eyes",
+   "smile",
+   "snout",
+   "whiskers",
+   "tail",
+   "stripes",
+   "gloss"
+  ],
+  "size": 1.31,
+  "w": 1.33,
+  "name_es": "Tigre Dorado",
+  "name_en": "Golden Tiger",
+  "desc_es": "Compañero ideal para hablar de la sabana.",
+  "desc_en": "The perfect companion for talking about the savanna."
+ },
+ {
+  "id": "safari_24",
+  "c": "safari",
+  "r": 3,
+  "shape": "dino",
+  "col": [
+   "#FFF59D",
+   "#FFFFFF",
+   "#FFB300"
+  ],
+  "f": [
+   "longneck",
+   "wings",
+   "eyes",
+   "smile",
+   "gloss"
+  ],
+  "size": 1.25,
+  "w": 1.29,
+  "name_es": "Jirafa Celestial",
+  "name_en": "Celestial Giraffe",
+  "desc_es": "Aparece en cualquier historia sobre la sabana.",
+  "desc_en": "Shows up in every story about the savanna."
+ },
+ {
+  "id": "safari_25",
+  "c": "safari",
+  "r": 4,
+  "shape": "bear",
+  "col": [
+   "#CFD8DC",
+   "#ECEFF1",
+   "#7C4DFF"
+  ],
+  "f": [
+   "ears_round",
+   "eyes",
+   "smile",
+   "snout",
+   "glow"
+  ],
+  "size": 1.38,
+  "w": 0.9,
+  "name_es": "Elefante Fantasma",
+  "name_en": "Ghost Elephant",
+  "desc_es": "Su mundo gira en torno a la sabana.",
+  "desc_en": "Its world revolves around the savanna."
+ },
+ {
+  "id": "bugs_01",
+  "c": "bugs",
+  "r": 0,
+  "shape": "drop",
+  "col": [
+   "#E53935",
+   "#FF8A80",
+   "#212121"
+  ],
+  "f": [
+   "spots",
+   "eyes",
+   "smile"
+  ],
+  "size": 0.96,
+  "w": 0.85,
+  "name_es": "Mariquita Puntos",
+  "name_en": "Dotted Ladybug",
+  "desc_es": "Su mundo gira en torno a el jardín.",
+  "desc_en": "Its world revolves around the garden."
+ },
+ {
+  "id": "bugs_02",
+  "c": "bugs",
+  "r": 0,
+  "shape": "ball",
+  "col": [
+   "#FFD600",
+   "#FFF59D",
+   "#212121"
+  ],
+  "f": [
+   "stripes",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.0,
+  "w": 0.97,
+  "name_es": "Abejita Zumbona",
+  "name_en": "Buzzing Bee",
+  "desc_es": "Siempre aparece cuando hay el jardín.",
+  "desc_en": "Always shows up when there is the garden."
+ },
+ {
+  "id": "bugs_03",
+  "c": "bugs",
+  "r": 0,
+  "shape": "blob",
+  "col": [
+   "#42A5F5",
+   "#BBDEFB",
+   "#1565C0"
+  ],
+  "f": [
+   "wings",
+   "eyes",
+   "smile",
+   "cheeks",
+   "antenna"
+  ],
+  "size": 1.04,
+  "w": 0.93,
+  "name_es": "Mariposa Azul",
+  "name_en": "Blue Butterfly",
+  "desc_es": "Un clásico de el jardín que no te puedes perder.",
+  "desc_en": "A classic of the garden you can't miss."
+ },
+ {
+  "id": "bugs_04",
+  "c": "bugs",
+  "r": 0,
+  "shape": "capsule",
+  "col": [
+   "#8BC34A",
+   "#DCEDC8",
+   "#33691E"
+  ],
+  "f": [
+   "stripes",
+   "eyes",
+   "smile",
+   "cheeks",
+   "antenna"
+  ],
+  "size": 0.98,
+  "w": 0.89,
+  "name_es": "Oruga Golosa",
+  "name_en": "Hungry Caterpillar",
+  "desc_es": "Dicen que trae suerte si lo tuyo es el jardín.",
+  "desc_en": "They say it brings luck if you're into the garden."
+ },
+ {
+  "id": "bugs_05",
+  "c": "bugs",
+  "r": 0,
+  "shape": "blob",
+  "col": [
+   "#5D4037",
+   "#BCAAA4",
+   "#FF8F00"
+  ],
+  "f": [
+   "antenna",
+   "eyes_big",
+   "smile"
+  ],
+  "size": 1.02,
+  "w": 0.85,
+  "name_es": "Hormiga Obrera",
+  "name_en": "Worker Ant",
+  "desc_es": "Es el favorito de quienes viven por el jardín.",
+  "desc_en": "A favorite of anyone who lives for the garden."
+ },
+ {
+  "id": "bugs_06",
+  "c": "bugs",
+  "r": 0,
+  "shape": "blob",
+  "col": [
+   "#9CCC65",
+   "#DCEDC8",
+   "#33691E"
+  ],
+  "f": [
+   "antenna",
+   "eyes",
+   "smile",
+   "wings"
+  ],
+  "size": 0.96,
+  "w": 0.97,
+  "name_es": "Saltamontes Verde",
+  "name_en": "Green Grasshopper",
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a el jardín.",
+  "desc_en": "Nobody knows where it comes from, but it points to the garden."
+ },
+ {
+  "id": "bugs_07",
+  "c": "bugs",
+  "r": 0,
+  "shape": "blob",
+  "col": [
+   "#FFEB3B",
+   "#FFF9C4",
+   "#FF6F00"
+  ],
+  "f": [
+   "antenna",
+   "glow",
+   "eyes",
+   "smile",
+   "wings"
+  ],
+  "size": 1.0,
+  "w": 0.93,
+  "name_es": "Luciérnaga Chispa",
+  "name_en": "Spark Firefly",
+  "desc_es": "Compañero ideal para hablar de el jardín.",
+  "desc_en": "The perfect companion for talking about the garden."
+ },
+ {
+  "id": "bugs_08",
+  "c": "bugs",
+  "r": 0,
+  "shape": "blob",
+  "col": [
+   "#4DD0E1",
+   "#E0F7FA",
+   "#0097A7"
+  ],
+  "f": [
+   "wings",
+   "antenna",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.04,
+  "w": 0.89,
+  "name_es": "Libélula Cristal",
+  "name_en": "Crystal Dragonfly",
+  "desc_es": "Aparece en cualquier historia sobre el jardín.",
+  "desc_en": "Shows up in every story about the garden."
+ },
+ {
+  "id": "bugs_09",
+  "c": "bugs",
+  "r": 0,
+  "shape": "ball",
+  "col": [
+   "#26A69A",
+   "#B2DFDB",
+   "#004D40"
+  ],
+  "f": [
+   "gloss",
+   "shellmark",
+   "eyes",
+   "smile"
+  ],
+  "size": 0.98,
+  "w": 0.85,
+  "name_es": "Escarabajo Brillo",
+  "name_en": "Shiny Beetle",
+  "desc_es": "Su mundo gira en torno a el jardín.",
+  "desc_en": "Its world revolves around the garden."
+ },
+ {
+  "id": "bugs_10",
+  "c": "bugs",
+  "r": 0,
+  "shape": "ball",
+  "col": [
+   "#7CB342",
+   "#DCEDC8",
+   "#33691E"
+  ],
+  "f": [
+   "note",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.02,
+  "w": 0.97,
+  "name_es": "Grillo Cantor",
+  "name_en": "Singing Cricket",
+  "desc_es": "Siempre aparece cuando hay el jardín.",
+  "desc_en": "Always shows up when there is the garden."
+ },
+ {
+  "id": "bugs_11",
+  "c": "bugs",
+  "r": 1,
+  "shape": "blob",
+  "col": [
+   "#FF8F00",
+   "#FFE0B2",
+   "#212121"
+  ],
+  "f": [
+   "wings",
+   "antenna",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.05,
+  "w": 1.08,
+  "name_es": "Mariposa Monarca",
+  "name_en": "Monarch Butterfly",
+  "desc_es": "Un clásico de el jardín que no te puedes perder.",
+  "desc_en": "A classic of the garden you can't miss."
+ },
+ {
+  "id": "bugs_12",
+  "c": "bugs",
+  "r": 1,
+  "shape": "bear",
+  "col": [
+   "#5D4037",
+   "#BCAAA4",
+   "#212121"
+  ],
+  "f": [
+   "horns",
+   "ears_round",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.09,
+  "w": 1.04,
+  "name_es": "Escarabajo Rinoceronte",
+  "name_en": "Rhino Beetle",
+  "desc_es": "Dicen que trae suerte si lo tuyo es el jardín.",
+  "desc_en": "They say it brings luck if you're into the garden."
+ },
+ {
+  "id": "bugs_13",
+  "c": "bugs",
+  "r": 1,
+  "shape": "ball",
+  "col": [
+   "#5E35B1",
+   "#D1C4E9",
+   "#212121"
+  ],
+  "f": [
+   "spikes",
+   "eyes_big",
+   "smile"
+  ],
+  "size": 1.13,
+  "w": 1.0,
+  "name_es": "Araña Peluche",
+  "name_en": "Plush Spider",
+  "desc_es": "Es el favorito de quienes viven por el jardín.",
+  "desc_en": "A favorite of anyone who lives for the garden."
+ },
+ {
+  "id": "bugs_14",
+  "c": "bugs",
+  "r": 1,
+  "shape": "ball",
+  "col": [
+   "#FF8F00",
+   "#FFE0B2",
+   "#212121"
+  ],
+  "f": [
+   "stripes",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.07,
+  "w": 1.12,
+  "name_es": "Avispa Naranja",
+  "name_en": "Orange Wasp",
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a el jardín.",
+  "desc_en": "Nobody knows where it comes from, but it points to the garden."
+ },
+ {
+  "id": "bugs_15",
+  "c": "bugs",
+  "r": 1,
+  "shape": "dino",
+  "col": [
+   "#7CB342",
+   "#DCEDC8",
+   "#33691E"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "tail"
+  ],
+  "size": 1.11,
+  "w": 1.08,
+  "name_es": "Mantis Orante",
+  "name_en": "Praying Mantis",
+  "desc_es": "Compañero ideal para hablar de el jardín.",
+  "desc_en": "The perfect companion for talking about the garden."
+ },
+ {
+  "id": "bugs_16",
+  "c": "bugs",
+  "r": 1,
+  "shape": "capsule",
+  "col": [
+   "#FF7043",
+   "#FFCCBC",
+   "#3E2723"
+  ],
+  "f": [
+   "stripes",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.05,
+  "w": 1.04,
+  "name_es": "Ciempiés Alegre",
+  "name_en": "Happy Centipede",
+  "desc_es": "Aparece en cualquier historia sobre el jardín.",
+  "desc_en": "Shows up in every story about the garden."
+ },
+ {
+  "id": "bugs_17",
+  "c": "bugs",
+  "r": 1,
+  "shape": "blob",
+  "col": [
+   "#E1F5FE",
+   "#FFFFFF",
+   "#7C4DFF"
+  ],
+  "f": [
+   "wings",
+   "antenna",
+   "eyes",
+   "smile",
+   "glow"
+  ],
+  "size": 1.09,
+  "w": 1.0,
+  "name_es": "Polilla Lunar",
+  "name_en": "Moon Moth",
+  "desc_es": "Su mundo gira en torno a el jardín.",
+  "desc_en": "Its world revolves around the garden."
+ },
+ {
+  "id": "bugs_18",
+  "c": "bugs",
+  "r": 1,
+  "shape": "blob",
+  "col": [
+   "#D84315",
+   "#FFCCBC",
+   "#6D4C41"
+  ],
+  "f": [
+   "claws",
+   "tail",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.13,
+  "w": 1.12,
+  "name_es": "Escorpión Dulce",
+  "name_en": "Sweet Scorpion",
+  "desc_es": "Siempre aparece cuando hay el jardín.",
+  "desc_en": "Always shows up when there is the garden."
+ },
+ {
+  "id": "bugs_19",
+  "c": "bugs",
+  "r": 2,
+  "shape": "blob",
+  "col": [
+   "#E040FB",
+   "#F8BBD0",
+   "#40C4FF"
+  ],
+  "f": [
+   "wings",
+   "antenna",
+   "eyes",
+   "smile",
+   "glow"
+  ],
+  "size": 1.16,
+  "w": 1.23,
+  "name_es": "Mariposa Arcoíris",
+  "name_en": "Rainbow Butterfly",
+  "desc_es": "Un clásico de el jardín que no te puedes perder.",
+  "desc_en": "A classic of the garden you can't miss."
+ },
+ {
+  "id": "bugs_20",
+  "c": "bugs",
+  "r": 2,
+  "shape": "drop",
+  "col": [
+   "#FFB300",
+   "#FFE082",
+   "#8D5A2B"
+  ],
+  "f": [
+   "crown",
+   "stripes",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.2,
+  "w": 1.19,
+  "name_es": "Colmena Real",
+  "name_en": "Royal Hive",
+  "desc_es": "Dicen que trae suerte si lo tuyo es el jardín.",
+  "desc_en": "They say it brings luck if you're into the garden."
+ },
+ {
+  "id": "bugs_21",
+  "c": "bugs",
+  "r": 2,
+  "shape": "blob",
+  "col": [
+   "#FFD54F",
+   "#FFF8E1",
+   "#FF6F00"
+  ],
+  "f": [
+   "wings",
+   "antenna",
+   "glow",
+   "crown",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.14,
+  "w": 1.15,
+  "name_es": "Luciérnaga Dorada",
+  "name_en": "Golden Firefly",
+  "desc_es": "Es el favorito de quienes viven por el jardín.",
+  "desc_en": "A favorite of anyone who lives for the garden."
+ },
+ {
+  "id": "bugs_22",
+  "c": "bugs",
+  "r": 2,
+  "shape": "blob",
+  "col": [
+   "#1E88E5",
+   "#BBDEFB",
+   "#0D47A1"
+  ],
+  "f": [
+   "wings",
+   "antenna",
+   "gloss",
+   "glow",
+   "eyes_big"
+  ],
+  "size": 1.18,
+  "w": 1.27,
+  "name_es": "Libélula Zafiro",
+  "name_en": "Sapphire Dragonfly",
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a el jardín.",
+  "desc_en": "Nobody knows where it comes from, but it points to the garden."
+ },
+ {
+  "id": "bugs_23",
+  "c": "bugs",
+  "r": 3,
+  "shape": "blob",
+  "col": [
+   "#8D6E63",
+   "#D7CCC8",
+   "#FFD54F"
+  ],
+  "f": [
+   "crown",
+   "antenna",
+   "eyes_big",
+   "smile",
+   "wings"
+  ],
+  "size": 1.31,
+  "w": 1.33,
+  "name_es": "Reina de las Hormigas",
+  "name_en": "Ant Queen",
+  "desc_es": "Compañero ideal para hablar de el jardín.",
+  "desc_en": "The perfect companion for talking about the garden."
+ },
+ {
+  "id": "bugs_24",
+  "c": "bugs",
+  "r": 3,
+  "shape": "blob",
+  "col": [
+   "#B3E5FC",
+   "#FFFFFF",
+   "#40C4FF"
+  ],
+  "f": [
+   "wings",
+   "antenna",
+   "gloss",
+   "glow",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.25,
+  "w": 1.29,
+  "name_es": "Mariposa de Cristal",
+  "name_en": "Crystal Butterfly",
+  "desc_es": "Aparece en cualquier historia sobre el jardín.",
+  "desc_en": "Shows up in every story about the garden."
+ },
+ {
+  "id": "bugs_25",
+  "c": "bugs",
+  "r": 4,
+  "shape": "blob",
+  "col": [
+   "#B0BEC5",
+   "#ECEFF1",
+   "#7C4DFF"
+  ],
+  "f": [
+   "antenna",
+   "eyes_big",
+   "glow",
+   "gloss"
+  ],
+  "size": 1.38,
+  "w": 0.9,
+  "name_es": "Insecto Fantasma",
+  "name_en": "Ghost Bug",
+  "desc_es": "Su mundo gira en torno a el jardín.",
+  "desc_en": "Its world revolves around the garden."
+ },
+ {
+  "id": "sports_01",
+  "c": "sports",
+  "r": 0,
+  "shape": "ball",
+  "col": [
+   "#FFFFFF",
+   "#263238",
+   "#90A4AE"
+  ],
+  "f": [
+   "gloss",
+   "eyes",
+   "smile"
+  ],
+  "size": 0.96,
+  "w": 0.85,
+  "name_es": "Balón de Fútbol",
+  "name_en": "Soccer Ball",
+  "desc_es": "Su mundo gira en torno a el deporte.",
+  "desc_en": "Its world revolves around sports."
+ },
+ {
+  "id": "sports_02",
+  "c": "sports",
+  "r": 0,
+  "shape": "ball",
+  "col": [
+   "#FF7043",
+   "#FFAB91",
+   "#3E2723"
+  ],
+  "f": [
+   "stripes",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.0,
+  "w": 0.97,
+  "name_es": "Pelota de Baloncesto",
+  "name_en": "Basketball",
+  "desc_es": "Siempre aparece cuando hay el deporte.",
+  "desc_en": "Always shows up when there is sports."
+ },
+ {
+  "id": "sports_03",
+  "c": "sports",
+  "r": 0,
+  "shape": "ball",
+  "col": [
+   "#C6FF00",
+   "#F4FF81",
+   "#33691E"
+  ],
+  "f": [
+   "stripes",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.04,
+  "w": 0.93,
+  "name_es": "Pelota de Tenis",
+  "name_en": "Tennis Ball",
+  "desc_es": "Un clásico de el deporte que no te puedes perder.",
+  "desc_en": "A classic of sports you can't miss."
+ },
+ {
+  "id": "sports_04",
+  "c": "sports",
+  "r": 0,
+  "shape": "disc",
+  "col": [
+   "#F44336",
+   "#FFCDD2",
+   "#263238"
+  ],
+  "f": [
+   "stick",
+   "eyes",
+   "smile"
+  ],
+  "size": 0.98,
+  "w": 0.89,
+  "name_es": "Raqueta Feliz",
+  "name_en": "Happy Racket",
+  "desc_es": "Dicen que trae suerte si lo tuyo es el deporte.",
+  "desc_en": "They say it brings luck if you're into sports."
+ },
+ {
+  "id": "sports_05",
+  "c": "sports",
+  "r": 0,
+  "shape": "capsule",
+  "col": [
+   "#EEEEEE",
+   "#29B6F6",
+   "#263238"
+  ],
+  "f": [
+   "stripes",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.02,
+  "w": 0.85,
+  "name_es": "Zapatilla Veloz",
+  "name_en": "Fast Sneaker",
+  "desc_es": "Es el favorito de quienes viven por el deporte.",
+  "desc_en": "A favorite of anyone who lives for sports."
+ },
+ {
+  "id": "sports_06",
+  "c": "sports",
+  "r": 0,
+  "shape": "ball",
+  "col": [
+   "#E53935",
+   "#FFCDD2",
+   "#FFFFFF"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 0.96,
+  "w": 0.97,
+  "name_es": "Guante de Boxeo",
+  "name_en": "Boxing Glove",
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a el deporte.",
+  "desc_en": "Nobody knows where it comes from, but it points to sports."
+ },
+ {
+  "id": "sports_07",
+  "c": "sports",
+  "r": 0,
+  "shape": "capsule",
+  "col": [
+   "#8D5A2B",
+   "#D7A86E",
+   "#FFFFFF"
+  ],
+  "f": [
+   "stripes",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.0,
+  "w": 0.93,
+  "name_es": "Pelota de Rugby",
+  "name_en": "Rugby Ball",
+  "desc_es": "Compañero ideal para hablar de el deporte.",
+  "desc_en": "The perfect companion for talking about sports."
+ },
+ {
+  "id": "sports_08",
+  "c": "sports",
+  "r": 0,
+  "shape": "capsule",
+  "col": [
+   "#FFFFFF",
+   "#EF5350",
+   "#FFFFFF"
+  ],
+  "f": [
+   "stripes",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.04,
+  "w": 0.89,
+  "name_es": "Bolo Alegre",
+  "name_en": "Happy Bowling Pin",
+  "desc_es": "Aparece en cualquier historia sobre el deporte.",
+  "desc_en": "Shows up in every story about sports."
+ },
+ {
+  "id": "sports_09",
+  "c": "sports",
+  "r": 0,
+  "shape": "ball",
+  "col": [
+   "#FFEB3B",
+   "#FFF59D",
+   "#FF5722"
+  ],
+  "f": [
+   "visor",
+   "stripes"
+  ],
+  "size": 0.98,
+  "w": 0.85,
+  "name_es": "Casco Ciclista",
+  "name_en": "Cyclist Helmet",
+  "desc_es": "Su mundo gira en torno a el deporte.",
+  "desc_en": "Its world revolves around sports."
+ },
+ {
+  "id": "sports_10",
+  "c": "sports",
+  "r": 0,
+  "shape": "disc",
+  "col": [
+   "#E53935",
+   "#FFFFFF",
+   "#263238"
+  ],
+  "f": [
+   "swirl",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.02,
+  "w": 0.97,
+  "name_es": "Diana Certera",
+  "name_en": "Bullseye",
+  "desc_es": "Siempre aparece cuando hay el deporte.",
+  "desc_en": "Always shows up when there is sports."
+ },
+ {
+  "id": "sports_11",
+  "c": "sports",
+  "r": 1,
+  "shape": "ball",
+  "col": [
+   "#FFFFFF",
+   "#FFCDD2",
+   "#E53935"
+  ],
+  "f": [
+   "stripes",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.05,
+  "w": 1.08,
+  "name_es": "Pelota de Béisbol",
+  "name_en": "Baseball",
+  "desc_es": "Un clásico de el deporte que no te puedes perder.",
+  "desc_en": "A classic of sports you can't miss."
+ },
+ {
+  "id": "sports_12",
+  "c": "sports",
+  "r": 1,
+  "shape": "ball",
+  "col": [
+   "#FFEB3B",
+   "#FFF9C4",
+   "#1976D2"
+  ],
+  "f": [
+   "stripes",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.09,
+  "w": 1.04,
+  "name_es": "Pelota de Voleibol",
+  "name_en": "Volleyball",
+  "desc_es": "Dicen que trae suerte si lo tuyo es el deporte.",
+  "desc_en": "They say it brings luck if you're into sports."
+ },
+ {
+  "id": "sports_13",
+  "c": "sports",
+  "r": 1,
+  "shape": "car",
+  "col": [
+   "#EC407A",
+   "#F8BBD0",
+   "#263238"
+  ],
+  "f": [
+   "wheels",
+   "windows"
+  ],
+  "size": 1.13,
+  "w": 1.0,
+  "name_es": "Patín de Ruedas",
+  "name_en": "Roller Skate",
+  "desc_es": "Es el favorito de quienes viven por el deporte.",
+  "desc_en": "A favorite of anyone who lives for sports."
+ },
+ {
+  "id": "sports_14",
+  "c": "sports",
+  "r": 1,
+  "shape": "car",
+  "col": [
+   "#2979FF",
+   "#BBDEFB",
+   "#263238"
+  ],
+  "f": [
+   "wheels",
+   "two"
+  ],
+  "size": 1.07,
+  "w": 1.12,
+  "name_es": "Bici de Carreras",
+  "name_en": "Racing Bike",
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a el deporte.",
+  "desc_en": "Nobody knows where it comes from, but it points to sports."
+ },
+ {
+  "id": "sports_15",
+  "c": "sports",
+  "r": 1,
+  "shape": "disc",
+  "col": [
+   "#263238",
+   "#607D8B",
+   "#FFFFFF"
+  ],
+  "f": [
+   "eyes",
+   "smile"
+  ],
+  "size": 1.11,
+  "w": 1.08,
+  "name_es": "Disco de Hockey",
+  "name_en": "Hockey Puck",
+  "desc_es": "Compañero ideal para hablar de el deporte.",
+  "desc_en": "The perfect companion for talking about sports."
+ },
+ {
+  "id": "sports_16",
+  "c": "sports",
+  "r": 1,
+  "shape": "disc",
+  "col": [
+   "#CFD8DC",
+   "#FFFFFF",
+   "#1976D2"
+  ],
+  "f": [
+   "gloss",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.05,
+  "w": 1.04,
+  "name_es": "Medalla de Plata",
+  "name_en": "Silver Medal",
+  "desc_es": "Aparece en cualquier historia sobre el deporte.",
+  "desc_en": "Shows up in every story about sports."
+ },
+ {
+  "id": "sports_17",
+  "c": "sports",
+  "r": 1,
+  "shape": "ball",
+  "col": [
+   "#FFFFFF",
+   "#E0E0E0",
+   "#90A4AE"
+  ],
+  "f": [
+   "gloss",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.09,
+  "w": 1.0,
+  "name_es": "Pelota de Golf",
+  "name_en": "Golf Ball",
+  "desc_es": "Su mundo gira en torno a el deporte.",
+  "desc_en": "Its world revolves around sports."
+ },
+ {
+  "id": "sports_18",
+  "c": "sports",
+  "r": 1,
+  "shape": "capsule",
+  "col": [
+   "#FF7043",
+   "#FFCCBC",
+   "#1565C0"
+  ],
+  "f": [
+   "stripes",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.13,
+  "w": 1.12,
+  "name_es": "Kayak Veloz",
+  "name_en": "Fast Kayak",
+  "desc_es": "Siempre aparece cuando hay el deporte.",
+  "desc_en": "Always shows up when there is sports."
+ },
+ {
+  "id": "sports_19",
+  "c": "sports",
+  "r": 2,
+  "shape": "cup",
+  "col": [
+   "#FFD54F",
+   "#FFF8E1",
+   "#FF8F00"
+  ],
+  "f": [
+   "crown",
+   "gloss",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.16,
+  "w": 1.23,
+  "name_es": "Copa Campeona",
+  "name_en": "Champion Cup",
+  "desc_es": "Un clásico de el deporte que no te puedes perder.",
+  "desc_en": "A classic of sports you can't miss."
+ },
+ {
+  "id": "sports_20",
+  "c": "sports",
+  "r": 2,
+  "shape": "cone",
+  "col": [
+   "#FFD54F",
+   "#FF7043",
+   "#FFEB3B"
+  ],
+  "f": [
+   "gloss",
+   "eyes",
+   "smile",
+   "stars"
+  ],
+  "size": 1.2,
+  "w": 1.19,
+  "name_es": "Antorcha Olímpica",
+  "name_en": "Olympic Torch",
+  "desc_es": "Dicen que trae suerte si lo tuyo es el deporte.",
+  "desc_en": "They say it brings luck if you're into sports."
+ },
+ {
+  "id": "sports_21",
+  "c": "sports",
+  "r": 2,
+  "shape": "bear",
+  "col": [
+   "#42A5F5",
+   "#E3F2FD",
+   "#FFD54F"
+  ],
+  "f": [
+   "ears_round",
+   "eyes",
+   "smile",
+   "cheeks",
+   "halo"
+  ],
+  "size": 1.14,
+  "w": 1.15,
+  "name_es": "Mascota Campeona",
+  "name_en": "Champion Mascot",
+  "desc_es": "Es el favorito de quienes viven por el deporte.",
+  "desc_en": "A favorite of anyone who lives for sports."
+ },
+ {
+  "id": "sports_22",
+  "c": "sports",
+  "r": 2,
+  "shape": "disc",
+  "col": [
+   "#43A047",
+   "#C8E6C9",
+   "#FFFFFF"
+  ],
+  "f": [
+   "lights",
+   "dome"
+  ],
+  "size": 1.18,
+  "w": 1.27,
+  "name_es": "Estadio Mini",
+  "name_en": "Mini Stadium",
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a el deporte.",
+  "desc_en": "Nobody knows where it comes from, but it points to sports."
+ },
+ {
+  "id": "sports_23",
+  "c": "sports",
+  "r": 3,
+  "shape": "star",
+  "col": [
+   "#FFD54F",
+   "#FFF59D",
+   "#FF6F00"
+  ],
+  "f": [
+   "gloss",
+   "glow",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.31,
+  "w": 1.33,
+  "name_es": "Estrella Olímpica",
+  "name_en": "Olympic Star",
+  "desc_es": "Compañero ideal para hablar de el deporte.",
+  "desc_en": "The perfect companion for talking about sports."
+ },
+ {
+  "id": "sports_24",
+  "c": "sports",
+  "r": 3,
+  "shape": "ball",
+  "col": [
+   "#FFD54F",
+   "#FFF59D",
+   "#FF8F00"
+  ],
+  "f": [
+   "gloss",
+   "glow",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.25,
+  "w": 1.29,
+  "name_es": "Balón de Oro",
+  "name_en": "Golden Ball",
+  "desc_es": "Aparece en cualquier historia sobre el deporte.",
+  "desc_en": "Shows up in every story about sports."
+ },
+ {
+  "id": "sports_25",
+  "c": "sports",
+  "r": 4,
+  "shape": "ball",
+  "col": [
+   "#ECEFF1",
+   "#B3E5FC",
+   "#7C4DFF"
+  ],
+  "f": [
+   "glow",
+   "gloss",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.38,
+  "w": 0.9,
+  "name_es": "Balón Fantasma",
+  "name_en": "Ghost Ball",
+  "desc_es": "Su mundo gira en torno a el deporte.",
+  "desc_en": "Its world revolves around sports."
+ },
+ {
+  "id": "monsters_01",
+  "c": "monsters",
+  "r": 0,
+  "shape": "blob",
+  "col": [
+   "#76FF03",
+   "#CCFF90",
+   "#33691E"
+  ],
+  "f": [
+   "eyes_big",
+   "smile",
+   "spikes"
+  ],
+  "size": 0.96,
+  "w": 0.85,
+  "name_es": "Monstruo Moco",
+  "name_en": "Slimy Monster",
+  "desc_es": "Su mundo gira en torno a las sombras.",
+  "desc_en": "Its world revolves around the shadows."
+ },
+ {
+  "id": "monsters_02",
+  "c": "monsters",
+  "r": 0,
+  "shape": "ball",
+  "col": [
+   "#FFFFFF",
+   "#FF5252",
+   "#7C4DFF"
+  ],
+  "f": [
+   "eyes_big",
+   "gloss"
+  ],
+  "size": 1.0,
+  "w": 0.97,
+  "name_es": "Ojo Gigante",
+  "name_en": "Giant Eye",
+  "desc_es": "Siempre aparece cuando hay las sombras.",
+  "desc_en": "Always shows up when there is the shadows."
+ },
+ {
+  "id": "monsters_03",
+  "c": "monsters",
+  "r": 0,
+  "shape": "blob",
+  "col": [
+   "#42A5F5",
+   "#BBDEFB",
+   "#1565C0"
+  ],
+  "f": [
+   "eyes_big",
+   "smile",
+   "spikes",
+   "cheeks"
+  ],
+  "size": 1.04,
+  "w": 0.93,
+  "name_es": "Peludo Azul",
+  "name_en": "Blue Furry",
+  "desc_es": "Un clásico de las sombras que no te puedes perder.",
+  "desc_en": "A classic of the shadows you can't miss."
+ },
+ {
+  "id": "monsters_04",
+  "c": "monsters",
+  "r": 0,
+  "shape": "bear",
+  "col": [
+   "#E53935",
+   "#FFCDD2",
+   "#B71C1C"
+  ],
+  "f": [
+   "horns",
+   "eyes",
+   "smile",
+   "ears_point"
+  ],
+  "size": 0.98,
+  "w": 0.89,
+  "name_es": "Cornudo Rojo",
+  "name_en": "Red Horned",
+  "desc_es": "Dicen que trae suerte si lo tuyo es las sombras.",
+  "desc_en": "They say it brings luck if you're into the shadows."
+ },
+ {
+  "id": "monsters_05",
+  "c": "monsters",
+  "r": 0,
+  "shape": "blob",
+  "col": [
+   "#F06292",
+   "#F8BBD0",
+   "#AD1457"
+  ],
+  "f": [
+   "tentacles",
+   "eyes_big",
+   "smile"
+  ],
+  "size": 1.02,
+  "w": 0.85,
+  "name_es": "Tentáculo Rosa",
+  "name_en": "Pink Tentacle",
+  "desc_es": "Es el favorito de quienes viven por las sombras.",
+  "desc_en": "A favorite of anyone who lives for the shadows."
+ },
+ {
+  "id": "monsters_06",
+  "c": "monsters",
+  "r": 0,
+  "shape": "ball",
+  "col": [
+   "#8D6E63",
+   "#D7CCC8",
+   "#3E2723"
+  ],
+  "f": [
+   "spikes",
+   "eyes_big",
+   "smile"
+  ],
+  "size": 0.96,
+  "w": 0.97,
+  "name_es": "Bola de Pelos",
+  "name_en": "Fuzzball",
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a las sombras.",
+  "desc_en": "Nobody knows where it comes from, but it points to the shadows."
+ },
+ {
+  "id": "monsters_07",
+  "c": "monsters",
+  "r": 0,
+  "shape": "blob",
+  "col": [
+   "#FFB74D",
+   "#FFE0B2",
+   "#E65100"
+  ],
+  "f": [
+   "eyes_big",
+   "smile"
+  ],
+  "size": 1.0,
+  "w": 0.93,
+  "name_es": "Bicho Bizco",
+  "name_en": "Cross-eyed Critter",
+  "desc_es": "Compañero ideal para hablar de las sombras.",
+  "desc_en": "The perfect companion for talking about the shadows."
+ },
+ {
+  "id": "monsters_08",
+  "c": "monsters",
+  "r": 0,
+  "shape": "blob",
+  "col": [
+   "#F8BBD0",
+   "#FFFFFF",
+   "#F06292"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks",
+   "gloss"
+  ],
+  "size": 1.04,
+  "w": 0.89,
+  "name_es": "Fantasmita Chicle",
+  "name_en": "Gum Ghost",
+  "desc_es": "Aparece en cualquier historia sobre las sombras.",
+  "desc_en": "Shows up in every story about the shadows."
+ },
+ {
+  "id": "monsters_09",
+  "c": "monsters",
+  "r": 0,
+  "shape": "box",
+  "col": [
+   "#9CCC65",
+   "#DCEDC8",
+   "#5D4037"
+  ],
+  "f": [
+   "eyes_big",
+   "smile",
+   "bite"
+  ],
+  "size": 0.98,
+  "w": 0.85,
+  "name_es": "Zombi Tierno",
+  "name_en": "Cute Zombie",
+  "desc_es": "Su mundo gira en torno a las sombras.",
+  "desc_en": "Its world revolves around the shadows."
+ },
+ {
+  "id": "monsters_10",
+  "c": "monsters",
+  "r": 0,
+  "shape": "blob",
+  "col": [
+   "#5E35B1",
+   "#D1C4E9",
+   "#E53935"
   ],
   "f": [
    "wings",
@@ -6594,79 +9592,1720 @@
    "cheeks"
   ],
   "size": 1.02,
-  "w": 0.8,
-  "name_es": "Piñata Alegre",
-  "name_en": "Happy Pinata",
-  "desc_es": "Un clasico de las fiestas que no te puedes perder.",
-  "desc_en": "A classic of parties you can't miss."
+  "w": 0.97,
+  "name_es": "Vampiro Mini",
+  "name_en": "Mini Vampire",
+  "desc_es": "Siempre aparece cuando hay las sombras.",
+  "desc_en": "Always shows up when there is the shadows."
  },
  {
-  "id": "festive_23",
-  "c": "festive",
-  "r": 2,
-  "shape": "star",
+  "id": "monsters_11",
+  "c": "monsters",
+  "r": 1,
+  "shape": "bear",
   "col": [
-   "#B5FF3B",
-   "#DEFFA7",
-   "#C8FF00"
+   "#E3F2FD",
+   "#FFFFFF",
+   "#90CAF9"
   ],
   "f": [
-   "gloss",
+   "ears_round",
    "eyes",
+   "smile",
+   "snout",
+   "cheeks"
+  ],
+  "size": 1.05,
+  "w": 1.08,
+  "name_es": "Yeti Peludo",
+  "name_en": "Fluffy Yeti",
+  "desc_es": "Un clásico de las sombras que no te puedes perder.",
+  "desc_en": "A classic of the shadows you can't miss."
+ },
+ {
+  "id": "monsters_12",
+  "c": "monsters",
+  "r": 1,
+  "shape": "box",
+  "col": [
+   "#78909C",
+   "#CFD8DC",
+   "#455A64"
+  ],
+  "f": [
+   "eyes_big",
+   "smile",
+   "bite"
+  ],
+  "size": 1.09,
+  "w": 1.04,
+  "name_es": "Troll de Piedra",
+  "name_en": "Rock Troll",
+  "desc_es": "Dicen que trae suerte si lo tuyo es las sombras.",
+  "desc_en": "They say it brings luck if you're into the shadows."
+ },
+ {
+  "id": "monsters_13",
+  "c": "monsters",
+  "r": 1,
+  "shape": "bear",
+  "col": [
+   "#FF7043",
+   "#FFCCBC",
+   "#6A1B9A"
+  ],
+  "f": [
+   "horns",
+   "tail",
+   "eyes",
+   "smile",
+   "ears_point"
+  ],
+  "size": 1.13,
+  "w": 1.0,
+  "name_es": "Duende Travieso",
+  "name_en": "Naughty Imp",
+  "desc_es": "Es el favorito de quienes viven por las sombras.",
+  "desc_en": "A favorite of anyone who lives for the shadows."
+ },
+ {
+  "id": "monsters_14",
+  "c": "monsters",
+  "r": 1,
+  "shape": "capsule",
+  "col": [
+   "#ECEFF1",
+   "#BCAAA4",
+   "#5D4037"
+  ],
+  "f": [
+   "stripes",
+   "eyes_big",
    "smile"
   ],
-  "size": 1.24,
-  "w": 0.9,
-  "name_es": "Fuegos Artificiales",
-  "name_en": "Fireworks",
-  "desc_es": "Dicen que trae suerte a quien ama las fiestas.",
-  "desc_en": "They say it brings luck to those who love parties."
+  "size": 1.07,
+  "w": 1.12,
+  "name_es": "Momia Vendas",
+  "name_en": "Bandage Mummy",
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a las sombras.",
+  "desc_en": "Nobody knows where it comes from, but it points to the shadows."
  },
  {
-  "id": "festive_24",
-  "c": "festive",
-  "r": 2,
-  "shape": "cup",
+  "id": "monsters_15",
+  "c": "monsters",
+  "r": 1,
+  "shape": "bear",
   "col": [
-   "#DBFF91",
-   "#EBFFE3",
-   "#9DE535"
+   "#78909C",
+   "#CFD8DC",
+   "#37474F"
   ],
   "f": [
-   "candles",
+   "ears_point",
+   "eyes",
+   "smile",
+   "snout",
+   "tail",
+   "mane"
+  ],
+  "size": 1.11,
+  "w": 1.08,
+  "name_es": "Hombre Lobo Mini",
+  "name_en": "Mini Werewolf",
+  "desc_es": "Compañero ideal para hablar de las sombras.",
+  "desc_en": "The perfect companion for talking about the shadows."
+ },
+ {
+  "id": "monsters_16",
+  "c": "monsters",
+  "r": 1,
+  "shape": "capsule",
+  "col": [
+   "#FFB74D",
+   "#FFE0B2",
+   "#E65100"
+  ],
+  "f": [
+   "stripes",
+   "eyes_big",
+   "smile"
+  ],
+  "size": 1.05,
+  "w": 1.04,
+  "name_es": "Gusano Gigante",
+  "name_en": "Giant Worm",
+  "desc_es": "Aparece en cualquier historia sobre las sombras.",
+  "desc_en": "Shows up in every story about the shadows."
+ },
+ {
+  "id": "monsters_17",
+  "c": "monsters",
+  "r": 1,
+  "shape": "blob",
+  "col": [
+   "#00E5FF",
+   "#B2EBF2",
+   "#0097A7"
+  ],
+  "f": [
+   "eyes_big",
+   "smile",
+   "gloss"
+  ],
+  "size": 1.09,
+  "w": 1.0,
+  "name_es": "Slime Doble",
+  "name_en": "Double Slime",
+  "desc_es": "Su mundo gira en torno a las sombras.",
+  "desc_en": "Its world revolves around the shadows."
+ },
+ {
+  "id": "monsters_18",
+  "c": "monsters",
+  "r": 1,
+  "shape": "bear",
+  "col": [
+   "#78909C",
+   "#CFD8DC",
+   "#455A64"
+  ],
+  "f": [
+   "wings",
+   "horns",
+   "eyes",
+   "smile",
+   "ears_point"
+  ],
+  "size": 1.13,
+  "w": 1.12,
+  "name_es": "Gárgola Mini",
+  "name_en": "Mini Gargoyle",
+  "desc_es": "Siempre aparece cuando hay las sombras.",
+  "desc_en": "Always shows up when there is the shadows."
+ },
+ {
+  "id": "monsters_19",
+  "c": "monsters",
+  "r": 2,
+  "shape": "blob",
+  "col": [
+   "#FF7043",
+   "#FFCCBC",
+   "#FFD54F"
+  ],
+  "f": [
+   "crown",
+   "eyes_big",
+   "smile",
+   "spikes"
+  ],
+  "size": 1.16,
+  "w": 1.23,
+  "name_es": "Cíclope Rey",
+  "name_en": "Cyclops King",
+  "desc_es": "Un clásico de las sombras que no te puedes perder.",
+  "desc_en": "A classic of the shadows you can't miss."
+ },
+ {
+  "id": "monsters_20",
+  "c": "monsters",
+  "r": 2,
+  "shape": "dino",
+  "col": [
+   "#4A148C",
+   "#CE93D8",
+   "#FF4081"
+  ],
+  "f": [
+   "wings",
+   "horns",
+   "eyes",
+   "smile",
+   "tail",
+   "spikes",
+   "gloss"
+  ],
+  "size": 1.2,
+  "w": 1.19,
+  "name_es": "Dragón Sombra",
+  "name_en": "Shadow Dragon",
+  "desc_es": "Dicen que trae suerte si lo tuyo es las sombras.",
+  "desc_en": "They say it brings luck if you're into the shadows."
+ },
+ {
+  "id": "monsters_21",
+  "c": "monsters",
+  "r": 2,
+  "shape": "blob",
+  "col": [
+   "#2E7D32",
+   "#A5D6A7",
+   "#FFEB3B"
+  ],
+  "f": [
+   "tentacles",
+   "spikes",
+   "eyes_big"
+  ],
+  "size": 1.14,
+  "w": 1.15,
+  "name_es": "Hidra Verde",
+  "name_en": "Green Hydra",
+  "desc_es": "Es el favorito de quienes viven por las sombras.",
+  "desc_en": "A favorite of anyone who lives for the shadows."
+ },
+ {
+  "id": "monsters_22",
+  "c": "monsters",
+  "r": 2,
+  "shape": "blob",
+  "col": [
+   "#E0F7FA",
+   "#FFFFFF",
+   "#7C4DFF"
+  ],
+  "f": [
+   "eyes_big",
+   "smile",
+   "gloss",
+   "glow",
+   "cheeks"
+  ],
+  "size": 1.18,
+  "w": 1.27,
+  "name_es": "Fantasma Gigante",
+  "name_en": "Giant Ghost",
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a las sombras.",
+  "desc_en": "Nobody knows where it comes from, but it points to the shadows."
+ },
+ {
+  "id": "monsters_23",
+  "c": "monsters",
+  "r": 3,
+  "shape": "blob",
+  "col": [
+   "#FFD54F",
+   "#FFF8E1",
+   "#FF8F00"
+  ],
+  "f": [
+   "crown",
+   "eyes_big",
+   "smile",
+   "gloss",
+   "glow",
+   "spikes"
+  ],
+  "size": 1.31,
+  "w": 1.33,
+  "name_es": "Monstruo Dorado",
+  "name_en": "Golden Monster",
+  "desc_es": "Compañero ideal para hablar de las sombras.",
+  "desc_en": "The perfect companion for talking about the shadows."
+ },
+ {
+  "id": "monsters_24",
+  "c": "monsters",
+  "r": 3,
+  "shape": "blob",
+  "col": [
+   "#B39DDB",
+   "#EDE7F6",
+   "#FFD54F"
+  ],
+  "f": [
+   "crown",
+   "eyes",
+   "smile",
+   "glow",
+   "gloss"
+  ],
+  "size": 1.25,
+  "w": 1.29,
+  "name_es": "Rey Fantasma",
+  "name_en": "Ghost King",
+  "desc_es": "Aparece en cualquier historia sobre las sombras.",
+  "desc_en": "Shows up in every story about the shadows."
+ },
+ {
+  "id": "monsters_25",
+  "c": "monsters",
+  "r": 4,
+  "shape": "blob",
+  "col": [
+   "#1A1033",
+   "#7C4DFF",
+   "#FF4081"
+  ],
+  "f": [
+   "eyes_big",
+   "glow",
+   "spikes",
+   "tentacles"
+  ],
+  "size": 1.38,
+  "w": 0.9,
+  "name_es": "Monstruo del Armario",
+  "name_en": "Closet Monster",
+  "desc_es": "Su mundo gira en torno a las sombras.",
+  "desc_en": "Its world revolves around the shadows."
+ },
+ {
+  "id": "garden_01",
+  "c": "garden",
+  "r": 0,
+  "shape": "ball",
+  "col": [
+   "#E53935",
+   "#FFCDD2",
+   "#2E7D32"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks",
+   "gloss"
+  ],
+  "size": 0.96,
+  "w": 0.85,
+  "name_es": "Manzana Feliz",
+  "name_en": "Happy Apple",
+  "desc_es": "Su mundo gira en torno a las flores.",
+  "desc_en": "Its world revolves around flowers."
+ },
+ {
+  "id": "garden_02",
+  "c": "garden",
+  "r": 0,
+  "shape": "drop",
+  "col": [
+   "#C0CA33",
+   "#F0F4C3",
+   "#33691E"
+  ],
+  "f": [
+   "leaf",
    "eyes",
    "smile",
    "cheeks"
   ],
-  "size": 1.22,
-  "w": 1.2,
-  "name_es": "Estrella Navideña",
-  "name_en": "Christmas Star",
-  "desc_es": "Es el favorito de quienes aman las fiestas.",
-  "desc_en": "A favorite of anyone who loves parties."
+  "size": 1.0,
+  "w": 0.97,
+  "name_es": "Pera Dulce",
+  "name_en": "Sweet Pear",
+  "desc_es": "Siempre aparece cuando hay las flores.",
+  "desc_en": "Always shows up when there is flowers."
  },
  {
-  "id": "festive_25",
-  "c": "festive",
-  "r": 3,
-  "shape": "cone",
+  "id": "garden_03",
+  "c": "garden",
+  "r": 0,
+  "shape": "capsule",
   "col": [
-   "#FBC040",
-   "#4FFFCF",
-   "#FF00C4"
+   "#FFEB3B",
+   "#FFF9C4",
+   "#8D6E63"
   ],
   "f": [
-   "confetti",
-   "stars",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.04,
+  "w": 0.93,
+  "name_es": "Plátano Risueño",
+  "name_en": "Cheerful Banana",
+  "desc_es": "Un clásico de las flores que no te puedes perder.",
+  "desc_en": "A classic of flowers you can't miss."
+ },
+ {
+  "id": "garden_04",
+  "c": "garden",
+  "r": 0,
+  "shape": "drop",
+  "col": [
+   "#E53935",
+   "#FF8A80",
+   "#2E7D32"
+  ],
+  "f": [
+   "spots",
+   "leaf",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 0.98,
+  "w": 0.89,
+  "name_es": "Fresa Pecosa",
+  "name_en": "Freckled Strawberry",
+  "desc_es": "Dicen que trae suerte si lo tuyo es las flores.",
+  "desc_en": "They say it brings luck if you're into flowers."
+ },
+ {
+  "id": "garden_05",
+  "c": "garden",
+  "r": 0,
+  "shape": "ball",
+  "col": [
+   "#7B1FA2",
+   "#CE93D8",
+   "#33691E"
+  ],
+  "f": [
+   "gloss",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.02,
+  "w": 0.85,
+  "name_es": "Uvas Moradas",
+  "name_en": "Purple Grapes",
+  "desc_es": "Es el favorito de quienes viven por las flores.",
+  "desc_en": "A favorite of anyone who lives for flowers."
+ },
+ {
+  "id": "garden_06",
+  "c": "garden",
+  "r": 0,
+  "shape": "ball",
+  "col": [
+   "#FF9800",
+   "#FFE0B2",
+   "#33691E"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks",
+   "gloss"
+  ],
+  "size": 0.96,
+  "w": 0.97,
+  "name_es": "Naranja Zumosa",
+  "name_en": "Juicy Orange",
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a las flores.",
+  "desc_en": "Nobody knows where it comes from, but it points to flowers."
+ },
+ {
+  "id": "garden_07",
+  "c": "garden",
+  "r": 0,
+  "shape": "ball",
+  "col": [
+   "#AED581",
+   "#F1F8E9",
+   "#558B2F"
+  ],
+  "f": [
+   "stripes",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.0,
+  "w": 0.93,
+  "name_es": "Melón Miel",
+  "name_en": "Honeydew",
+  "desc_es": "Compañero ideal para hablar de las flores.",
+  "desc_en": "The perfect companion for talking about flowers."
+ },
+ {
+  "id": "garden_08",
+  "c": "garden",
+  "r": 0,
+  "shape": "ball",
+  "col": [
+   "#FFC107",
+   "#8D5A2B",
+   "#FFEB3B"
+  ],
+  "f": [
+   "rays",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.04,
+  "w": 0.89,
+  "name_es": "Girasol Sol",
+  "name_en": "Sunflower",
+  "desc_es": "Aparece en cualquier historia sobre las flores.",
+  "desc_en": "Shows up in every story about flowers."
+ },
+ {
+  "id": "garden_09",
+  "c": "garden",
+  "r": 0,
+  "shape": "cone",
+  "col": [
+   "#A1887F",
+   "#EFEBE9",
+   "#5D4037"
+  ],
+  "f": [
+   "spots",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 0.98,
+  "w": 0.85,
+  "name_es": "Champiñón Marrón",
+  "name_en": "Brown Mushroom",
+  "desc_es": "Su mundo gira en torno a las flores.",
+  "desc_en": "Its world revolves around flowers."
+ },
+ {
+  "id": "garden_10",
+  "c": "garden",
+  "r": 0,
+  "shape": "cone",
+  "col": [
+   "#F06292",
+   "#F8BBD0",
+   "#33691E"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.02,
+  "w": 0.97,
+  "name_es": "Tulipán Rosa",
+  "name_en": "Pink Tulip",
+  "desc_es": "Siempre aparece cuando hay las flores.",
+  "desc_en": "Always shows up when there is flowers."
+ },
+ {
+  "id": "garden_11",
+  "c": "garden",
+  "r": 1,
+  "shape": "ball",
+  "col": [
+   "#66BB6A",
+   "#C8E6C9",
+   "#E91E63"
+  ],
+  "f": [
+   "spikes",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.05,
+  "w": 1.08,
+  "name_es": "Cactus Pincho",
+  "name_en": "Prickly Cactus",
+  "desc_es": "Un clásico de las flores que no te puedes perder.",
+  "desc_en": "A classic of flowers you can't miss."
+ },
+ {
+  "id": "garden_12",
+  "c": "garden",
+  "r": 1,
+  "shape": "drop",
+  "col": [
+   "#D32F2F",
+   "#FF8A80",
+   "#2E7D32"
+  ],
+  "f": [
+   "leaf",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.09,
+  "w": 1.04,
+  "name_es": "Rosa Roja",
+  "name_en": "Red Rose",
+  "desc_es": "Dicen que trae suerte si lo tuyo es las flores.",
+  "desc_en": "They say it brings luck if you're into flowers."
+ },
+ {
+  "id": "garden_13",
+  "c": "garden",
+  "r": 1,
+  "shape": "ball",
+  "col": [
+   "#C62828",
+   "#FF8A80",
+   "#2E7D32"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks",
+   "gloss"
+  ],
+  "size": 1.13,
+  "w": 1.0,
+  "name_es": "Cereza Doble",
+  "name_en": "Double Cherry",
+  "desc_es": "Es el favorito de quienes viven por las flores.",
+  "desc_en": "A favorite of anyone who lives for flowers."
+ },
+ {
+  "id": "garden_14",
+  "c": "garden",
+  "r": 1,
+  "shape": "drop",
+  "col": [
+   "#FFCA28",
+   "#FFF59D",
+   "#33691E"
+  ],
+  "f": [
+   "leaf",
+   "crown",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.07,
+  "w": 1.12,
+  "name_es": "Piña Tropical",
+  "name_en": "Tropical Pineapple",
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a las flores.",
+  "desc_en": "Nobody knows where it comes from, but it points to flowers."
+ },
+ {
+  "id": "garden_15",
+  "c": "garden",
+  "r": 1,
+  "shape": "drop",
+  "col": [
+   "#FFEB3B",
+   "#FFF9C4",
+   "#33691E"
+  ],
+  "f": [
+   "gloss",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.11,
+  "w": 1.08,
+  "name_es": "Limón Chispa",
+  "name_en": "Spark Lemon",
+  "desc_es": "Compañero ideal para hablar de las flores.",
+  "desc_en": "The perfect companion for talking about flowers."
+ },
+ {
+  "id": "garden_16",
+  "c": "garden",
+  "r": 1,
+  "shape": "ball",
+  "col": [
+   "#6D4C41",
+   "#D7CCC8",
+   "#3E2723"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.05,
+  "w": 1.04,
+  "name_es": "Coco Peludo",
+  "name_en": "Hairy Coconut",
+  "desc_es": "Aparece en cualquier historia sobre las flores.",
+  "desc_en": "Shows up in every story about flowers."
+ },
+ {
+  "id": "garden_17",
+  "c": "garden",
+  "r": 1,
+  "shape": "star",
+  "col": [
+   "#F48FB1",
+   "#FCE4EC",
+   "#7CB342"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks",
+   "gloss"
+  ],
+  "size": 1.09,
+  "w": 1.0,
+  "name_es": "Flor de Loto",
+  "name_en": "Lotus Flower",
+  "desc_es": "Su mundo gira en torno a las flores.",
+  "desc_en": "Its world revolves around flowers."
+ },
+ {
+  "id": "garden_18",
+  "c": "garden",
+  "r": 1,
+  "shape": "cup",
+  "col": [
+   "#D2691E",
+   "#FFAB91",
+   "#4CAF50"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.13,
+  "w": 1.12,
+  "name_es": "Maceta Alegre",
+  "name_en": "Happy Flowerpot",
+  "desc_es": "Siempre aparece cuando hay las flores.",
+  "desc_en": "Always shows up when there is flowers."
+ },
+ {
+  "id": "garden_19",
+  "c": "garden",
+  "r": 2,
+  "shape": "tri",
+  "col": [
+   "#2E7D32",
+   "#66BB6A",
+   "#FFD54F"
+  ],
+  "f": [
+   "ornaments",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.16,
+  "w": 1.23,
+  "name_es": "Árbol de la Vida",
+  "name_en": "Tree of Life",
+  "desc_es": "Un clásico de las flores que no te puedes perder.",
+  "desc_en": "A classic of flowers you can't miss."
+ },
+ {
+  "id": "garden_20",
+  "c": "garden",
+  "r": 2,
+  "shape": "star",
+  "col": [
+   "#E040FB",
+   "#F8BBD0",
+   "#FFEB3B"
+  ],
+  "f": [
+   "glow",
    "eyes",
    "smile",
    "gloss"
   ],
-  "size": 1.35,
+  "size": 1.2,
+  "w": 1.19,
+  "name_es": "Flor Estelar",
+  "name_en": "Star Flower",
+  "desc_es": "Dicen que trae suerte si lo tuyo es las flores.",
+  "desc_en": "They say it brings luck if you're into flowers."
+ },
+ {
+  "id": "garden_21",
+  "c": "garden",
+  "r": 2,
+  "shape": "ball",
+  "col": [
+   "#558B2F",
+   "#AED581",
+   "#6D4C41"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.14,
+  "w": 1.15,
+  "name_es": "Bonsái Zen",
+  "name_en": "Zen Bonsai",
+  "desc_es": "Es el favorito de quienes viven por las flores.",
+  "desc_en": "A favorite of anyone who lives for flowers."
+ },
+ {
+  "id": "garden_22",
+  "c": "garden",
+  "r": 2,
+  "shape": "drop",
+  "col": [
+   "#E91E63",
+   "#F8BBD0",
+   "#33691E"
+  ],
+  "f": [
+   "spots",
+   "leaf",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.18,
+  "w": 1.27,
+  "name_es": "Fruta del Dragón",
+  "name_en": "Dragon Fruit",
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a las flores.",
+  "desc_en": "Nobody knows where it comes from, but it points to flowers."
+ },
+ {
+  "id": "garden_23",
+  "c": "garden",
+  "r": 3,
+  "shape": "ball",
+  "col": [
+   "#FFD54F",
+   "#FFF8E1",
+   "#FF8F00"
+  ],
+  "f": [
+   "gloss",
+   "glow",
+   "eyes",
+   "smile",
+   "cheeks"
+  ],
+  "size": 1.31,
+  "w": 1.33,
+  "name_es": "Manzana Dorada",
+  "name_en": "Golden Apple",
+  "desc_es": "Compañero ideal para hablar de las flores.",
+  "desc_en": "The perfect companion for talking about flowers."
+ },
+ {
+  "id": "garden_24",
+  "c": "garden",
+  "r": 3,
+  "shape": "star",
+  "col": [
+   "#FF4081",
+   "#FFEB3B",
+   "#00E5FF"
+  ],
+  "f": [
+   "burst",
+   "gloss",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.25,
+  "w": 1.29,
+  "name_es": "Flor Arcoíris",
+  "name_en": "Rainbow Flower",
+  "desc_es": "Aparece en cualquier historia sobre las flores.",
+  "desc_en": "Shows up in every story about flowers."
+ },
+ {
+  "id": "garden_25",
+  "c": "garden",
+  "r": 4,
+  "shape": "drop",
+  "col": [
+   "#7C4DFF",
+   "#B388FF",
+   "#00E5FF"
+  ],
+  "f": [
+   "glow",
+   "gloss",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.38,
+  "w": 0.9,
+  "name_es": "Semilla Misteriosa",
+  "name_en": "Mystery Seed",
+  "desc_es": "Su mundo gira en torno a las flores.",
+  "desc_en": "Its world revolves around flowers."
+ },
+ {
+  "id": "tech_01",
+  "c": "tech",
+  "r": 0,
+  "shape": "robot",
+  "col": [
+   "#263238",
+   "#90CAF9",
+   "#69F0AE"
+  ],
+  "f": [
+   "screen",
+   "eyes_big"
+  ],
+  "size": 0.96,
+  "w": 0.85,
+  "name_es": "Móvil Sonriente",
+  "name_en": "Smiling Phone",
+  "desc_es": "Su mundo gira en torno a la tecnología.",
+  "desc_en": "Its world revolves around technology."
+ },
+ {
+  "id": "tech_02",
+  "c": "tech",
+  "r": 0,
+  "shape": "ball",
+  "col": [
+   "#FFFFFF",
+   "#FF4081",
+   "#263238"
+  ],
+  "f": [
+   "headphones",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.0,
+  "w": 0.97,
+  "name_es": "Auriculares Fiesta",
+  "name_en": "Party Earbuds",
+  "desc_es": "Siempre aparece cuando hay la tecnología.",
+  "desc_en": "Always shows up when there is technology."
+ },
+ {
+  "id": "tech_03",
+  "c": "tech",
+  "r": 0,
+  "shape": "box",
+  "col": [
+   "#37474F",
+   "#B0BEC5",
+   "#29B6F6"
+  ],
+  "f": [
+   "eyes_big",
+   "smile",
+   "gloss"
+  ],
+  "size": 1.04,
+  "w": 0.93,
+  "name_es": "Cámara Foto",
+  "name_en": "Snap Camera",
+  "desc_es": "Un clásico de la tecnología que no te puedes perder.",
+  "desc_en": "A classic of technology you can't miss."
+ },
+ {
+  "id": "tech_04",
+  "c": "tech",
+  "r": 0,
+  "shape": "disc",
+  "col": [
+   "#EF5350",
+   "#FFCDD2",
+   "#FFEB3B"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "gloss"
+  ],
+  "size": 0.98,
+  "w": 0.89,
+  "name_es": "Reloj Despertador",
+  "name_en": "Alarm Clock",
+  "desc_es": "Dicen que trae suerte si lo tuyo es la tecnología.",
+  "desc_en": "They say it brings luck if you're into technology."
+ },
+ {
+  "id": "tech_05",
+  "c": "tech",
+  "r": 0,
+  "shape": "drop",
+  "col": [
+   "#FFEB3B",
+   "#FFF9C4",
+   "#FF8F00"
+  ],
+  "f": [
+   "gloss",
+   "glow",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.02,
+  "w": 0.85,
+  "name_es": "Bombilla Idea",
+  "name_en": "Idea Bulb",
+  "desc_es": "Es el favorito de quienes viven por la tecnología.",
+  "desc_en": "A favorite of anyone who lives for technology."
+ },
+ {
+  "id": "tech_06",
+  "c": "tech",
+  "r": 0,
+  "shape": "box",
+  "col": [
+   "#5C6BC0",
+   "#C5CAE9",
+   "#FF5252"
+  ],
+  "f": [
+   "knobs",
+   "pads",
+   "eyes",
+   "smile"
+  ],
+  "size": 0.96,
+  "w": 0.97,
+  "name_es": "Mando de Consola",
+  "name_en": "Gamepad",
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a la tecnología.",
+  "desc_en": "Nobody knows where it comes from, but it points to technology."
+ },
+ {
+  "id": "tech_07",
+  "c": "tech",
+  "r": 0,
+  "shape": "capsule",
+  "col": [
+   "#66BB6A",
+   "#C8E6C9",
+   "#FFEB3B"
+  ],
+  "f": [
+   "stripes",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.0,
+  "w": 0.93,
+  "name_es": "Pila Cargada",
+  "name_en": "Charged Battery",
+  "desc_es": "Compañero ideal para hablar de la tecnología.",
+  "desc_en": "The perfect companion for talking about technology."
+ },
+ {
+  "id": "tech_08",
+  "c": "tech",
+  "r": 0,
+  "shape": "disc",
+  "col": [
+   "#90CAF9",
+   "#E3F2FD",
+   "#1565C0"
+  ],
+  "f": [
+   "hole",
+   "stick",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.04,
+  "w": 0.89,
+  "name_es": "Lupa Curiosa",
+  "name_en": "Curious Magnifier",
+  "desc_es": "Aparece en cualquier historia sobre la tecnología.",
+  "desc_en": "Shows up in every story about technology."
+ },
+ {
+  "id": "tech_09",
+  "c": "tech",
+  "r": 0,
+  "shape": "disc",
+  "col": [
+   "#FFD54F",
+   "#FFF8E1",
+   "#5D4037"
+  ],
+  "f": [
+   "eyes_big",
+   "gloss"
+  ],
+  "size": 0.98,
+  "w": 0.85,
+  "name_es": "Brújula Viajera",
+  "name_en": "Travel Compass",
+  "desc_es": "Su mundo gira en torno a la tecnología.",
+  "desc_en": "Its world revolves around technology."
+ },
+ {
+  "id": "tech_10",
+  "c": "tech",
+  "r": 0,
+  "shape": "box",
+  "col": [
+   "#37474F",
+   "#26C6DA",
+   "#FFFFFF"
+  ],
+  "f": [
+   "slots",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.02,
+  "w": 0.97,
+  "name_es": "Memoria USB",
+  "name_en": "USB Stick",
+  "desc_es": "Siempre aparece cuando hay la tecnología.",
+  "desc_en": "Always shows up when there is technology."
+ },
+ {
+  "id": "tech_11",
+  "c": "tech",
+  "r": 1,
+  "shape": "box",
+  "col": [
+   "#B0BEC5",
+   "#E3F2FD",
+   "#37474F"
+  ],
+  "f": [
+   "keys",
+   "eyes_big"
+  ],
+  "size": 1.05,
+  "w": 1.08,
+  "name_es": "Portátil Mini",
+  "name_en": "Mini Laptop",
+  "desc_es": "Un clásico de la tecnología que no te puedes perder.",
+  "desc_en": "A classic of technology you can't miss."
+ },
+ {
+  "id": "tech_12",
+  "c": "tech",
+  "r": 1,
+  "shape": "capsule",
+  "col": [
+   "#42A5F5",
+   "#BBDEFB",
+   "#0D47A1"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "cheeks",
+   "stripes"
+  ],
+  "size": 1.09,
+  "w": 1.04,
+  "name_es": "Altavoz Bluetooth",
+  "name_en": "Bluetooth Speaker",
+  "desc_es": "Dicen que trae suerte si lo tuyo es la tecnología.",
+  "desc_en": "They say it brings luck if you're into technology."
+ },
+ {
+  "id": "tech_13",
+  "c": "tech",
+  "r": 1,
+  "shape": "disc",
+  "col": [
+   "#ECEFF1",
+   "#FF5252",
+   "#263238"
+  ],
+  "f": [
+   "propellers",
+   "eyes_big",
+   "lights"
+  ],
+  "size": 1.13,
   "w": 1.0,
-  "name_es": "Trineo Mágico",
-  "name_en": "Magic Sleigh",
-  "desc_es": "Nadie sabe de donde viene, solo que adora las fiestas.",
-  "desc_en": "Nobody knows where it comes from, only that it adores parties."
+  "name_es": "Dron Fotógrafo",
+  "name_en": "Photo Drone",
+  "desc_es": "Es el favorito de quienes viven por la tecnología.",
+  "desc_en": "A favorite of anyone who lives for technology."
+ },
+ {
+  "id": "tech_14",
+  "c": "tech",
+  "r": 1,
+  "shape": "box",
+  "col": [
+   "#263238",
+   "#69F0AE",
+   "#29B6F6"
+  ],
+  "f": [
+   "eyes",
+   "smile",
+   "gloss"
+  ],
+  "size": 1.07,
+  "w": 1.12,
+  "name_es": "Reloj Inteligente",
+  "name_en": "Smartwatch",
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a la tecnología.",
+  "desc_en": "Nobody knows where it comes from, but it points to technology."
+ },
+ {
+  "id": "tech_15",
+  "c": "tech",
+  "r": 1,
+  "shape": "box",
+  "col": [
+   "#8D6E63",
+   "#B0BEC5",
+   "#29B6F6"
+  ],
+  "f": [
+   "knobs",
+   "eyes_big",
+   "smile"
+  ],
+  "size": 1.11,
+  "w": 1.08,
+  "name_es": "Televisor Retro",
+  "name_en": "Retro TV",
+  "desc_es": "Compañero ideal para hablar de la tecnología.",
+  "desc_en": "The perfect companion for talking about technology."
+ },
+ {
+  "id": "tech_16",
+  "c": "tech",
+  "r": 1,
+  "shape": "box",
+  "col": [
+   "#FFB74D",
+   "#FFE0B2",
+   "#5D4037"
+  ],
+  "f": [
+   "knobs",
+   "slots",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.05,
+  "w": 1.04,
+  "name_es": "Radio Vintage",
+  "name_en": "Vintage Radio",
+  "desc_es": "Aparece en cualquier historia sobre la tecnología.",
+  "desc_en": "Shows up in every story about technology."
+ },
+ {
+  "id": "tech_17",
+  "c": "tech",
+  "r": 1,
+  "shape": "robot",
+  "col": [
+   "#7E57C2",
+   "#D1C4E9",
+   "#FFEB3B"
+  ],
+  "f": [
+   "visor",
+   "antenna"
+  ],
+  "size": 1.09,
+  "w": 1.0,
+  "name_es": "Proyector Mágico",
+  "name_en": "Magic Projector",
+  "desc_es": "Su mundo gira en torno a la tecnología.",
+  "desc_en": "Its world revolves around technology."
+ },
+ {
+  "id": "tech_18",
+  "c": "tech",
+  "r": 1,
+  "shape": "robot",
+  "col": [
+   "#263238",
+   "#7C4DFF",
+   "#00E5FF"
+  ],
+  "f": [
+   "visor"
+  ],
+  "size": 1.13,
+  "w": 1.12,
+  "name_es": "Gafas de Realidad Virtual",
+  "name_en": "VR Goggles",
+  "desc_es": "Siempre aparece cuando hay la tecnología.",
+  "desc_en": "Always shows up when there is technology."
+ },
+ {
+  "id": "tech_19",
+  "c": "tech",
+  "r": 2,
+  "shape": "box",
+  "col": [
+   "#EC407A",
+   "#F8BBD0",
+   "#FFEB3B"
+  ],
+  "f": [
+   "knobs",
+   "pads",
+   "eyes",
+   "smile",
+   "gloss"
+  ],
+  "size": 1.16,
+  "w": 1.23,
+  "name_es": "Consola Portátil",
+  "name_en": "Handheld Console",
+  "desc_es": "Un clásico de la tecnología que no te puedes perder.",
+  "desc_en": "A classic of technology you can't miss."
+ },
+ {
+  "id": "tech_20",
+  "c": "tech",
+  "r": 2,
+  "shape": "box",
+  "col": [
+   "#7C4DFF",
+   "#D1C4FF",
+   "#FF4081"
+  ],
+  "f": [
+   "knobs",
+   "pads",
+   "crown",
+   "eyes",
+   "smile"
+  ],
+  "size": 1.2,
+  "w": 1.19,
+  "name_es": "Mini Recreativa",
+  "name_en": "Mini Arcade",
+  "desc_es": "Dicen que trae suerte si lo tuyo es la tecnología.",
+  "desc_en": "They say it brings luck if you're into technology."
+ },
+ {
+  "id": "tech_21",
+  "c": "tech",
+  "r": 2,
+  "shape": "robot",
+  "col": [
+   "#7986CB",
+   "#C5CAE9",
+   "#69F0AE"
+  ],
+  "f": [
+   "gears",
+   "screen",
+   "halo",
+   "eyes_big"
+  ],
+  "size": 1.14,
+  "w": 1.15,
+  "name_es": "Cerebro Digital",
+  "name_en": "Digital Brain",
+  "desc_es": "Es el favorito de quienes viven por la tecnología.",
+  "desc_en": "A favorite of anyone who lives for technology."
+ },
+ {
+  "id": "tech_22",
+  "c": "tech",
+  "r": 2,
+  "shape": "disc",
+  "col": [
+   "#00E5FF",
+   "#E0F7FA",
+   "#7C4DFF"
+  ],
+  "f": [
+   "dome",
+   "lights",
+   "glow",
+   "eyes_big"
+  ],
+  "size": 1.18,
+  "w": 1.27,
+  "name_es": "Holograma",
+  "name_en": "Hologram",
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a la tecnología.",
+  "desc_en": "Nobody knows where it comes from, but it points to technology."
+ },
+ {
+  "id": "tech_23",
+  "c": "tech",
+  "r": 3,
+  "shape": "box",
+  "col": [
+   "#FFD54F",
+   "#FFF8E1",
+   "#FF8F00"
+  ],
+  "f": [
+   "panels",
+   "slots",
+   "gloss",
+   "crown"
+  ],
+  "size": 1.31,
+  "w": 1.33,
+  "name_es": "Chip Dorado",
+  "name_en": "Golden Chip",
+  "desc_es": "Compañero ideal para hablar de la tecnología.",
+  "desc_en": "The perfect companion for talking about technology."
+ },
+ {
+  "id": "tech_24",
+  "c": "tech",
+  "r": 3,
+  "shape": "robot",
+  "col": [
+   "#90A4AE",
+   "#ECEFF1",
+   "#FFD54F"
+  ],
+  "f": [
+   "crown",
+   "visor",
+   "gears",
+   "antenna",
+   "gloss"
+  ],
+  "size": 1.25,
+  "w": 1.29,
+  "name_es": "Mecánico Supremo",
+  "name_en": "Supreme Mechanic",
+  "desc_es": "Aparece en cualquier historia sobre la tecnología.",
+  "desc_en": "Shows up in every story about technology."
+ },
+ {
+  "id": "tech_25",
+  "c": "tech",
+  "r": 4,
+  "shape": "robot",
+  "col": [
+   "#1A1033",
+   "#00E5FF",
+   "#FF4081"
+  ],
+  "f": [
+   "glitch",
+   "screen",
+   "eyes_big",
+   "halo"
+  ],
+  "size": 1.38,
+  "w": 0.9,
+  "name_es": "IA Fantasma",
+  "name_en": "Ghost AI",
+  "desc_es": "Su mundo gira en torno a la tecnología.",
+  "desc_en": "Its world revolves around technology."
+ },
+ {
+  "id": "retro_14",
+  "c": "retro",
+  "r": 0,
+  "shape": "pixel",
+  "col": [
+   "#E53935",
+   "#FFF3E0",
+   "#263238"
+  ],
+  "f": [],
+  "size": 1.0,
+  "w": 0.85,
+  "name_es": "Champiñón Pixel",
+  "name_en": "Pixel Mushroom",
+  "desc_es": "Su mundo gira en torno a los videojuegos.",
+  "desc_en": "Its world revolves around video games.",
+  "px": "..1111../.112211./11222211/11111111/..2222../..2222../..2222../........"
+ },
+ {
+  "id": "retro_15",
+  "c": "retro",
+  "r": 0,
+  "shape": "pixel",
+  "col": [
+   "#263238",
+   "#90A4AE",
+   "#FFAB00"
+  ],
+  "f": [],
+  "size": 1.0,
+  "w": 0.85,
+  "name_es": "Bomba Pixel",
+  "name_en": "Pixel Bomb",
+  "desc_es": "Siempre aparece cuando hay los videojuegos.",
+  "desc_en": "Always shows up when there is video games.",
+  "px": "......3./.....3../..1111../.111111./11211111/11211111/.111111./..1111.."
+ },
+ {
+  "id": "retro_16",
+  "c": "retro",
+  "r": 0,
+  "shape": "pixel",
+  "col": [
+   "#E53935",
+   "#FFCDD2",
+   "#2E7D32"
+  ],
+  "f": [],
+  "size": 1.0,
+  "w": 0.85,
+  "name_es": "Manzana Pixel",
+  "name_en": "Pixel Apple",
+  "desc_es": "Un clásico de los videojuegos que no te puedes perder.",
+  "desc_en": "A classic of video games you can't miss.",
+  "px": "....3.../...33.../.11.111./11211111/12111111/11111111/.111111./..1..1.."
+ },
+ {
+  "id": "retro_17",
+  "c": "retro",
+  "r": 0,
+  "shape": "pixel",
+  "col": [
+   "#FFB74D",
+   "#FFF3E0",
+   "#263238"
+  ],
+  "f": [],
+  "size": 1.0,
+  "w": 0.85,
+  "name_es": "Gato Pixel",
+  "name_en": "Pixel Cat",
+  "desc_es": "Dicen que trae suerte si lo tuyo es los videojuegos.",
+  "desc_en": "They say it brings luck if you're into video games.",
+  "px": "1......1/11....11/11111111/11111111/11311311/11111111/11222211/.111111."
+ },
+ {
+  "id": "retro_18",
+  "c": "retro",
+  "r": 0,
+  "shape": "pixel",
+  "col": [
+   "#1565C0",
+   "#90CAF9",
+   "#FFD600"
+  ],
+  "f": [],
+  "size": 1.0,
+  "w": 0.85,
+  "name_es": "Escudo Pixel",
+  "name_en": "Pixel Shield",
+  "desc_es": "Es el favorito de quienes viven por los videojuegos.",
+  "desc_en": "A favorite of anyone who lives for video games.",
+  "px": "11111111/12222221/12333321/12333321/12233221/.122221./..1221../...11..."
+ },
+ {
+  "id": "retro_19",
+  "c": "retro",
+  "r": 1,
+  "shape": "pixel",
+  "col": [
+   "#E0E6F0",
+   "#4FC3F7",
+   "#FF7043"
+  ],
+  "f": [],
+  "size": 1.09,
+  "w": 1.0,
+  "name_es": "Cohete Pixel",
+  "name_en": "Pixel Rocket",
+  "desc_es": "Nadie sabe de dónde viene, pero todo apunta a los videojuegos.",
+  "desc_en": "Nobody knows where it comes from, but it points to video games.",
+  "px": "...11.../..1221../..1221../..1221../.112211./11122111/1.1331.1/..3..3.."
+ },
+ {
+  "id": "retro_20",
+  "c": "retro",
+  "r": 1,
+  "shape": "pixel",
+  "col": [
+   "#ECEFF1",
+   "#B0BEC5",
+   "#263238"
+  ],
+  "f": [],
+  "size": 1.09,
+  "w": 1.0,
+  "name_es": "Calavera Pixel",
+  "name_en": "Pixel Skull",
+  "desc_es": "Compañero ideal para hablar de los videojuegos.",
+  "desc_en": "The perfect companion for talking about video games.",
+  "px": ".111111./11111111/13311331/13311331/11111111/.111111./.1.11.1./.1.11.1."
+ },
+ {
+  "id": "retro_21",
+  "c": "retro",
+  "r": 1,
+  "shape": "pixel",
+  "col": [
+   "#00E5FF",
+   "#E0F7FA",
+   "#0097A7"
+  ],
+  "f": [],
+  "size": 1.09,
+  "w": 1.0,
+  "name_es": "Gema Pixel",
+  "name_en": "Pixel Gem",
+  "desc_es": "Aparece en cualquier historia sobre los videojuegos.",
+  "desc_en": "Shows up in every story about video games.",
+  "px": "..1111../.122221./12222221/11111111/.111111./..1111../...11.../........"
+ },
+ {
+  "id": "retro_22",
+  "c": "retro",
+  "r": 1,
+  "shape": "pixel",
+  "col": [
+   "#FF4081",
+   "#FFEB3B",
+   "#43A047"
+  ],
+  "f": [],
+  "size": 1.09,
+  "w": 1.0,
+  "name_es": "Flor Pixel",
+  "name_en": "Pixel Flower",
+  "desc_es": "Su mundo gira en torno a los videojuegos.",
+  "desc_en": "Its world revolves around video games.",
+  "px": "..1111../.112211./11222211/11222211/.112211./...33.../..3333../...33..."
+ },
+ {
+  "id": "retro_23",
+  "c": "retro",
+  "r": 2,
+  "shape": "pixel",
+  "col": [
+   "#43A047",
+   "#C8E6C9",
+   "#FFEB3B"
+  ],
+  "f": [],
+  "size": 1.18,
+  "w": 1.15,
+  "name_es": "Dragón Pixel",
+  "name_en": "Pixel Dragon",
+  "desc_es": "Siempre aparece cuando hay los videojuegos.",
+  "desc_en": "Always shows up when there is video games.",
+  "px": "1..11..1/11111111/13111131/11111111/.112211./..1221../.11..11./11....11"
+ },
+ {
+  "id": "retro_24",
+  "c": "retro",
+  "r": 2,
+  "shape": "pixel",
+  "col": [
+   "#8D6E63",
+   "#FFD54F",
+   "#3E2723"
+  ],
+  "f": [],
+  "size": 1.18,
+  "w": 1.15,
+  "name_es": "Cofre Pixel",
+  "name_en": "Pixel Chest",
+  "desc_es": "Un clásico de los videojuegos que no te puedes perder.",
+  "desc_en": "A classic of video games you can't miss.",
+  "px": ".111111./12222221/11111111/11133111/11133111/12222221/12222221/11111111"
+ },
+ {
+  "id": "retro_25",
+  "c": "retro",
+  "r": 3,
+  "shape": "pixel",
+  "col": [
+   "#FFC107",
+   "#FFF59D",
+   "#8D6E63"
+  ],
+  "f": [],
+  "size": 1.27,
+  "w": 1.25,
+  "name_es": "Trofeo Pixel",
+  "name_en": "Pixel Trophy",
+  "desc_es": "Dicen que trae suerte si lo tuyo es los videojuegos.",
+  "desc_en": "They say it brings luck if you're into video games.",
+  "px": "11111111/12222221/12222221/.122221./..1221../...11.../..3333../.333333."
  }
 ]

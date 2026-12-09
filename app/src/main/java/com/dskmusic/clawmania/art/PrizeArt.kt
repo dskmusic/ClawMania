@@ -30,6 +30,7 @@ import java.io.File
 import kotlin.math.PI
 import kotlin.math.abs
 import kotlin.math.cos
+import kotlin.math.floor
 import kotlin.math.max
 import kotlin.math.sin
 
@@ -82,7 +83,7 @@ fun DrawScope.drawPrize(
     }) {
         if (p.rarity >= 1 || shiny) {
             val gc = if (shiny) Color(0xFFFFE57F) else RARITY_COLORS[p.rarity.coerceIn(0, 4)]
-            drawCircle(Brush.radialGradient(listOf(gc.copy(alpha = if (hq) 0.45f else 0.3f), Color.Transparent), Offset.Zero, rad * 1.45f), rad * 1.45f, Offset.Zero)
+            withTransform({ scale(rad, rad, Offset.Zero) }) { drawCircle(glowBrush(gc, hq), 1.45f, Offset.Zero) }
         }
         // capa aparte: la iluminacion final solo afecta a los pixeles del premio (su silueta)
         if (hq) drawContext.canvas.saveLayer(Rect(-rad * 1.7f, -rad * 1.7f, rad * 1.7f, rad * 1.7f), Paint())
@@ -102,7 +103,7 @@ fun DrawScope.drawPrize(
             }
         }
         if (hq) {
-            withTransform({ rotate(-deg, Offset.Zero) }) { lighting(rad, p.custom) }
+            withTransform({ rotate(-deg, Offset.Zero); scale(rad, rad, Offset.Zero) }) { lighting(p.custom) }
             drawContext.canvas.restore()
         }
         if (shiny) sparkles(rad, t)
@@ -110,46 +111,46 @@ fun DrawScope.drawPrize(
     }
 }
 
-/** Luz fija de la sala sobre la silueta ya dibujada: sombra de nucleo, brillo suave y punto especular. */
-private fun DrawScope.lighting(rad: Float, custom: Boolean) {
-    val k = if (custom) 0.6f else 1f
-    // sombra de nucleo (abajo a la derecha) y oclusion en el borde inferior
-    drawCircle(
-        Brush.radialGradient(listOf(Color.Transparent, Color.Black.copy(alpha = 0.10f * k), Color.Black.copy(alpha = 0.42f * k)), Offset(-rad * 0.28f, -rad * 0.34f), rad * 1.45f),
-        rad * 1.7f, Offset.Zero, blendMode = BlendMode.SrcAtop,
-    )
-    // luz de relleno calida desde abajo (rebote del suelo)
-    drawCircle(
-        Brush.radialGradient(listOf(Color(0xFFFFE0B2).copy(alpha = 0.16f * k), Color.Transparent), Offset(rad * 0.1f, rad * 0.95f), rad * 0.7f),
-        rad * 1.7f, Offset.Zero, blendMode = BlendMode.SrcAtop,
-    )
-    // brillo difuso arriba a la izquierda
-    drawCircle(
-        Brush.radialGradient(listOf(Color.White.copy(alpha = 0.34f * k), Color.Transparent), Offset(-rad * 0.36f, -rad * 0.46f), rad * 0.78f),
-        rad * 1.7f, Offset.Zero, blendMode = BlendMode.SrcAtop,
-    )
-    // luz de borde fria abajo a la derecha: separa la silueta del fondo y da volumen
-    drawCircle(
-        Brush.radialGradient(listOf(Color.Transparent, Color.Transparent, Color(0xFF9FD8FF).copy(alpha = 0.22f * k)), Offset(-rad * 0.14f, -rad * 0.16f), rad * 1.12f),
-        rad * 1.7f, Offset.Zero, blendMode = BlendMode.SrcAtop,
-    )
-    // contorno de tinta suave en el borde: mismo "sticker" de vinilo para todas las formas
-    drawCircle(
-        Brush.radialGradient(0.74f to Color.Transparent, 0.93f to Color(0xFF1A1033).copy(alpha = 0.22f * k), 1f to Color(0xFF1A1033).copy(alpha = 0.5f * k), center = Offset.Zero, radius = rad * 1.02f),
-        rad * 1.7f, Offset.Zero, blendMode = BlendMode.SrcAtop,
-    )
-    // reflejo de ventana suave (media luna clara) para dar aspecto de juguete de vinilo
-    drawArc(
-        Color.White.copy(alpha = 0.2f * k), 195f, 55f, false, Offset(-rad * 0.78f, -rad * 0.78f), androidx.compose.ui.geometry.Size(rad * 1.56f, rad * 1.56f),
-        style = Stroke(rad * 0.07f, cap = StrokeCap.Round), blendMode = BlendMode.SrcAtop,
-    )
-    // punto especular
-    drawCircle(
-        Brush.radialGradient(listOf(Color.White.copy(alpha = 0.75f * k), Color.Transparent), Offset(-rad * 0.4f, -rad * 0.5f), rad * 0.2f),
-        rad * 1.7f, Offset.Zero, blendMode = BlendMode.SrcAtop,
+// Pinceles en espacio unitario (radio 1): se crean una sola vez y se escalan con la transformacion del lienzo, asi no se
+// instancian gradientes nuevos por premio y fotograma (con ~30 premios en pantalla era lo mas caro del dibujo).
+private class Light(val core: Brush, val fill: Brush, val glow: Brush, val rim: Brush, val ink: Brush, val spec: Brush)
+
+private fun lightBrushes(k: Float): Light {
+    val ink = Color(0xFF1A1033)
+    return Light(
+        core = Brush.radialGradient(listOf(Color.Transparent, Color.Black.copy(alpha = 0.10f * k), Color.Black.copy(alpha = 0.42f * k)), Offset(-0.28f, -0.34f), 1.45f),
+        fill = Brush.radialGradient(listOf(Color(0xFFFFE0B2).copy(alpha = 0.16f * k), Color.Transparent), Offset(0.1f, 0.95f), 0.7f),
+        glow = Brush.radialGradient(listOf(Color.White.copy(alpha = 0.34f * k), Color.Transparent), Offset(-0.36f, -0.46f), 0.78f),
+        rim = Brush.radialGradient(listOf(Color.Transparent, Color.Transparent, Color(0xFF9FD8FF).copy(alpha = 0.22f * k)), Offset(-0.14f, -0.16f), 1.12f),
+        ink = Brush.radialGradient(0.74f to Color.Transparent, 0.93f to ink.copy(alpha = 0.22f * k), 1f to ink.copy(alpha = 0.5f * k), center = Offset.Zero, radius = 1.02f),
+        spec = Brush.radialGradient(listOf(Color.White.copy(alpha = 0.75f * k), Color.Transparent), Offset(-0.4f, -0.5f), 0.2f),
     )
 }
 
+private val LIGHT_FULL by lazy { lightBrushes(1f) }
+private val LIGHT_SOFT by lazy { lightBrushes(0.6f) }
+private val glowCache = HashMap<Long, Brush>()
+private fun glowBrush(c: Color, hq: Boolean): Brush = synchronized(glowCache) {
+    glowCache.getOrPut(c.value.toLong() * 2 + (if (hq) 1 else 0)) { Brush.radialGradient(listOf(c.copy(alpha = if (hq) 0.45f else 0.3f), Color.Transparent), Offset.Zero, 1.45f) }
+}
+
+/** Luz fija de la sala sobre la silueta ya dibujada (el lienzo llega escalado: 1 unidad = radio del premio). */
+private fun DrawScope.lighting(custom: Boolean) {
+    val k = if (custom) 0.6f else 1f
+    val l = if (custom) LIGHT_SOFT else LIGHT_FULL
+    val r = 1.7f
+    drawCircle(l.core, r, Offset.Zero, blendMode = BlendMode.SrcAtop)   // sombra de nucleo y oclusion en el borde inferior
+    drawCircle(l.fill, r, Offset.Zero, blendMode = BlendMode.SrcAtop)   // luz de relleno calida desde abajo
+    drawCircle(l.glow, r, Offset.Zero, blendMode = BlendMode.SrcAtop)   // brillo difuso arriba a la izquierda
+    drawCircle(l.rim, r, Offset.Zero, blendMode = BlendMode.SrcAtop)    // luz de borde fria abajo a la derecha
+    drawCircle(l.ink, r, Offset.Zero, blendMode = BlendMode.SrcAtop)    // contorno de tinta suave ("sticker" de vinilo)
+    // reflejo de ventana suave (media luna clara)
+    drawArc(
+        Color.White.copy(alpha = 0.2f * k), 195f, 55f, false, Offset(-0.78f, -0.78f), androidx.compose.ui.geometry.Size(1.56f, 1.56f),
+        style = Stroke(0.07f, cap = StrokeCap.Round), blendMode = BlendMode.SrcAtop,
+    )
+    drawCircle(l.spec, r, Offset.Zero, blendMode = BlendMode.SrcAtop)   // punto especular
+}
 private fun DrawScope.sparkles(rad: Float, t: Float) {
     val n = 4
     for (i in 0 until n) {
@@ -589,6 +590,11 @@ private fun DrawScope.frontFeatures(p: Prize, c: Ctx, yaw: Float, tilt: Float) {
             drawOval(c1.lt(0.1f), Offset(-0.3f, 0.08f), Size(0.6f, 0.42f)); drawOval(Color(0xFF3E2723), Offset(-0.1f, 0.12f), Size(0.2f, 0.12f))
         }
         if ("eyes_patch" in ff) for (s in listOf(-1f, 1f)) drawOval(c1, Offset(s * 0.32f - 0.14f, -0.22f), Size(0.28f, 0.36f))
+        // parpadeo aleatorio: cada tramo de 2.2 s decide (hash) si parpadea y cuando; ojos aplastados 0.14 s
+        val slot = floor(c.t / 2.2f); val hr = (sin(slot * 12.9898f + p.id.hashCode() * 0.37f) * 43758.547f).let { it - floor(it) }
+        val ph = c.t - slot * 2.2f - (0.3f + hr * 1.6f)
+        val bk = if (hr < 0.7f && ph in 0f..0.14f) 0.12f else 1f
+        withTransform({ scale(1f, bk, Offset(0f, -0.07f)) }) {
         if ("eyes" in ff) for (s in listOf(-1f, 1f)) {
             if (p.shape == "fish" || p.shape == "dino") break
             drawCircle(Color(0xFF263238), 0.09f, Offset(s * 0.3f, -0.08f)); drawCircle(Color.White, 0.03f, Offset(s * 0.3f - 0.03f, -0.11f))
@@ -598,6 +604,7 @@ private fun DrawScope.frontFeatures(p: Prize, c: Ctx, yaw: Float, tilt: Float) {
         }
         if ("eyes_big" in ff) for (s in listOf(-1f, 1f)) {
             drawCircle(Color.White, 0.19f, Offset(s * 0.3f, -0.05f)); drawCircle(Color(0xFF263238), 0.1f, Offset(s * 0.3f + 0.02f, -0.04f)); drawCircle(Color.White, 0.035f, Offset(s * 0.3f - 0.01f, -0.09f))
+        }
         }
         if ("visor" in ff) {
             drawRoundRect(Color(0xFF263238), Offset(-0.62f, -0.3f), Size(1.24f, 0.5f), CornerRadius(0.2f)); drawRoundRect(c2.copy(alpha = 0.45f), Offset(-0.56f, -0.26f), Size(0.8f, 0.14f), CornerRadius(0.07f))
