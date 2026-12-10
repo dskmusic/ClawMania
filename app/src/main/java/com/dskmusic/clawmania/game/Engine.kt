@@ -99,6 +99,7 @@ class Engine(
     private var success = false
     private var phaseT = 0f
     private var winsThisAttempt = 0
+    var forceGrab = false                         // tutorial: el agarre siempre sale bien
     var compassion = 0f                           // probabilidad extra por fallos seguidos
     var superNext = false
     var magnetNext = false
@@ -257,7 +258,7 @@ class Engine(
         cx = (cx + cvx * dt).coerceIn(m, W - m)
         cz = (cz + cvz * dt).coerceIn(m, D - m)
         movingNow = abs(cvx) + abs(cvz) > 4f && phase == Phase.IDLE
-        // pequeno tiron extra al arrancar/parar (balanceo)
+        // pequeno tiron extra al arrancar/parar (balanceo): inercia del cabezal al mover el carro, como una garra real
         val ax = (cvx - oldVx) / dt; val az = (cvz - oldVz) / dt
         px[0] = cx; py[0] = H; pz[0] = cz
         // Cable
@@ -267,7 +268,8 @@ class Engine(
             val vx = (px[i] - qx[i]) * damp; val vy = (py[i] - qy[i]) * damp; val vz = (pz[i] - qz[i]) * damp
             qx[i] = px[i]; qy[i] = py[i]; qz[i] = pz[i]
             px[i] += vx; py[i] += vy - 900f * dt * dt; pz[i] += vz
-            if (i == N - 1) { px[i] += -ax * dt * dt * 0.08f; pz[i] += -az * dt * dt * 0.08f }
+            // el tiron se amplifica hacia abajo: el cabezal se retrasa respecto al carro y oscila un instante
+            if (i == N - 1) { px[i] += -ax * dt * dt * 0.16f; pz[i] += -az * dt * dt * 0.16f }
         }
         qx[0] = px[0]; qy[0] = py[0]; qz[0] = pz[0]
         repeat(8) {
@@ -300,7 +302,8 @@ class Engine(
                 if (phaseT > 0.25f && blocked) { phase = Phase.CLOSE; phaseT = 0f; listener.cue("close") }
             }
             Phase.CLOSE -> {
-                closeAmt = min(1f, closeAmt + dt / 0.6f)
+                // cierre con fuerza: rapido al empezar, se frena al llegar al premio (easing), como una garra real
+                closeAmt = min(1f, closeAmt + dt / 0.6f * (1.25f - 0.25f * closeAmt))
                 if (closeAmt >= 1f) { evaluateGrab(); phase = Phase.ASCEND; phaseT = 0f; liftT = 0f }
             }
             Phase.ASCEND -> {
@@ -333,7 +336,9 @@ class Engine(
         val h = held
         if (h != null) {
             val tx = headX
-            val ty = headY - fl + 0.4f * h.r
+            // centro a 13 bajo el cabezal: con los premios habituales (r 8-11) el borde superior queda en la palma (5-8) y el
+            // inferior mas abajo que las puntas cerradas (fl * 1.1): la punta del gancho le pica por dentro y no flota
+            val ty = headY - 13f - 0.7f * h.r
             val tz = headZ
             val k = min(1f, 14f * dt)
             h.x += (tx - h.x) * k; h.y += (ty - h.y) * k; h.z += (tz - h.z) * k
@@ -406,12 +411,12 @@ class Engine(
     }
 
     private fun evaluateGrab() {
-        val c = candidate()
+        val c = candidate() ?: if (forceGrab) bodies.filter { !it.held && !it.removed }.minByOrNull { (it.x - headX) * (it.x - headX) + (it.z - headZ) * (it.z - headZ) }?.let { it to 0f } else null
         if (c == null) { listener.cue("miss"); success = false; return }
         val (b, d) = c
         val p = min(0.97f, gripChance(b, d) + compassion)
         lastGripRoll = p
-        success = Cheat.grabAll || rng.nextFloat() < p   // modo trampa: agarre siempre
+        success = Cheat.grabAll || forceGrab || rng.nextFloat() < p   // modo trampa: agarre siempre
         held = b
         b.held = true
         slipAt = if (success) Float.MAX_VALUE else 0.25f + rng.nextFloat() * 1.1f
@@ -422,7 +427,7 @@ class Engine(
         val h = held ?: return
         if (!success && liftT >= slipAt) {
             h.held = false
-            h.vx = headVx * 0.4f; h.vz = headVz * 0.4f; h.vy = -20f
+            h.vx = headVx * 0.1f; h.vz = headVz * 0.1f; h.vy = -20f
             held = null
             listener.cue("slip")
         }
@@ -489,6 +494,10 @@ class Engine(
                 continue
             }
             b.vy -= G * dt
+            // ponytail: resistencia del aire + tope lateral para que un premio que cae no salga disparado de lado (ajustar 110f si se quiere mas/menos)
+            if (b.y > b.r + 1f) { val ad = exp(-1.2f * dt); b.vx *= ad; b.vz *= ad }
+            val hs = sqrt(b.vx * b.vx + b.vz * b.vz)
+            if (hs > 110f) { val k = 110f / hs; b.vx *= k; b.vz *= k }
             val sp2 = b.vx * b.vx + b.vy * b.vy + b.vz * b.vz
             if (sp2 > 640f * 640f) { val k = 640f / sqrt(sp2); b.vx *= k; b.vy *= k; b.vz *= k }   // evita atravesar paredes
             b.x += b.vx * dt; b.y += b.vy * dt; b.z += b.vz * dt
@@ -623,8 +632,12 @@ class Engine(
             val lighter = 1f / (0.6f + b.mass * 0.5f)       // lo ligero sale mas disparado que lo pesado
             b.x += nx * pen * 0.7f; b.y += ny * pen * 0.7f; b.z += nz * pen * 0.7f
             if (b.y < b.r) b.y = b.r
-            val push = min(pen, 3f) * 28f * lighter
-            b.vx += nx * push + headVx * 0.12f; b.vz += nz * push + headVz * 0.12f
+            // empuje lateral suavizado: antes 28f hacia los lados hacia saltar los premios ligeros al soltarlos
+            val push = min(pen, 3f) * 12f * lighter
+            b.vx += nx * push + headVx * 0.05f; b.vz += nz * push + headVz * 0.05f
+            // tope de velocidad lateral: un premio empujado no sale despedido de lado
+            val hs = sqrt(b.vx * b.vx + b.vz * b.vz)
+            if (hs > 70f) { val k = 70f / hs; b.vx *= k; b.vz *= k }
             if (ny > 0.3f) b.vy += ny * push * 0.4f
         }
     }

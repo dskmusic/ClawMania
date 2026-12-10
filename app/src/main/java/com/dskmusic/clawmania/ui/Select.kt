@@ -123,19 +123,21 @@ fun MachineSelectScreen(nav: Nav, gvm: GameViewModel) {
                 }
                 val can = sel != null && unlocked
                 Box(
-                    Modifier.fillMaxWidth().height(66.dp)
+                    Modifier.fillMaxWidth().height(66.dp).tourPulse(Tour.step == 7)
                         .shadow(if (can) 12.dp else 0.dp, RoundedCornerShape(33.dp), ambientColor = Color(0xFFFF4081), spotColor = Color(0xFFFF4081))
                         .clip(RoundedCornerShape(33.dp))
                         .background(if (can) Brush.horizontalGradient(listOf(Color(0xFFFF4081), Color(0xFFFF7043))) else Brush.horizontalGradient(listOf(MaterialTheme.colorScheme.surfaceContainerHighest, MaterialTheme.colorScheme.surfaceContainerHighest)))
                         .clickable(enabled = can) { ClawManiaApp.audio.sfx("button"); startGame(nav, gvm, sel!!, Mode.entries[mode], claw) },
                     contentAlignment = Alignment.Center,
                 ) {
+                    if (can) PrizeRain(Modifier.matchParentSize())
                     Box(Modifier.fillMaxWidth().fillMaxHeight(0.5f).align(Alignment.TopCenter).background(Brush.verticalGradient(listOf(Color.White.copy(alpha = if (can) 0.28f else 0.06f), Color.Transparent))))
                     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                        Box(Modifier.size(38.dp).clip(CircleShape).background(Color.White.copy(alpha = 0.25f)), contentAlignment = Alignment.Center) {
+                        Box(Modifier.size(38.dp).clip(CircleShape).background(Color.Black.copy(alpha = 0.3f)), contentAlignment = Alignment.Center) {
                             Icon(Icons.Filled.PlayArrow, null, Modifier.size(28.dp), tint = Color.White)
                         }
-                        Text(stringResource(R.string.play).uppercase(), color = Color.White, fontWeight = FontWeight.Black, fontSize = 22.sp, letterSpacing = 2.sp)
+                        Text(stringResource(R.string.play).uppercase(), color = Color.White, fontWeight = FontWeight.Black, fontSize = 22.sp, letterSpacing = 2.sp,
+                        style = androidx.compose.ui.text.TextStyle(shadow = androidx.compose.ui.graphics.Shadow(Color.Black.copy(alpha = 0.55f), androidx.compose.ui.geometry.Offset(0f, 3f), 8f)))
                     }
                 }
             }

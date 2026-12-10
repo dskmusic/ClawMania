@@ -26,6 +26,7 @@ replay_pid*.log
 subir_cambios.bat
 bajar_*.bat
 configurar_*.bat
+compilar_*.bat
 
 # --- Android Studio / Gradle / compilación ---
 *.iml
@@ -49,6 +50,9 @@ Thumbs.db
 desktop.ini
 
 # --- AÑADE AQUÍ TUS PROPIAS EXCLUSIONES (una por línea) ---
+
+# Guías personales de contenido (no se suben)
+GUIA_TEMPORADAS.md
 
 
 # Play Store (guía personal, no se sube)

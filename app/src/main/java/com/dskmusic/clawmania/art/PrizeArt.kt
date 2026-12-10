@@ -9,6 +9,7 @@ import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.graphics.BlendMode
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.Paint
 import androidx.compose.ui.graphics.Path
@@ -595,6 +596,14 @@ private fun DrawScope.frontFeatures(p: Prize, c: Ctx, yaw: Float, tilt: Float) {
         val ph = c.t - slot * 2.2f - (0.3f + hr * 1.6f)
         val bk = if (hr < 0.7f && ph in 0f..0.14f) 0.12f else 1f
         withTransform({ scale(1f, bk, Offset(0f, -0.07f)) }) {
+        if ("eyes_patch" in ff && "eyes" !in ff && "eyes_big" !in ff) for (s in listOf(-1f, 1f)) {
+            // ojos sobre el parche: blancos si el parche es oscuro, oscuros si es claro
+            val dark = c1.luminance() < 0.45f
+            val px = s * 0.32f; val py = -0.04f
+            if (dark) drawCircle(Color.White, 0.1f, Offset(px, py))
+            drawCircle(if (dark) Color(0xFF111111) else Color(0xFF263238), if (dark) 0.06f else 0.09f, Offset(px + 0.01f, py))
+            drawCircle(Color.White, 0.03f, Offset(px - 0.02f, py - 0.03f))
+        }
         if ("eyes" in ff) for (s in listOf(-1f, 1f)) {
             if (p.shape == "fish" || p.shape == "dino") break
             drawCircle(Color(0xFF263238), 0.09f, Offset(s * 0.3f, -0.08f)); drawCircle(Color.White, 0.03f, Offset(s * 0.3f - 0.03f, -0.11f))

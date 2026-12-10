@@ -118,6 +118,17 @@
     <string name="power_shake_d">Shakes the machine and moves the prizes around.</string>
     <string name="power_super_on">Super grip active</string>
     <string name="power_magnet_on">Magnet active</string>
+    <string name="tutorial">Tutorial</string>
+    <string name="tut_label">Tutorial</string>
+    <string name="tour_next">Next</string>
+    <string name="tour_0">Welcome to Claw Mania! I will show you how everything works in a minute. You can skip the tutorial at any time.</string>
+    <string name="tour_1">Here you see your level and experience (XP), your coins and your streak of days in a row. Levelling up unlocks new things.</string>
+    <string name="tour_2">Below: Collection (the prizes you have won), Showcase (your favourites), Shop (upgrades and powers), Missions (rewards), Stats and Creations (your own machines and prizes).</string>
+    <string name="tour_3">Top left is the menu (Tutorial, Help, Music mode and Settings). Top right, the audio button and the next song button.</string>
+    <string name="tour_play">Time to play! Press the PLAY button.</string>
+    <string name="tour_5">Pick the machine you want to play. Each one has its own prizes; locked ones unlock later on.</string>
+    <string name="tour_6">At the bottom you choose the game mode and the claw type. More fingers means a stronger grip.</string>
+    <string name="tour_play2">Press PLAY to start a practice game. I will guide you through the machine.</string>
     <string name="tut_title">Tutorial %1$d/%2$d</string>
     <string name="tut_0">Drag the joystick to move the claw. The highlighted prize is your target. Swipe on the machine to rotate it.</string>
     <string name="tut_1">Check the grip percentage: the better aligned the claw is, the better your chance.</string>
@@ -419,6 +430,17 @@
     <string name="audio_error">Could not use that audio (max 40 MB)</string>
     <string name="ed_audio_bundled">Choose from included audio (%1$d)</string>
     <string name="ed_audio_bundled_title">Included audio</string>
+    <string name="bgm_play">Play</string>
+    <string name="bgm_pause">Pause</string>
+    <string name="bgm_stop">Stop</string>
+    <string name="bgm_close">Close</string>
+    <string name="music_mode">Music mode</string>
+    <string name="music_mode_body">Music mode lets you listen to the game songs even with the screen locked or after leaving the app. While it is on, a notification with controls is shown: close, play or pause, and next song.</string>
+    <string name="music_mode_on">Turn on</string>
+    <string name="music_mode_off">Turn off</string>
+    <string name="bg_music_on">Background music on: keeps playing with the screen locked</string>
+    <string name="bg_music_off">Background music off</string>
+    <string name="bg_music_notif">Background music on</string>
     <string name="next_song">Next song</string>
     <string name="saving_image">One moment...</string>
 </resources>

@@ -59,6 +59,8 @@ class Settings(ctx: Context) {
     var bgLast by int("bgLast", -1)
     /** 0 musica y sonidos, 1 solo musica, 2 solo sonidos, 3 silencio. */
     var audioMode by int("audioMode", 0)
+    /** Modo musica de fondo: sigue sonando con la pantalla bloqueada (se activa manteniendo pulsado el boton de audio). */
+    var bgMusic by bool("bgMusic", false)
     var musicVol by float("musicVol", 0.6f)
     var sfxVol by float("sfxVol", 0.9f)
     var vibration by bool("vibration", true)

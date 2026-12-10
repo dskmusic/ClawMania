@@ -28,6 +28,8 @@ import androidx.compose.material.icons.filled.Inventory2
 import androidx.compose.material.icons.filled.LocalFireDepartment
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.Settings
+import androidx.compose.material.icons.filled.School
+import androidx.compose.material.icons.filled.MusicNote
 import androidx.compose.material.icons.filled.Storefront
 import androidx.compose.material.icons.filled.Style
 import androidx.compose.material.icons.filled.Timeline
@@ -64,6 +66,7 @@ import androidx.compose.ui.draw.scale
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.graphics.Color
@@ -153,11 +156,18 @@ fun HomeScreen(nav: Nav, gvm: GameViewModel) {
                     }
                     Row(horizontalArrangement = Arrangement.spacedBy(10.dp), verticalAlignment = Alignment.CenterVertically) {
                         Icon(Icons.Filled.LocalFireDepartment, null, tint = Color(0xFFFF7043))
-                        Text(stringResource(R.string.streak_n, streak.toInt()), style = MaterialTheme.typography.labelLarge)
+                        Text(stringResource(R.string.streak_n, streak.toInt()), style = MaterialTheme.typography.labelLarge, maxLines = 1, overflow = TextOverflow.Ellipsis)
                         if (season != null) {
                             Spacer(Modifier.weight(1f))
                             Icon(Icons.Filled.AutoAwesome, null, tint = MaterialTheme.colorScheme.tertiary)
-                            Text(stringResource(R.string.season_event, seasonName(season)), style = MaterialTheme.typography.labelLarge)
+                            // con weight y elipsis el evento nunca se sale del borde derecho del card
+                            Text(
+                                stringResource(R.string.season_event, seasonName(season)),
+                                style = MaterialTheme.typography.labelLarge,
+                                modifier = Modifier.weight(1f, fill = false),
+                                maxLines = 1, overflow = TextOverflow.Ellipsis,
+                                textAlign = TextAlign.End,
+                            )
                         }
                     }
                 }
@@ -187,20 +197,22 @@ fun HomeScreen(nav: Nav, gvm: GameViewModel) {
             }
 
             Box(
-                Modifier.fillMaxWidth().height(66.dp)
+                Modifier.fillMaxWidth().height(66.dp).tourPulse(Tour.step == 4)
                     .shadow(12.dp, RoundedCornerShape(33.dp), ambientColor = Color(0xFFFF4081), spotColor = Color(0xFFFF4081))
                     .clip(RoundedCornerShape(33.dp))
                     .background(Brush.horizontalGradient(listOf(Color(0xFFFF4081), Color(0xFFFF7043))))
                     .clickable { nav.push(Screen.Select); ClawManiaApp.audio.sfx("button") },
                 contentAlignment = Alignment.Center,
             ) {
+                PrizeRain(Modifier.matchParentSize())
                 // brillo suave en la mitad superior
                 Box(Modifier.fillMaxWidth().fillMaxHeight(0.5f).align(Alignment.TopCenter).background(Brush.verticalGradient(listOf(Color.White.copy(alpha = 0.28f), Color.Transparent))))
                 Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                    Box(Modifier.size(38.dp).clip(CircleShape).background(Color.White.copy(alpha = 0.25f)), contentAlignment = Alignment.Center) {
+                    Box(Modifier.size(38.dp).clip(CircleShape).background(Color.Black.copy(alpha = 0.3f)), contentAlignment = Alignment.Center) {
                         Icon(Icons.Filled.PlayArrow, null, Modifier.size(28.dp), tint = Color.White)
                     }
-                    Text(stringResource(R.string.play).uppercase(), color = Color.White, fontWeight = FontWeight.Black, fontSize = 22.sp, letterSpacing = 2.sp)
+                    Text(stringResource(R.string.play).uppercase(), color = Color.White, fontWeight = FontWeight.Black, fontSize = 22.sp, letterSpacing = 2.sp,
+                        style = androidx.compose.ui.text.TextStyle(shadow = androidx.compose.ui.graphics.Shadow(Color.Black.copy(alpha = 0.55f), androidx.compose.ui.geometry.Offset(0f, 3f), 8f)))
                 }
             }
 
@@ -221,10 +233,14 @@ fun HomeScreen(nav: Nav, gvm: GameViewModel) {
         }
         // menu de tres lineas arriba a la izquierda (ayuda y ajustes); el audio, discreto, arriba a la derecha
         var menu by remember { mutableStateOf(false) }
+        var musicDlg by remember { mutableStateOf(false) }
+        if (musicDlg) MusicModeDialog { musicDlg = false }
         Box(Modifier.align(Alignment.TopStart).statusBarsPadding().padding(start = 6.dp, top = 6.dp)) {
             IconButton({ menu = true }) { Icon(Icons.Filled.Menu, stringResource(R.string.menu), tint = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.8f)) }
             DropdownMenu(menu, { menu = false }) {
+                DropdownMenuItem({ Text(stringResource(R.string.tutorial)) }, { menu = false; Tour.start(nav) }, leadingIcon = { Icon(Icons.Filled.School, null) })
                 DropdownMenuItem({ Text(stringResource(R.string.help)) }, { menu = false; nav.push(Screen.Help) }, leadingIcon = { Icon(Icons.AutoMirrored.Filled.HelpOutline, null) })
+                DropdownMenuItem({ Text(stringResource(R.string.music_mode)) }, { menu = false; musicDlg = true }, leadingIcon = { Icon(Icons.Filled.MusicNote, null) })
                 DropdownMenuItem({ Text(stringResource(R.string.settings)) }, { menu = false; nav.push(Screen.Settings) }, leadingIcon = { Icon(Icons.Filled.Settings, null) })
             }
         }

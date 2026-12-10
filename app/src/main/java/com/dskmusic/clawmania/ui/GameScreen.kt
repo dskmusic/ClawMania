@@ -30,6 +30,7 @@ import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
@@ -266,9 +267,14 @@ fun GameScreen(nav: Nav, vm: GameViewModel) {
                 }
                 // indicador de agarre
                 GripBar(vm, Modifier.align(Alignment.TopCenter).padding(top = 6.dp))
+                // tutorial de la partida: tarjeta sobre la maquina, sin tocar la botonera de abajo (no hay saltos al terminar)
             }
             // ---------------- controles
             Controls(vm, jx.floatValue, jy.floatValue, onJoy = { x, y -> jx.floatValue = x; jy.floatValue = y; pushInput() })
+        }
+        if (vm.tutorialStep in 0..3) Box(Modifier.fillMaxSize().statusBarsPadding().padding(top = 6.dp, start = 14.dp, end = 14.dp), contentAlignment = Alignment.TopCenter) { TutorialBubble(vm, Modifier.fillMaxWidth()) }   // arriba del todo: deja ver la garra
+        if (vm.tutorialStep >= 4) Box(Modifier.fillMaxSize().background(Color.Black.copy(alpha = 0.6f)).clickable(indication = null, interactionSource = remember { androidx.compose.foundation.interaction.MutableInteractionSource() }) {}.padding(24.dp), contentAlignment = Alignment.Center) {
+            TutorialCard(stringResource(R.string.tut_4), Modifier.fillMaxWidth(), primary = stringResource(R.string.ok), onPrimary = { vm.skipTutorial(); Tour.end(); nav.home() })
         }
         val rec = vm.celebration
         if (rec != null) CelebrationOverlay(rec, onDismiss = { vm.dismissCelebration() })
@@ -360,15 +366,16 @@ private fun ColumnScope.Controls(vm: GameViewModel, jx: Float, jy: Float, onJoy:
             .padding(horizontal = 14.dp, vertical = 10.dp),
         verticalArrangement = Arrangement.SpaceBetween,
     ) {
-        if (vm.isTutorial) TutorialBubble(vm, Modifier.fillMaxWidth()) else PowerRow(vm) { info = it }
+        PowerRow(vm) { info = it }
         Row(Modifier.fillMaxWidth().weight(1f), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
             val stick: @Composable () -> Unit = {
                 if (s.controlType == 0) Joystick(onJoy) else DPad(onJoy)
             }
-            // boton rectangular que ocupa todo el espacio libre; la ayuda de poderes se superpone arriba
+            // boton rectangular que ocupa el espacio libre; la ayuda de poderes se superpone arriba
             val actions: @Composable () -> Unit = {
                 Box(Modifier.weight(1f).fillMaxHeight(), contentAlignment = Alignment.Center) {
-                    DropButton(enabled = h.phase == Phase.IDLE && !vm.over, onClick = { vm.drop() }, modifier = Modifier.fillMaxWidth().height(84.dp))
+                    // mas estrecho que la columna para no tapar la bola cuando el carro se va a los bordes
+                    DropButton(enabled = h.phase == Phase.IDLE && !vm.over, onClick = { vm.drop() }, modifier = Modifier.fillMaxWidth(0.72f).height(84.dp))
                     info?.let { Box(Modifier.align(Alignment.TopCenter), contentAlignment = Alignment.Center) { PowerInfo(it) } }
                 }
             }
@@ -555,23 +562,8 @@ private fun DPad(onChange: (Float, Float) -> Unit) {
 @Composable
 private fun TutorialBubble(vm: GameViewModel, modifier: Modifier) {
     val step = vm.tutorialStep
-    val text = when (step) {
-        0 -> stringResource(R.string.tut_0)
-        1 -> stringResource(R.string.tut_1)
-        2 -> stringResource(R.string.tut_2)
-        3 -> stringResource(R.string.tut_3)
-        else -> stringResource(R.string.tut_4)
-    }
-    Card(modifier, colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer), shape = MaterialTheme.shapes.large) {
-        Column(Modifier.padding(horizontal = 12.dp, vertical = 8.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
-            Text(stringResource(R.string.tut_title, (step + 1).coerceAtMost(5), 5), style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onPrimaryContainer)
-            Text(text, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onPrimaryContainer)
-            Row(horizontalArrangement = Arrangement.End, modifier = Modifier.fillMaxWidth()) {
-                if (step == 1) Button({ vm.tutorialNext() }) { Text(stringResource(R.string.got_it)) }
-                TextButton({ ClawManiaApp.settings.tutorialDone = true; vm.skipTutorial() }) { Text(stringResource(R.string.skip)) }
-            }
-        }
-    }
+    val text = stringResource(when (step) { 0 -> R.string.tut_0; 1 -> R.string.tut_1; 2 -> R.string.tut_2; else -> R.string.tut_3 })
+    TutorialCard(text, modifier, dots = 5, dot = step, primary = if (step in 0..1) stringResource(R.string.got_it) else null, onPrimary = { vm.tutorialNext() }, onSkip = { vm.skipTutorial(); Tour.end() })
 }
 
 // ============================================================================ celebracion

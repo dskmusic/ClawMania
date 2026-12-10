@@ -114,7 +114,7 @@ fun SettingsScreen(nav: Nav, gvm: GameViewModel) {
             Section(R.string.set_data)
             Button({ exporter.launch("clawmania-backup.clawbackup") }, Modifier.fillMaxWidth()) { Text(stringResource(R.string.backup_export)) }
             OutlinedButton({ importer.launch(arrayOf("*/*")) }, Modifier.fillMaxWidth()) { Text(stringResource(R.string.backup_import)) }
-            OutlinedButton({ startGame(nav, gvm, Content.machines.first(), Mode.CLASSIC, 3, tutorial = true) }, Modifier.fillMaxWidth()) { Text(stringResource(R.string.repeat_tutorial)) }
+            OutlinedButton({ Tour.start(nav) }, Modifier.fillMaxWidth()) { Text(stringResource(R.string.repeat_tutorial)) }
             OutlinedButton({ reset1 = true }, Modifier.fillMaxWidth()) { Text(stringResource(R.string.reset_progress), color = MaterialTheme.colorScheme.error) }
 
             OutlinedButton({ nav.push(com.dskmusic.clawmania.Screen.About) }, Modifier.fillMaxWidth()) { Text(stringResource(R.string.about)) }

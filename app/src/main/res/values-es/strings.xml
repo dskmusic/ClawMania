@@ -125,6 +125,17 @@
     <string name="power_shake_d">Sacude la máquina y mueve los premios.</string>
     <string name="power_super_on">Súper agarre activo</string>
     <string name="power_magnet_on">Imán activo</string>
+    <string name="tutorial">Tutorial</string>
+    <string name="tut_label">Tutorial</string>
+    <string name="tour_next">Siguiente</string>
+    <string name="tour_0">¡Bienvenido a Claw Mania! Te enseño cómo funciona todo en un minuto. Puedes saltarte el tutorial cuando quieras.</string>
+    <string name="tour_1">Aquí ves tu nivel y tu experiencia (XP), tus monedas y tu racha de días seguidos jugando. Al subir de nivel desbloqueas cosas nuevas.</string>
+    <string name="tour_2">Debajo tienes: Colección (los premios que has ganado), Vitrina (tus favoritos), Tienda (mejoras y poderes), Misiones (recompensas), Estadísticas y Creaciones (tus propias máquinas y premios).</string>
+    <string name="tour_3">Arriba a la izquierda está el menú (Tutorial, Ayuda, Modo música y Ajustes). Arriba a la derecha, el audio y el botón de siguiente canción.</string>
+    <string name="tour_play">¡Hora de jugar! Pulsa el botón JUGAR.</string>
+    <string name="tour_5">Elige la máquina en la que quieres jugar. Cada una tiene sus propios premios; las que tienen candado se desbloquean más adelante.</string>
+    <string name="tour_6">Abajo eliges el modo de juego y el tipo de garra. Cuantos más dedos, más fuerza de agarre.</string>
+    <string name="tour_play2">Pulsa JUGAR para empezar una partida de práctica. Te guiaré con la máquina.</string>
     <string name="tut_title">Tutorial %1$d/%2$d</string>
     <string name="tut_0">Arrastra el joystick para mover la garra. El premio marcado es tu objetivo. Desliza sobre la máquina para girarla.</string>
     <string name="tut_1">Mira el porcentaje de agarre: cuanto mejor alineada esté la garra, más probabilidad tendrás.</string>
@@ -436,6 +447,17 @@
     <string name="audio_error">No se pudo usar ese audio (máx. 40 MB)</string>
     <string name="ed_audio_bundled">Elegir de los audios incluidos (%1$d)</string>
     <string name="ed_audio_bundled_title">Audios incluidos</string>
+    <string name="bgm_play">Reproducir</string>
+    <string name="bgm_pause">Pausa</string>
+    <string name="bgm_stop">Detener</string>
+    <string name="bgm_close">Cerrar</string>
+    <string name="music_mode">Modo música</string>
+    <string name="music_mode_body">El modo música te permite escuchar las canciones del juego aunque bloquees la pantalla o salgas de la app. Mientras esté activo se muestra una notificación con los controles: cerrar, reproducir o pausar y siguiente canción.</string>
+    <string name="music_mode_on">Activar</string>
+    <string name="music_mode_off">Desactivar</string>
+    <string name="bg_music_on">Música de fondo activada: suena con la pantalla bloqueada</string>
+    <string name="bg_music_off">Música de fondo desactivada</string>
+    <string name="bg_music_notif">Música de fondo activada</string>
     <string name="next_song">Siguiente canción</string>
     <string name="saving_image">Un momento...</string>
 </resources>

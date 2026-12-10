@@ -80,7 +80,7 @@ class GameViewModel : ViewModel(), EngineListener {
         attemptsLeft = if (md == Mode.CHALLENGE) challengeAttempts else 0
         totalLeft = if (md == Mode.TIME) timeAttackSeconds.toFloat() else 0f
         celebration = null; over = false; result = null; sideView = false
-        tutorialStep = if (forceTutorial || !settings.tutorialDone) 0 else -1
+        tutorialStep = if (forceTutorial || com.dskmusic.clawmania.ui.Tour.step >= 0) 0 else -1
         engine = null
         loading = true
         viewModelScope.launch {
@@ -197,12 +197,12 @@ class GameViewModel : ViewModel(), EngineListener {
     fun drop() {
         val e = engine ?: return
         if (e.phase != Phase.IDLE || over || celebration != null) return
-        if (tutorialStep in 0..2) return
         if (mode == Mode.CHALLENGE) attemptsLeft--
         attempts++
         e.compassion = compassion()
+        e.forceGrab = isTutorial   // en el tutorial siempre se gana un premio (se ve la celebracion)
         e.drop()
-        if (tutorialStep == 3) tutorialStep = 4
+        if (tutorialStep in 0..2) tutorialStep = 3
         val m = machine ?: return
         val used = usedPowerThisAttempt
         usedPowerThisAttempt = false
@@ -212,10 +212,9 @@ class GameViewModel : ViewModel(), EngineListener {
 
     fun toggleCamera() {
         sideView = !sideView
-        if (tutorialStep == 2) tutorialStep = 3
     }
 
-    fun tutorialNext() { if (tutorialStep == 1) tutorialStep = 2 }
+    fun tutorialNext() { if (tutorialStep in 0..1) tutorialStep++ }
 
     /** Salta el tutorial: se activa el temporizador normal del modo. */
     fun skipTutorial() {
@@ -302,7 +301,7 @@ class GameViewModel : ViewModel(), EngineListener {
             repo.setStat("fails:${m.id}", fs.toLong())
         }
         if (!won) audio.sfx("miss")
-        if (tutorialStep == 4) skipTutorial()
+        if (tutorialStep in 0..4) tutorialStep = 5   // fin del tutorial: tarjeta final con Aceptar
         val endNow = (mode == Mode.CHALLENGE && attemptsLeft <= 0) || (mode == Mode.TIME && timeUp)
         if (endNow) finishSession() else { e.compassion = compassion(); e.startAttempt() }
         publishHud()

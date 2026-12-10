@@ -4,6 +4,7 @@ import android.app.LocaleManager
 import android.content.Context
 import android.content.res.Configuration
 import android.os.Build
+import com.dskmusic.clawmania.audio.MusicService
 import android.os.Bundle
 import android.os.LocaleList
 import android.view.WindowManager
@@ -128,6 +129,7 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        current = this
         enableEdgeToEdge()
         syncLanguageFromSystem()
         applyRefreshRate()
@@ -160,12 +162,14 @@ class MainActivity : ComponentActivity() {
         if (s.lang != v) s.lang = v
     }
 
-    override fun onStart() { super.onStart(); ClawManiaApp.visible = true; ClawManiaApp.audio.resume() }
+    override fun onDestroy() { if (current === this) current = null; super.onDestroy() }
+
+    override fun onStart() { super.onStart(); ClawManiaApp.visible = true; ClawManiaApp.audio.resume(); MusicService.sync(this) }
 
     override fun onStop() {
         super.onStop()
         ClawManiaApp.visible = false
-        ClawManiaApp.audio.pause()
+        if (!ClawManiaApp.settings.bgMusic) ClawManiaApp.audio.pause()   // modo musica de fondo: sigue sonando con la pantalla bloqueada
     }
 
     /** Pide a la pantalla la mayor frecuencia posible (o la del limite elegido). */
@@ -188,6 +192,8 @@ class MainActivity : ComponentActivity() {
     }
 
     companion object {
+        /** Actividad viva (la usa la notificacion de musica para cerrar la app). */
+        var current: MainActivity? = null
         /** Cambia el idioma de la app (sistema/ES/EN): en Android 13+ usa el idioma por app del sistema. */
         fun applyLanguage(activity: Context, v: Int) {
             ClawManiaApp.settings.lang = v
@@ -205,11 +211,8 @@ private fun Root() {
     val gvm: GameViewModel = viewModel()
     // Sin pantalla de carga propia: solo la del sistema (icono) y directo al juego
     val nav = remember { Nav(Screen.Home) }
-    androidx.compose.runtime.LaunchedEffect(Unit) {
-        if (!ClawManiaApp.settings.tutorialDone) {
-            Content.machine("m_plush")?.let { gvm.start(it, Mode.CLASSIC, 3, forceTutorial = true); nav.push(Screen.Game) }
-        }
-    }
+    // primer arranque: tutorial guiado (la app arranca directa en Inicio, sin pantalla de carga propia)
+    androidx.compose.runtime.LaunchedEffect(Unit) { if (!ClawManiaApp.settings.tutorialDone) com.dskmusic.clawmania.ui.Tour.step = 0 }
     androidx.compose.runtime.LaunchedEffect(com.dskmusic.clawmania.data.PendingImport.pack) {
         if (com.dskmusic.clawmania.data.PendingImport.pack != null && nav.current != Screen.CustomHub && nav.current != Screen.Game) { nav.home(); nav.push(Screen.CustomHub) }
     }
@@ -246,6 +249,7 @@ private fun Root() {
             AudioButton()
             com.dskmusic.clawmania.ui.SkipButton()
         }
+        com.dskmusic.clawmania.ui.TourOverlay(nav)
         ToastHost()
         com.dskmusic.clawmania.ui.ImportHost()
     }
@@ -267,12 +271,8 @@ private fun ScreenHost(nav: Nav, gvm: GameViewModel, activity: MainActivity, mod
             CompositionLocalProvider(LocalSharedScope provides this@SharedTransitionLayout, LocalAnimScope provides this@AnimatedContent) {
                 when (screen) {
                     Screen.Splash -> SplashScreen {
-                        val s = ClawManiaApp.settings
                         nav.replace(Screen.Home)
-                        if (!s.tutorialDone) {
-                            val m = Content.machine("m_plush")
-                            if (m != null) { gvm.start(m, Mode.CLASSIC, 3, forceTutorial = true); nav.push(Screen.Game) }
-                        }
+                        if (!ClawManiaApp.settings.tutorialDone) com.dskmusic.clawmania.ui.Tour.step = 0   // primer arranque: tutorial guiado
                     }
                     Screen.Home -> HomeScreen(nav, gvm)
                     Screen.Select -> MachineSelectScreen(nav, gvm)

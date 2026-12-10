@@ -339,6 +339,11 @@ class AudioEngine(private val ctx: Context, private val settings: Settings) {
     private var player: MediaPlayer? = null
     private var currentKey: String? = null
     private var paused = false
+    /** Pausa pedida por el usuario (notificacion): se respeta aunque la app vuelva a primer plano. */
+    @Volatile var userPaused = false
+    @Volatile var currentTitle: String? = null
+    @Volatile var onChange: (() -> Unit)? = null
+    val isPlaying: Boolean get() = !userPaused && musicOn && (player?.isPlaying == true || track?.playState == AudioTrack.PLAYSTATE_PLAYING)
     private val musicCache = LinkedHashMap<String, ShortArray>()
     @Volatile private var wanted: String? = null
 
@@ -454,16 +459,27 @@ class AudioEngine(private val ctx: Context, private val settings: Settings) {
     /** Hay varias canciones en la lista general: se puede saltar a la siguiente. */
     fun canSkip(): Boolean = bundled.size > 1
 
-    /** Salta a la siguiente cancion de la lista (no hace nada si suena el audio propio de una maquina). */
-    fun skip() {
-        if (!canSkip() || currentKey != "bgm") return
-        Thread { playNext("bgm", "bgm", bundled) }.start()
+    /** Nombre de archivo -> titulo legible: sin extension ni guiones/subguiones, conservando el resto de la puntuacion. */
+    fun titleOf(file: String): String = file.substringBeforeLast('.').replace(Regex("[_-]+"), " ").replace(Regex("\\s+"), " ").trim()
+
+    /** Salta a la siguiente cancion de la lista (no hace nada si suena el audio propio de una maquina). Devuelve su titulo. */
+    fun skip(): String? {
+        if (!canSkip() || currentKey != "bgm") return null
+        userPaused = false
+        val f = nextTrack("bgm", bundled)
+        Thread { playFile("bgm", "bgm", bundled, f) }.start()
+        return titleOf(f)
     }
 
     private fun playNext(key: String, group: String, files: List<String>) {
         if (wanted != key) return
-        val f = nextTrack(group, files)
+        playFile(key, group, files, nextTrack(group, files))
+    }
+
+    private fun playFile(key: String, group: String, files: List<String>, f: String) {
+        if (wanted != key) return
         val afd = runCatching { ctx.assets.openFd("sounds/music/$f") }.getOrNull() ?: return
+        currentTitle = titleOf(f)
         startPlayer(key, afd, loop = false) { Thread { playNext(key, group, files) }.start() }
     }
 
@@ -486,7 +502,8 @@ class AudioEngine(private val ctx: Context, private val settings: Settings) {
             player = mp
             currentKey = key
             applyVolume()
-            if (!paused && musicOn) mp.start()
+            if (!paused && !userPaused && musicOn) mp.start()
+            onChange?.invoke()
         }
     }
 
@@ -505,8 +522,15 @@ class AudioEngine(private val ctx: Context, private val settings: Settings) {
             track = t
             currentKey = key
             applyVolume()
-            if (!paused && musicOn) t.play()
+            if (!paused && !userPaused && musicOn) t.play()
         }
+    }
+
+    /** Play/pausa del usuario (controles de la notificacion). */
+    fun togglePlay() {
+        userPaused = !userPaused
+        if (userPaused) runCatching { track?.pause(); player?.pause() } else applyVolume()
+        onChange?.invoke()
     }
 
     fun applyVolume() {
@@ -518,7 +542,7 @@ class AudioEngine(private val ctx: Context, private val settings: Settings) {
                 if (p != null && p.isPlaying) p.pause()
             } else {
                 t?.setVolume(v); p?.setVolume(v, v)
-                if (!paused) {
+                if (!paused && !userPaused) {
                     if (t != null && t.playState != AudioTrack.PLAYSTATE_PLAYING) t.play()
                     if (p != null && !p.isPlaying) p.start()
                 }

@@ -87,6 +87,12 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.onClick
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.foundation.gestures.awaitEachGesture
+import androidx.compose.foundation.gestures.awaitFirstDown
+import androidx.compose.foundation.gestures.waitForUpOrCancellation
+import kotlinx.coroutines.withTimeoutOrNull
 import androidx.compose.ui.text.LinkAnnotation
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.TextLinkStyles
@@ -178,7 +184,10 @@ fun SkipButton(modifier: Modifier = Modifier) {
     if (!ClawManiaApp.audio.canSkip()) return
     val desc = stringResource(R.string.next_song)
     IconButton(
-        onClick = { ClawManiaApp.audio.skip(); ClawManiaApp.audio.sfx("button"); Toaster.show(ClawManiaApp.instance.getString(R.string.next_song), Icons.Filled.SkipNext) },
+        onClick = {
+            val title = ClawManiaApp.audio.skip(); ClawManiaApp.audio.sfx("button")
+            Toaster.show(ClawManiaApp.instance.getString(R.string.next_song) + (title?.let { "\n" + it } ?: ""), Icons.Filled.SkipNext)
+        },
         modifier = modifier.size(40.dp).semantics { contentDescription = desc },
     ) { Icon(Icons.Filled.SkipNext, null, Modifier.size(20.dp), tint = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.55f)) }
 }
@@ -453,5 +462,35 @@ fun LoadingMoment(modifier: Modifier = Modifier) {
     Row(modifier.fillMaxWidth().padding(vertical = 24.dp), horizontalArrangement = Arrangement.Center, verticalAlignment = Alignment.CenterVertically) {
         androidx.compose.material3.CircularProgressIndicator(Modifier.size(28.dp), strokeWidth = 3.dp)
         Text(stringResource(R.string.loading_moment), Modifier.padding(start = 12.dp), style = MaterialTheme.typography.titleSmall)
+    }
+}
+
+private class RainDrop(val p: Prize, val x: Float, val speed: Float, val spin: Float, val ph: Float, var y: Float)
+
+/** Lluvia infinita y aleatoria de premios semitransparentes para fondo de botones (se recorta con el clip del botón). */
+@Composable
+fun PrizeRain(modifier: Modifier = Modifier, alpha: Float = 0.5f) {
+    if (ClawManiaApp.settings.reduceMotion) return
+    val all = androidx.compose.runtime.remember { com.dskmusic.clawmania.content.Content.prizes.filter { !it.custom } }
+    if (all.isEmpty()) return
+    val drops = androidx.compose.runtime.remember { ArrayList<RainDrop>() }
+    var tick by androidx.compose.runtime.remember { androidx.compose.runtime.mutableLongStateOf(0L) }
+    fun spawn(y: Float) = drops.add(RainDrop(all.random(), kotlin.random.Random.nextFloat(), 0.25f + kotlin.random.Random.nextFloat() * 0.3f,
+        (kotlin.random.Random.nextFloat() - 0.5f) * 2f, kotlin.random.Random.nextFloat() * 6.28f, y))
+    androidx.compose.runtime.LaunchedEffect(Unit) {
+        repeat(6) { spawn(kotlin.random.Random.nextFloat() * 1.2f - 0.3f) }
+        var last = 0L
+        while (true) androidx.compose.runtime.withFrameNanos { n ->
+            val dt = if (last == 0L) 0f else ((n - last) / 1e9f).coerceAtMost(0.1f); last = n
+            drops.forEach { it.y += it.speed * dt }
+            drops.removeAll { it.y > 1.35f }
+            if (drops.size < 9 && kotlin.random.Random.nextFloat() < dt * 2f) spawn(-0.3f)
+            tick = n
+        }
+    }
+    Canvas(modifier.graphicsLayer { this.alpha = alpha; compositingStrategy = CompositingStrategy.Offscreen }) {
+        tick // lee el reloj para redibujar cada fotograma
+        val r = size.height * 0.2f
+        drops.forEach { d -> drawPrize(d.p, size.width * d.x, d.y * size.height, r, sin(d.y * 4f * d.spin + d.ph) * 0.5f, false, 0f, 0f, 0f, false, false) }
     }
 }
