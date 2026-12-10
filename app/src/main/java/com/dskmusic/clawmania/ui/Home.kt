@@ -4,6 +4,7 @@ import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.spring
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -18,6 +19,7 @@ import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
@@ -36,6 +38,7 @@ import androidx.compose.material.icons.filled.Timeline
 import androidx.compose.material.icons.filled.AutoAwesome
 import androidx.compose.material.icons.filled.Redeem
 import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.FilledTonalIconButton
@@ -88,6 +91,72 @@ fun seasonName(s: Season): String = stringResource(
     when (s) { Season.HALLOWEEN -> R.string.season_halloween; Season.XMAS -> R.string.season_xmas; Season.VALENTINE -> R.string.season_valentine; Season.SPRING -> R.string.season_spring; Season.SUMMER -> R.string.season_summer },
 )
 
+/** Nombre del mes (1..12) en el idioma actual, para el rango de fechas del evento. */
+@Composable
+private fun monthName(m: Int): String = stringResource(
+    when (m) {
+        1 -> R.string.season_month_1; 2 -> R.string.season_month_2; 3 -> R.string.season_month_3
+        4 -> R.string.season_month_4; 5 -> R.string.season_month_5; 6 -> R.string.season_month_6
+        7 -> R.string.season_month_7; 8 -> R.string.season_month_8; 9 -> R.string.season_month_9
+        10 -> R.string.season_month_10; 11 -> R.string.season_month_11; else -> R.string.season_month_12
+    },
+)
+
+/**
+ * Ventana del evento de temporada, con el mismo estilo claro del tutorial: fechas, en que cambia el sorteo y las
+ * miniaturas de los premios de ese evento. Todo centrado horizontalmente.
+ */
+@Composable
+fun SeasonDialog(season: Season, onDismiss: () -> Unit) {
+    val prizes = remember(season) { Content.prizes.filter { it.season == season.id } }
+    val ink = Color(0xFF2A1F44)
+    val accent = Brush.horizontalGradient(listOf(Color(0xFFFF4081), Color(0xFFFF7043)))
+    androidx.compose.ui.window.Dialog(onDismiss, properties = androidx.compose.ui.window.DialogProperties(usePlatformDefaultWidth = true)) {
+        Card(
+            Modifier.fillMaxWidth().border(2.5.dp, accent, RoundedCornerShape(26.dp)),
+            colors = CardDefaults.cardColors(containerColor = Color(0xFFFFF8F0)), shape = RoundedCornerShape(26.dp), elevation = CardDefaults.cardElevation(18.dp),
+        ) {
+            Column {
+                // cabecera con el nombre del evento y las fechas
+                Column(Modifier.fillMaxWidth().background(accent).padding(horizontal = 16.dp, vertical = 10.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        Icon(Icons.Filled.AutoAwesome, null, Modifier.size(20.dp), tint = Color.White)
+                        Text(seasonName(season).uppercase(), style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Black, color = Color.White, letterSpacing = 1.2.sp)
+                    }
+                    Text(
+                        stringResource(R.string.season_dialog_dates, "${season.from.second} ${monthName(season.from.first)}", "${season.to.second} ${monthName(season.to.first)}"),
+                        style = MaterialTheme.typography.labelMedium, color = Color.White.copy(alpha = 0.85f),
+                    )
+                }
+                Column(Modifier.fillMaxWidth().padding(horizontal = 18.dp, vertical = 14.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                    Text(stringResource(R.string.season_dialog_body), style = MaterialTheme.typography.bodyMedium, color = ink, textAlign = TextAlign.Center)
+                    if (prizes.isEmpty()) {
+                        Text(stringResource(R.string.season_dialog_noprizes), style = MaterialTheme.typography.bodySmall, color = ink.copy(alpha = 0.6f), textAlign = TextAlign.Center)
+                    } else {
+                        Text(stringResource(R.string.season_dialog_prizes, prizes.size), style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.Bold, color = ink)
+                        // miniaturas centradas, en filas de como mucho 4, con el nombre debajo
+                        Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                            for (chunk in prizes.chunked(4)) {
+                                Row(horizontalArrangement = Arrangement.Center, verticalAlignment = Alignment.Top) {
+                                    for (p in chunk) {
+                                        Column(Modifier.width(66.dp).padding(horizontal = 2.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                                            PrizeThumb(p, 44.dp, animated = true)
+                                            Text(p.name, style = MaterialTheme.typography.labelSmall, color = ink, maxLines = 1, overflow = TextOverflow.Ellipsis, textAlign = TextAlign.Center)
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    Button(onDismiss, Modifier.align(Alignment.CenterHorizontally).height(40.dp), colors = ButtonDefaults.buttonColors(containerColor = Color(0xFFFF4081), contentColor = Color.White)) {
+                        Text(stringResource(R.string.season_dialog_close), fontWeight = FontWeight.Bold)
+                    }
+                }
+            }
+        }
+    }
+}
+
 @Composable
 fun SplashScreen(onDone: () -> Unit) {
     var go by remember { mutableStateOf(false) }
@@ -129,7 +198,9 @@ fun HomeScreen(nav: Nav, gvm: GameViewModel) {
 
     Box(Modifier.fillMaxSize().funBackground()) {
         var cheat by remember { mutableStateOf(false) }
+        var showSeason by remember { mutableStateOf(false) }
         if (cheat) CheatGate { cheat = false }
+        if (showSeason && season != null) SeasonDialog(season) { showSeason = false }
         Column(
             Modifier.fillMaxSize().statusBarsPadding().navigationBarsPadding().padding(horizontal = 18.dp),
             horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.SpaceEvenly,
@@ -159,15 +230,25 @@ fun HomeScreen(nav: Nav, gvm: GameViewModel) {
                         Text(stringResource(R.string.streak_n, streak.toInt()), style = MaterialTheme.typography.labelLarge, maxLines = 1, overflow = TextOverflow.Ellipsis)
                         if (season != null) {
                             Spacer(Modifier.weight(1f))
-                            Icon(Icons.Filled.AutoAwesome, null, tint = MaterialTheme.colorScheme.tertiary)
-                            // con weight y elipsis el evento nunca se sale del borde derecho del card
-                            Text(
-                                stringResource(R.string.season_event, seasonName(season)),
-                                style = MaterialTheme.typography.labelLarge,
-                                modifier = Modifier.weight(1f, fill = false),
-                                maxLines = 1, overflow = TextOverflow.Ellipsis,
-                                textAlign = TextAlign.End,
-                            )
+                            // solo el nombre del evento, siempre entero y pegado a la derecha (sin pisar la racha);
+                            // toda la pastilla es tocable y abre la ventana con las caracteristicas del evento
+                            Row(
+                                Modifier.clip(RoundedCornerShape(10.dp))
+                                    .background(MaterialTheme.colorScheme.tertiary.copy(alpha = 0.18f))
+                                    .clickable { showSeason = true }
+                                    .padding(horizontal = 8.dp, vertical = 4.dp),
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.spacedBy(4.dp),
+                            ) {
+                                Icon(Icons.Filled.AutoAwesome, null, Modifier.size(16.dp), tint = MaterialTheme.colorScheme.tertiary)
+                                Text(
+                                    seasonName(season),
+                                    style = MaterialTheme.typography.labelLarge,
+                                    color = MaterialTheme.colorScheme.tertiary,
+                                    fontWeight = FontWeight.Bold,
+                                    maxLines = 1, softWrap = false,
+                                )
+                            }
                         }
                     }
                 }
