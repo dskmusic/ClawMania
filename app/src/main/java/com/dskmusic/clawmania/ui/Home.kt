@@ -6,6 +6,8 @@ import androidx.compose.animation.core.spring
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -15,6 +17,7 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
@@ -134,14 +137,14 @@ fun SeasonDialog(season: Season, onDismiss: () -> Unit) {
                         Text(stringResource(R.string.season_dialog_noprizes), style = MaterialTheme.typography.bodySmall, color = ink.copy(alpha = 0.6f), textAlign = TextAlign.Center)
                     } else {
                         Text(stringResource(R.string.season_dialog_prizes, prizes.size), style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.Bold, color = ink)
-                        // miniaturas centradas, en filas de como mucho 4, con el nombre debajo
-                        Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                            for (chunk in prizes.chunked(4)) {
+                        // miniaturas grandes y centradas, en filas de como mucho 3, con el nombre debajo
+                        Column(Modifier.fillMaxWidth().heightIn(max = 380.dp).verticalScroll(rememberScrollState()), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                            for (chunk in prizes.chunked(3)) {
                                 Row(horizontalArrangement = Arrangement.Center, verticalAlignment = Alignment.Top) {
                                     for (p in chunk) {
-                                        Column(Modifier.width(66.dp).padding(horizontal = 2.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-                                            PrizeThumb(p, 44.dp, animated = true)
-                                            Text(p.name, style = MaterialTheme.typography.labelSmall, color = ink, maxLines = 1, overflow = TextOverflow.Ellipsis, textAlign = TextAlign.Center)
+                                        Column(Modifier.width(88.dp).padding(horizontal = 2.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                                            PrizeThumb(p, 74.dp, animated = true)
+                                            Text(p.name, style = MaterialTheme.typography.labelMedium, color = ink, maxLines = 2, overflow = TextOverflow.Ellipsis, textAlign = TextAlign.Center)
                                         }
                                     }
                                 }
