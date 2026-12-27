@@ -93,13 +93,27 @@ fun MachineSelectScreen(nav: Nav, gvm: GameViewModel) {
     val clawOwned = { t: Int -> t == 3 || (stats["claw_have_$t"] ?: 0L) != 0L }
     if (stats.isNotEmpty() && !clawOwned(claw)) claw = 3
 
+    // al entrar, la maquina seleccionada se centra en la lista con autoscroll (la primera y la ultima no pueden centrarse: quedan en su borde)
+    val listState = androidx.compose.foundation.lazy.rememberLazyListState()
+    androidx.compose.runtime.LaunchedEffect(all.size) {
+        val idx = all.indexOfFirst { it.id == selId }
+        if (idx <= 0 || idx >= all.lastIndex) return@LaunchedEffect
+        fun off(): Int? {
+            val li = listState.layoutInfo
+            val h = (li.visibleItemsInfo.firstOrNull { it.index == idx } ?: li.visibleItemsInfo.firstOrNull())?.size ?: return null
+            return -((li.viewportEndOffset - li.viewportStartOffset - h) / 2)
+        }
+        listState.animateScrollToItem(idx, off() ?: 0)
+        off()?.let { listState.scrollToItem(idx, it) }   // ajuste fino con el tamano real de la tarjeta
+    }
+
     ScreenScaffold(stringResource(R.string.select_title), onBack = { nav.pop() }, actions = { CoinBadge(coins) }) {
         Column(Modifier.fillMaxSize()) {
             Column(Modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 SegRow(Mode.entries.map { modeLabel(it) }, mode, { mode = it })
                 Text(modeDesc(Mode.entries[mode]), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
-            LazyColumn(Modifier.weight(1f), contentPadding = androidx.compose.foundation.layout.PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            LazyColumn(Modifier.weight(1f), state = listState, contentPadding = androidx.compose.foundation.layout.PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 items(all, key = { it.id }) { m ->
                     MachineCard(m, selected = m.id == selId, locked = !repo.machineUnlocked(m, stats), level = level, coins = coins,
                         onClick = { selId = m.id },

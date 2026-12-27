@@ -159,7 +159,7 @@ class GameViewModel : ViewModel(), EngineListener {
         return if (failStreak >= m.comp) (0.1f * (failStreak - m.comp + 1)).coerceAtMost(0.4f) else 0f
     }
 
-    private fun refreshPowers() {
+    fun refreshPowers() {
         viewModelScope.launch {
             val map = withContext(Dispatchers.IO) { listOf("time", "super", "magnet", "shake").associateWith { repo.powerCount(it).toInt() } }
             powers = map

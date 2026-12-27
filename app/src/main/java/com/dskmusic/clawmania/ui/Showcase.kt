@@ -126,6 +126,8 @@ fun ShowcaseScreen(nav: Nav) {
     val bySlot = remember(slots) { slots.associate { it.slot to it.prizeId } }
     val title = stringResource(R.string.showcase)
 
+    var imgPrev by remember { mutableStateOf<PrizePreview?>(null) }
+    imgPrev?.let { PrizePreviewDialog(it) { imgPrev = null } }
     if (clearDlg) ConfirmDialog(stringResource(R.string.showcase_clear), stringResource(R.string.showcase_clear_ask), stringResource(R.string.remove), { clearDlg = false; scope.launch { ClawManiaApp.db.showcase().clear() } }, { clearDlg = false })
 
     ScreenScaffold(title, onBack = { nav.pop() }, actions = {
@@ -136,7 +138,7 @@ fun ShowcaseScreen(nav: Nav) {
             val bmp = ShareImage.renderBitmap(1080, 1500) { drawShowcase(prizes, bg, shelf) }
             ShareImage.text(bmp, ctx.getString(R.string.showcase_share_title), 540f, 90f, 64f, android.graphics.Color.WHITE)
             ShareImage.footer(ctx, bmp, 1395f)
-            ShareImage.shareBitmap(ctx, bmp, "showcase")
+            imgPrev = PrizePreview(bmp, true, "showcase")
         }) { Icon(Icons.Filled.Share, stringResource(R.string.share)) }
     }) {
         Box(

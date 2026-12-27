@@ -10,6 +10,11 @@ import android.graphics.Typeface
 import android.os.Build
 import android.os.Environment
 import android.provider.MediaStore
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.unit.dp
+import kotlinx.coroutines.launch
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Canvas
 import androidx.compose.ui.graphics.asImageBitmap
@@ -46,6 +51,41 @@ fun renderMachineShot(eng: Engine, cam: Cam, opts: SceneOpts, viewW: Int, viewH:
     p.typeface = Typeface.DEFAULT; p.textSize = 30f; p.color = 0xFF9E9E9E.toInt()
     c.drawText("by DSK", w / 2f, h + 95f, p)
     return bmp
+}
+
+/** Vista previa de una imagen con "Continuar" (hace la accion) y "Cancelar". */
+@androidx.compose.runtime.Composable
+fun ImagePreviewDialog(bmp: Bitmap, onConfirm: () -> Unit, onCancel: () -> Unit) {
+    androidx.compose.material3.AlertDialog(
+        onDismissRequest = onCancel,
+        text = {
+            androidx.compose.foundation.Image(
+                bmp.asImageBitmap(), null,
+                androidx.compose.ui.Modifier.fillMaxWidth().heightIn(max = 420.dp).clip(androidx.compose.foundation.shape.RoundedCornerShape(12.dp)),
+                contentScale = androidx.compose.ui.layout.ContentScale.Fit,
+            )
+        },
+        confirmButton = { androidx.compose.material3.TextButton(onConfirm) { androidx.compose.material3.Text(androidx.compose.ui.res.stringResource(com.dskmusic.clawmania.R.string.continue_btn)) } },
+        dismissButton = { androidx.compose.material3.TextButton(onCancel) { androidx.compose.material3.Text(androidx.compose.ui.res.stringResource(com.dskmusic.clawmania.R.string.cancel)) } },
+    )
+}
+
+/** Imagen de premio pendiente de confirmar: (bitmap, compartir?, nombre de archivo). */
+typealias PrizePreview = Triple<Bitmap, Boolean, String>
+
+/** Dialogo de vista previa de un premio; al continuar comparte o guarda en Descargas. */
+@androidx.compose.runtime.Composable
+fun PrizePreviewDialog(prev: PrizePreview, onClose: () -> Unit) {
+    val ctx = androidx.compose.ui.platform.LocalContext.current
+    val (bmp, share, name) = prev
+    ImagePreviewDialog(bmp, onCancel = onClose, onConfirm = {
+        onClose()
+        if (share) com.dskmusic.clawmania.art.ShareImage.shareBitmap(ctx, bmp, name.replace(Regex("[^A-Za-z0-9_-]"), "").ifBlank { "image" })
+        else kotlinx.coroutines.MainScope().launch {   // no el scope del dialogo: se cancelaria al cerrarlo
+            val ok = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) { com.dskmusic.clawmania.art.ShareImage.saveToDownloads(ctx, bmp, name) }
+            Toaster.show(ctx.getString(if (ok) com.dskmusic.clawmania.R.string.image_saved else com.dskmusic.clawmania.R.string.image_error))
+        }
+    })
 }
 
 /** Guarda el PNG en la carpeta Descargas. Devuelve false si no se pudo (p. ej. sin permiso en Android 8-9). */

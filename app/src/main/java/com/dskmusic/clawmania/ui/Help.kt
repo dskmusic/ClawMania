@@ -20,6 +20,7 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import kotlinx.coroutines.launch
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -81,6 +82,21 @@ fun AboutScreen(nav: Nav) {
             PanelCard(Modifier.fillMaxWidth().clickable { privacy = !privacy }.animateContentSize()) {
                 Text(stringResource(R.string.privacy), style = MaterialTheme.typography.titleSmall)
                 if (privacy) Text(stringResource(R.string.privacy_text), style = MaterialTheme.typography.bodySmall)
+            }
+            // extra poco visible: genera hojas A4 con todos los premios (miniatura + nombre) en Descargas
+            val scope = androidx.compose.runtime.rememberCoroutineScope()
+            var busy by remember { mutableStateOf(false) }
+            PanelCard(Modifier.fillMaxWidth().clickable(enabled = !busy) {
+                busy = true
+                scope.launch {
+                    Toaster.show(ctx.getString(R.string.sheets_working))
+                    val n = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) { runCatching { com.dskmusic.clawmania.art.ContactSheet.export(ctx) }.getOrDefault(-1) }
+                    Toaster.show(if (n > 0) ctx.getString(R.string.sheets_done, n) else ctx.getString(R.string.sheets_error))
+                    busy = false
+                }
+            }) {
+                Text(stringResource(R.string.sheets_title), style = MaterialTheme.typography.titleSmall)
+                Text(stringResource(R.string.sheets_desc), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
         }
     }

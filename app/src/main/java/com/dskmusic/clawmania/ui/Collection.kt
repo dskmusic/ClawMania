@@ -2,6 +2,8 @@ package com.dskmusic.clawmania.ui
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.gestures.awaitEachGesture
+import androidx.compose.foundation.gestures.awaitFirstDown
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.gestures.detectTransformGestures
 import androidx.compose.foundation.layout.Arrangement
@@ -61,7 +63,9 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.clipToBounds
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.input.pointer.PointerEventPass
 import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.input.pointer.util.VelocityTracker
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
@@ -77,9 +81,11 @@ import com.dskmusic.clawmania.content.Content
 import com.dskmusic.clawmania.content.Prize
 import com.dskmusic.clawmania.data.Econ
 import com.dskmusic.clawmania.data.OwnedPrize
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 import java.text.DateFormat
 import java.util.Date
+import kotlin.math.abs
 
 @Composable
 fun collectionName(id: String): String =
@@ -92,12 +98,17 @@ private object ColFilters {
     var sort by mutableIntStateOf(0)
     var onlyOwned by mutableStateOf(false)
     var onlyFav by mutableStateOf(false)
+    val grid = androidx.compose.foundation.lazy.grid.LazyGridState()
+    var owned: List<OwnedPrize> = emptyList()   // ultimo valor conocido: al volver, la lista sale ya ordenada y filtrada
+    var ids: List<String> = emptyList()         // fichas entre las que se puede deslizar
+    var focus: String? = null                   // premio que se esta viendo: el catalogo vuelve a el
 }
 
 @Composable
 fun CollectionScreen(nav: Nav) {
     val repo = ClawManiaApp.repo
-    val owned by ClawManiaApp.db.owned().observeAll().collectAsState(emptyList())
+    val owned by ClawManiaApp.db.owned().observeAll().collectAsState(ColFilters.owned)
+    androidx.compose.runtime.SideEffect { if (owned.isNotEmpty()) ColFilters.owned = owned }
     val customs by ClawManiaApp.db.customPrizes().observeAll().collectAsState(emptyList())
     val ownedMap = remember(owned) { owned.associateBy { it.prizeId } }
     val scope = rememberCoroutineScope()
@@ -130,6 +141,20 @@ fun CollectionScreen(nav: Nav) {
             3 -> l.sortedByDescending { ownedMap[it.id]?.lastAt ?: 0L }
             else -> l
         }.toList()
+    }
+    // al volver de una ficha: si el ultimo premio visto no esta a la vista, se lleva la rejilla hasta el
+    androidx.compose.runtime.LaunchedEffect(Unit) {
+        val i = list.indexOfFirst { it.id == ColFilters.focus }
+        ColFilters.focus = null
+        if (i < 0) return@LaunchedEffect
+        val info = androidx.compose.runtime.snapshotFlow { ColFilters.grid.layoutInfo }.first { it.visibleItemsInfo.isNotEmpty() }
+        val fits = info.visibleItemsInfo.any { it.index == i && it.offset.y >= 0 && it.offset.y + it.size.height <= info.viewportEndOffset }
+        if (!fits) ColFilters.grid.scrollToItem(i, -info.viewportSize.height / 3)
+    }
+    fun open(p: Prize) {
+        ColFilters.ids = list.filter { it.id == p.id || it.id in ownedMap }.map { it.id }
+        ColFilters.focus = p.id
+        nav.push(Screen.Detail(p.id))
     }
     val sortLabels = listOf(R.string.sort_default, R.string.sort_name, R.string.sort_rarity, R.string.sort_recent)
 
@@ -173,8 +198,8 @@ fun CollectionScreen(nav: Nav) {
                         Text(stringResource(R.string.coll_empty), textAlign = TextAlign.Center, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
                 }
-            } else LazyVerticalGrid(GridCells.Adaptive(104.dp), Modifier.weight(1f), contentPadding = androidx.compose.foundation.layout.PaddingValues(12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                items(list, key = { it.id }) { p -> PrizeCell(p, ownedMap[p.id]) { nav.push(Screen.Detail(p.id)) } }
+            } else LazyVerticalGrid(GridCells.Adaptive(104.dp), Modifier.weight(1f), ColFilters.grid, contentPadding = androidx.compose.foundation.layout.PaddingValues(12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                items(list, key = { it.id }) { p -> PrizeCell(p, ownedMap[p.id]) { open(p) } }
             }
         }
     }
@@ -237,13 +262,51 @@ private fun FusionDialog(onDismiss: () -> Unit, onFused: (Prize) -> Unit) {
 
 // ============================================================================ ficha del premio
 @Composable
-fun PrizeDetailScreen(nav: Nav, id: String) {
+fun PrizeDetailScreen(nav: Nav, startId: String) {
+    val scope = rememberCoroutineScope()
+    val ctx = LocalContext.current
+    val owned by ClawManiaApp.db.owned().observeAll().collectAsState(ColFilters.owned)
+    // desde el catalogo se desliza por todo lo conseguido del filtro activo; desde el resultado de una partida, solo esa ficha
+    val fromCatalog = remember { Screen.Collection in nav.stack }
+    val ids = remember { (if (fromCatalog) ColFilters.ids else listOf(startId)).filter { Content.prize(it) != null } }
+    if (ids.isEmpty()) { ScreenScaffold("", { nav.pop() }) {}; return }
+    val pager = androidx.compose.foundation.pager.rememberPagerState(ids.indexOf(if (fromCatalog) ColFilters.focus else startId).coerceAtLeast(0)) { ids.size }
+    val id = ids[pager.currentPage]
+    androidx.compose.runtime.LaunchedEffect(id) { if (fromCatalog) ColFilters.focus = id }
+    val p = Content.prize(id)
+    val o = owned.firstOrNull { it.prizeId == id }
+    var favDlg by remember { mutableStateOf(false) }
+    var imgPrev by remember { mutableStateOf<PrizePreview?>(null) }
+    if (p == null) { ScreenScaffold("", { nav.pop() }) {}; return }
+    val has = o != null
+    imgPrev?.let { PrizePreviewDialog(it) { imgPrev = null } }
+    fun preview(share: Boolean) { imgPrev = PrizePreview(ShareImage.prizeBitmap(ctx, p, (o?.shiny ?: 0) > 0), share, p.name) }
+    ScreenScaffold(if (has) p.name else stringResource(R.string.unknown_prize), onBack = { nav.pop() }, actions = {
+        if (has) {
+            IconButton({ if (o?.favorite == true) favDlg = true else scope.launch { ClawManiaApp.db.owned().setFavorite(id, true) } }) {
+                Icon(if (o?.favorite == true) Icons.Filled.Favorite else Icons.Filled.FavoriteBorder, stringResource(R.string.favorite), tint = if (o?.favorite == true) Color(0xFFFF4081) else MaterialTheme.colorScheme.onSurface)
+            }
+            IconButton({ preview(true) }) { Icon(Icons.Filled.Share, stringResource(R.string.share)) }
+        }
+    }) {
+        androidx.compose.foundation.pager.HorizontalPager(pager, Modifier.fillMaxSize(), key = { ids[it] }) { page ->
+            PrizePage(nav, ids[page], owned.firstOrNull { it.prizeId == ids[page] }, ::preview) { dir ->
+                scope.launch { pager.animateScrollToPage((page + dir).coerceIn(0, ids.lastIndex)) }
+            }
+        }
+    }
+    if (favDlg) ConfirmDialog(stringResource(R.string.unfav_title), stringResource(R.string.unfav_body), stringResource(R.string.remove), { favDlg = false; scope.launch { ClawManiaApp.db.owned().setFavorite(id, false) } }, { favDlg = false })
+}
+
+/** Contenido de una ficha. [onSwipe] recibe +1 / -1 al deslizar rapido sobre el visor (el resto de la ficha lo gestiona el pager). */
+@Composable
+private fun PrizePage(nav: Nav, id: String, o: OwnedPrize?, preview: (Boolean) -> Unit, onSwipe: (Int) -> Unit) {
     val repo = ClawManiaApp.repo
     val scope = rememberCoroutineScope()
     val ctx = LocalContext.current
-    val p = Content.prize(id)
-    val owned by ClawManiaApp.db.owned().observeAll().collectAsState(emptyList())
-    val o = owned.firstOrNull { it.prizeId == id }
+    val p = Content.prize(id) ?: return
+    val has = o != null
+    val swipe by androidx.compose.runtime.rememberUpdatedState(onSwipe)
     // giro limitado (no se puede ver por detras): vuelve solo al centro al soltar
     var yawT by remember { mutableFloatStateOf(0f) }
     var tiltT by remember { mutableFloatStateOf(0f) }
@@ -264,23 +327,28 @@ fun PrizeDetailScreen(nav: Nav, id: String) {
     val fade = 1f - rt
     val extraYaw = if (reactKind == 3) 0.7f * kotlin.math.sin(rt * 6.2832f) * fade else 0f
     val yaw = yawBase + extraYaw
-    var favDlg by remember { mutableStateOf(false) }
     var sellQty by remember { mutableIntStateOf(1) }
-    if (p == null) { ScreenScaffold("", { nav.pop() }) {}; return }
-    val has = o != null
-
-    ScreenScaffold(if (has) p.name else stringResource(R.string.unknown_prize), onBack = { nav.pop() }, actions = {
-        if (has) {
-            IconButton({ if (o?.favorite == true) favDlg = true else scope.launch { ClawManiaApp.db.owned().setFavorite(id, true) } }) {
-                Icon(if (o?.favorite == true) Icons.Filled.Favorite else Icons.Filled.FavoriteBorder, stringResource(R.string.favorite), tint = if (o?.favorite == true) Color(0xFFFF4081) else MaterialTheme.colorScheme.onSurface)
-            }
-            IconButton({ ShareImage.sharePrize(ctx, p, (o?.shiny ?: 0) > 0) }) { Icon(Icons.Filled.Share, stringResource(R.string.share)) }
-        }
-    }) {
         Column(Modifier.fillMaxSize().hintedScroll().padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp), horizontalAlignment = Alignment.CenterHorizontally) {
             // visor: arrastrar para girar, pellizcar para zoom
             Box(
                 Modifier.fillMaxWidth().height(260.dp).clip(RoundedCornerShape(32.dp)).background(Brush.radialGradient(listOf(rarityColor(p.rarity).copy(alpha = 0.38f), MaterialTheme.colorScheme.surfaceContainerHigh), radius = 700f)).border(3.dp, rarityColor(p.rarity).copy(alpha = 0.6f), RoundedCornerShape(32.dp)).clipToBounds()
+                    .pointerInput(Unit) {
+                        // solo observa (no consume): arrastrar despacio gira el muneco, un deslizamiento rapido cambia de ficha
+                        awaitEachGesture {
+                            val d = awaitFirstDown(false, PointerEventPass.Initial)
+                            val vt = VelocityTracker().apply { addPosition(d.uptimeMillis, d.position) }
+                            var end = d.position; var single = true
+                            while (true) {
+                                val ev = awaitPointerEvent(PointerEventPass.Initial)
+                                if (ev.changes.size > 1) single = false
+                                val c = ev.changes.firstOrNull { it.id == d.id } ?: break
+                                vt.addPosition(c.uptimeMillis, c.position); end = c.position
+                                if (!c.pressed) break
+                            }
+                            val m = end - d.position; val vx = vt.calculateVelocity().x
+                            if (single && abs(m.x) > 40.dp.toPx() && abs(m.x) > 1.5f * abs(m.y) && abs(vx) > 400.dp.toPx() && vx * m.x > 0f) swipe(if (m.x < 0f) 1 else -1)
+                        }
+                    }
                     .pointerInput(has) {
                         detectTransformGestures { _, pan, z, _ ->
                             yawT = (yawT + pan.x * 0.006f).coerceIn(-0.9f, 0.9f)
@@ -315,18 +383,13 @@ fun PrizeDetailScreen(nav: Nav, id: String) {
                 ) {
                     PrizeThumb(p, 220.dp, Modifier.sharedKey("prize-${p.id}"), shiny = (o?.shiny ?: 0) > 0, locked = !has, animated = true, yaw = yaw, tilt = tilt)
                 }
-                Text(stringResource(R.string.viewer_hint), Modifier.align(Alignment.BottomCenter).padding(8.dp), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Text(stringResource(R.string.viewer_hint), Modifier.align(Alignment.BottomCenter).padding(8.dp), textAlign = TextAlign.Center, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
             if (has) Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                androidx.compose.material3.FilledTonalButton({
-                    scope.launch {
-                        val ok = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) { ShareImage.saveToDownloads(ctx, ShareImage.prizeBitmap(ctx, p, (o?.shiny ?: 0) > 0), p.name) }
-                        Toaster.show(ctx.getString(if (ok) R.string.image_saved else R.string.image_error))
-                    }
-                }, Modifier.weight(1f)) {
+                androidx.compose.material3.FilledTonalButton({ preview(false) }, Modifier.weight(1f)) {
                     Icon(Icons.Filled.SaveAlt, null); Text(stringResource(R.string.save_image), Modifier.padding(start = 6.dp), maxLines = 1)
                 }
-                Button({ ShareImage.sharePrize(ctx, p, (o?.shiny ?: 0) > 0) }, Modifier.weight(1f)) {
+                Button({ preview(true) }, Modifier.weight(1f)) {
                     Icon(Icons.Filled.Share, null); Text(stringResource(R.string.share), Modifier.padding(start = 6.dp), maxLines = 1)
                 }
             }
@@ -369,8 +432,6 @@ fun PrizeDetailScreen(nav: Nav, id: String) {
                 }
             }
         }
-    }
-    if (favDlg) ConfirmDialog(stringResource(R.string.unfav_title), stringResource(R.string.unfav_body), stringResource(R.string.remove), { favDlg = false; scope.launch { ClawManiaApp.db.owned().setFavorite(id, false) } }, { favDlg = false })
 }
 
 private fun Modifier.androidxScale(z: Float): Modifier = this.graphicsLayer { scaleX = z; scaleY = z }

@@ -29,6 +29,7 @@ data class PrizeDef(
     val f: List<String> = emptyList(), val size: Float = 1f, val w: Float = 1f, val px: String = "",
     val name_es: String, val name_en: String, val desc_es: String = "", val desc_en: String = "",
     val season: String = "",
+    val base: String = "",   // forma simple original: solo cuenta para la dificultad de agarre
 )
 
 @Serializable
@@ -63,6 +64,7 @@ data class Prize(
     val nameEs: String, val nameEn: String, val descEs: String, val descEn: String,
     val season: String = "", val custom: Boolean = false,
     val photo: String = "", val frame: Int = 0, val message: String = "",
+    val gripShape: String = shape,
 ) {
     val name get() = if (Lang.es) nameEs.ifBlank { nameEn } else nameEn.ifBlank { nameEs }
     val desc get() = if (Lang.es) descEs.ifBlank { descEn } else descEn.ifBlank { descEs }
@@ -70,7 +72,7 @@ data class Prize(
 
 fun PrizeDef.toPrize() = Prize(
     id, c, r, shape, col.map(::parseColor).let { if (it.size >= 3) it else it + List(3 - it.size) { Color.Gray } }, f.toSet(),
-    size, w, px, name_es, name_en, desc_es, desc_en, season,
+    size, w, px, name_es, name_en, desc_es, desc_en, season, gripShape = base.ifEmpty { shape },
 )
 
 enum class Season(val id: String, val from: Pair<Int, Int>, val to: Pair<Int, Int>) {

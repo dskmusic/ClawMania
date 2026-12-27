@@ -390,7 +390,7 @@ class Engine(
         val base = claw.strength * machine.grip / (0.55f + 0.35f * massF)
         val center = 1f - (dHoriz / (claw.reach * 0.95f)).coerceIn(0f, 1f)
         val sizeF = 1f - max(0f, b.r / claw.reach - 0.62f) * 1.3f
-        var p = base * (0.3f + 0.7f * center) * shapeFactor(b.prize.shape) * sizeF * 0.88f
+        var p = base * (0.3f + 0.7f * center) * shapeFactor(b.prize.gripShape) * sizeF * 0.88f
         if (superNext || superOn) p *= 1.55f
         if (Cheat.grabAll) return 1f
         return p.coerceIn(0.02f, 0.92f)

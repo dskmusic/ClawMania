@@ -176,7 +176,12 @@ private fun DrawScope.rarityMark(r: Int, rad: Float) {
 
 // ====================================================================== caracteristicas traseras
 private fun DrawScope.backFeatures(shape: String, c: Ctx) {
+    if (shape in SHAPE_DATA) return   // esas formas dibujan todo en body()/frontOwn()
     val f = c.f
+    // aro de planeta: la mitad de atras queda detras del cuerpo (la de delante se dibuja tras la cara)
+    if ("ring" in f && shape == "ball") withTransform({ rotate(-18f, Offset.Zero) }) {
+        drawArc(c.c2.dk(0.2f), 180f, 180f, false, Offset(-1.35f, -0.18f), Size(2.7f, 0.6f), style = Stroke(0.12f))
+    }
     if ("ears_round" in f) for (s in listOf(-1f, 1f)) {
         drawCircle(shade(c.c0, Offset(s * 0.62f, -0.62f), 0.3f), 0.3f, Offset(s * 0.62f, -0.62f))
         drawCircle(c.c1, 0.16f, Offset(s * 0.62f, -0.62f))
@@ -248,6 +253,7 @@ private fun DrawScope.backFeatures(shape: String, c: Ctx) {
 
 // ====================================================================== cuerpos
 private fun DrawScope.body(p: Prize, c: Ctx) {
+    SHAPE_DATA[p.shape]?.let { drawLayers(it.value.body, c); return }   // formas dibujadas por datos (ShapeData.kt)
     val c0 = c.c0; val c1 = c.c1; val c2 = c.c2
     when (p.shape) {
         "ball" -> drawCircle(shade(c0, Offset.Zero, 0.92f), 0.92f, Offset.Zero)
@@ -355,8 +361,8 @@ private fun DrawScope.body(p: Prize, c: Ctx) {
         }
         "pixel" -> {
             val rows = p.px.split("/")
-            val cell = 0.22f
-            val pal = mapOf('1' to c0, '2' to c1, '3' to c2)
+            val cell = 1.76f / rows.size   // 8x8 (paquetes antiguos) o 12x12
+            val pal = mapOf('1' to c0, '2' to c1, '3' to c2, 'd' to c0.dk(0.28f), 'l' to c0.lt(0.45f), 'w' to Color.White, 'k' to Color(0xFF263238))
             for ((ry, row) in rows.withIndex()) for ((rx, ch) in row.withIndex()) {
                 val col = pal[ch] ?: continue
                 drawRect(col, Offset(-0.88f + rx * cell, -0.88f + ry * cell), Size(cell + 0.004f, cell + 0.004f))
@@ -484,6 +490,7 @@ private fun DrawScope.frontFeatures(p: Prize, c: Ctx, yaw: Float, tilt: Float) {
         }
         return
     }
+    SHAPE_DATA[p.shape]?.let { frontOwn(p, c, it.value, yaw, tilt); return }
     if ("spots" in f) for ((i, o) in listOf(Offset(-0.45f, -0.4f), Offset(0.4f, -0.5f), Offset(0.55f, 0.35f), Offset(-0.5f, 0.45f), Offset(0f, 0.75f)).withIndex()) {
         drawCircle(c2.copy(alpha = 0.75f), 0.12f + 0.03f * (i % 2), o)
     }
@@ -523,9 +530,6 @@ private fun DrawScope.frontFeatures(p: Prize, c: Ctx, yaw: Float, tilt: Float) {
     if ("headphones" in f) {
         drawArc(Color(0xFF263238), 180f, 180f, false, Offset(-0.95f, -1.05f), Size(1.9f, 1.8f), style = Stroke(0.14f))
         for (s in listOf(-1f, 1f)) drawRoundRect(c2, Offset(s * 0.95f - 0.15f, -0.15f), Size(0.3f, 0.5f), CornerRadius(0.1f))
-    }
-    if ("ring" in f && p.shape == "ball") {
-        withTransform({ rotate(-18f, Offset.Zero) }) { drawOval(c2.lt(0.15f), Offset(-1.5f, -0.35f), Size(3f, 0.7f), style = Stroke(0.12f)) }
     }
     if ("panels" in f) for (s in listOf(-1f, 1f)) { drawRect(c1, Offset(s * 1.1f - 0.25f, -0.3f), Size(0.5f, 0.6f)); drawRect(c0.dk(0.4f), Offset(s * 1.1f - 0.25f, -0.3f), Size(0.5f, 0.6f), style = Stroke(0.03f)) }
     if ("lights" in f) for (i in -2..2) drawCircle(Color(0xFFFFEB3B).copy(alpha = 0.6f + 0.4f * sin(c.t * 6f + i)), 0.07f, Offset(i * 0.28f, 0.3f))
@@ -584,8 +588,8 @@ private fun DrawScope.frontFeatures(p: Prize, c: Ctx, yaw: Float, tilt: Float) {
     val hasFace = listOf("eyes", "eyes_big", "eyes_patch", "visor", "screen").any { it in f }
     val ff = if (hasFace) f else f + setOf("eyes", "smile", "cheeks")
     val (fx, fy, fs) = faceAnchor(p.shape, f)
-    val ox = sin(yaw) * 0.35f * fs
-    val oy = sin(tilt) * 0.2f
+    val ox = sin(yaw) * 0.12f * fs
+    val oy = sin(tilt) * 0.1f * fs
     withTransform({ translate(fx + ox, fy + oy); scale(fs, fs, Offset.Zero) }) {
         if ("snout" in ff) {
             drawOval(c1.lt(0.1f), Offset(-0.3f, 0.08f), Size(0.6f, 0.42f)); drawOval(Color(0xFF3E2723), Offset(-0.1f, 0.12f), Size(0.2f, 0.12f))
@@ -627,6 +631,9 @@ private fun DrawScope.frontFeatures(p: Prize, c: Ctx, yaw: Float, tilt: Float) {
         if ("smile" in ff) drawArc(Color(0xFF263238), 20f, 140f, false, Offset(-0.15f, 0.05f), Size(0.3f, 0.22f), style = Stroke(0.045f, cap = StrokeCap.Round))
         if ("beak" in ff) drawPath(Path().apply { moveTo(-0.12f, 0.08f); lineTo(0.12f, 0.08f); lineTo(0f, 0.28f); close() }, Color(0xFFFF9800))
         if ("glasses" in ff) for (s in listOf(-1f, 1f)) drawCircle(Color(0xFF263238), 0.2f, Offset(s * 0.3f, -0.08f), style = Stroke(0.04f))
+    }
+    if ("ring" in f && p.shape == "ball") withTransform({ rotate(-18f, Offset.Zero) }) {
+        drawArc(c.c2.lt(0.15f), 0f, 180f, false, Offset(-1.35f, -0.18f), Size(2.7f, 0.6f), style = Stroke(0.12f))
     }
     if ("bow" in f) {
         val o = Offset(0.55f, -0.62f)
@@ -725,4 +732,87 @@ private fun DrawScope.drawCustomShape(p: Prize, rad: Float, img: ImageBitmap?, b
     }
     if (sw > 0f) drawPath(inner, frameColor, style = Stroke(sw, join = StrokeJoin.Round))
     drawOval(Color.White.copy(alpha = 0.25f), Offset(-k * 0.5f, -k * 0.62f), Size(k * 0.5f, k * 0.14f))
+}
+
+
+// ====================================================================== formas por datos (ShapeData.kt, generado desde tools/prize_shapes)
+internal val NONE = emptyArray<String>()
+internal val NOV = FloatArray(0)
+
+/** Una capa de dibujo: op p=relleno de trazado, P=contorno, c=circulo, l=linea. role 0..2 = paleta del premio, 3 = color fijo [hex]. */
+internal class L(
+    val op: Char, val role: Int, val hex: Long, val mod: Float, val d: Path?, val v: FloatArray,
+    val need: Array<String>, val none: Array<String>, val one: Array<String>, val sh: Boolean, val sw: Float, val a: Float,
+) {
+    val bounds by lazy(LazyThreadSafetyMode.NONE) { d?.getBounds() }
+    // el degradado depende solo del color ya resuelto: se guarda para no crearlo en cada fotograma
+    private val brushes = java.util.concurrent.ConcurrentHashMap<Color, Brush>()
+    fun brush(col: Color, c: Offset, r: Float): Brush = brushes.getOrPut(col) { shade(col, c, r) }
+}
+internal class ShapeDef(val body: List<L>, val top: List<L>, val fx: Float, val fy: Float, val fs: Float, val eyes: Int)
+
+/** Trazado a partir de comandos M/L/C/Q/Z separados por espacios (formato que genera tools/prize_shapes). */
+internal fun svg(d: String): Path {
+    val p = Path(); val t = d.split(' '); var i = 0
+    while (i < t.size) {
+        when (t[i]) {
+            "M" -> { p.moveTo(t[i + 1].toFloat(), t[i + 2].toFloat()); i += 3 }
+            "L" -> { p.lineTo(t[i + 1].toFloat(), t[i + 2].toFloat()); i += 3 }
+            "C" -> { p.cubicTo(t[i + 1].toFloat(), t[i + 2].toFloat(), t[i + 3].toFloat(), t[i + 4].toFloat(), t[i + 5].toFloat(), t[i + 6].toFloat()); i += 7 }
+            "Q" -> { p.quadraticTo(t[i + 1].toFloat(), t[i + 2].toFloat(), t[i + 3].toFloat(), t[i + 4].toFloat()); i += 5 }
+            "Z" -> { p.close(); i += 1 }
+            else -> i++
+        }
+    }
+    return p
+}
+
+private fun DrawScope.drawLayers(ls: List<L>, c: Ctx) {
+    for (l in ls) {
+        if (l.need.isNotEmpty() && !l.need.all { it in c.f }) continue
+        if (l.none.isNotEmpty() && l.none.any { it in c.f }) continue
+        if (l.one.isNotEmpty() && l.one.none { it in c.f }) continue
+        var col = when (l.role) { 0 -> c.c0; 1 -> c.c1; 2 -> c.c2; else -> Color(l.hex) }
+        if (l.mod > 0f) col = col.lt(l.mod) else if (l.mod < 0f) col = col.dk(-l.mod)
+        if (l.a < 1f) col = col.copy(alpha = col.alpha * l.a)
+        when (l.op) {
+            'p' -> { val d = l.d ?: continue; val b = l.bounds; if (l.sh && b != null && l.a >= 1f) drawPath(d, l.brush(col, b.center, max(b.width, b.height) / 2f)) else drawPath(d, col) }
+            'P' -> drawPath(l.d ?: continue, col, style = Stroke(l.sw, cap = StrokeCap.Round, join = StrokeJoin.Round))
+            'c' -> { val o = Offset(l.v[0], l.v[1]); if (l.sh && l.a >= 1f) drawCircle(l.brush(col, o, l.v[2]), l.v[2], o) else drawCircle(col, l.v[2], o) }
+            'l' -> drawLine(col, Offset(l.v[0], l.v[1]), Offset(l.v[2], l.v[3]), l.sw, StrokeCap.Round)
+        }
+    }
+}
+
+/** Ojos (con parpadeo), capas superiores (corona, aureola...) y brillos para las formas por datos. */
+private fun DrawScope.frontOwn(p: Prize, c: Ctx, s: ShapeDef, yaw: Float, tilt: Float) {
+    val f = c.f
+    if (c.front && s.eyes > 0) {
+        // la nariz y la boca van dibujadas en el cuerpo: los ojos solo pueden insinuar el giro o la cara se descoloca
+        val ox = sin(yaw) * 0.05f * s.fs; val oy = sin(tilt) * 0.07f * s.fs
+        val slot = floor(c.t / 2.2f); val hr = (sin(slot * 12.9898f + p.id.hashCode() * 0.37f) * 43758.547f).let { it - floor(it) }
+        val ph = c.t - slot * 2.2f - (0.3f + hr * 1.6f)
+        val bk = if (hr < 0.7f && ph in 0f..0.14f) 0.12f else 1f
+        val ink = Color(0xFF263238)
+        withTransform({ translate(s.fx + ox, s.fy + oy); scale(s.fs, s.fs, Offset.Zero) }) {
+            withTransform({ scale(1f, bk, Offset(0f, -0.07f)) }) {
+                if (s.eyes == 2) {
+                    drawCircle(ink, 0.09f, Offset(-0.3f, -0.08f)); drawCircle(Color.White, 0.03f, Offset(-0.33f, -0.11f))
+                    drawCircle(ink, 0.09f, Offset(0.3f, -0.08f)); drawCircle(Color.White, 0.03f, Offset(0.27f, -0.11f))
+                } else {
+                    drawCircle(ink, 0.1f, Offset(0.1f, -0.08f)); drawCircle(Color.White, 0.035f, Offset(0.07f, -0.11f))
+                }
+            }
+        }
+    }
+    drawLayers(s.top, c)
+    if ("glow" in f && c.hq) drawCircle(Brush.radialGradient(listOf(Color.White.copy(alpha = 0.3f + 0.15f * sin(c.t * 3f)), Color.Transparent), Offset.Zero, 1.1f), 1.1f)
+    if ("burst" in f) for (i in 0 until 10) {
+        val a = i * 2f * PI.toFloat() / 10f + c.t
+        drawLine(Color.White.copy(alpha = 0.8f), Offset(cos(a) * 0.5f, sin(a) * 0.5f), Offset(cos(a) * 0.85f, sin(a) * 0.85f), 0.06f, StrokeCap.Round)
+    }
+    if ("stars" in f) for (i in 0 until 4) {
+        val a = i * 1.6f + 0.4f
+        drawCircle(Color.White.copy(alpha = 0.5f + 0.4f * sin(c.t * 2f + i)), 0.05f, Offset(cos(a) * 0.55f, sin(a) * 0.45f - 0.1f))
+    }
 }

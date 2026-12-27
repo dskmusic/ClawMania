@@ -197,7 +197,7 @@
     <string name="fusion_done">Fusion complete!</string>
     <string name="fusion_fail">Could not fuse</string>
     <string name="favorite">Favorite</string>
-    <string name="viewer_hint">Tap to hear it. Drag to turn it a little.</string>
+    <string name="viewer_hint">Tap to hear it. Drag slowly to turn it, or swipe to see another.</string>
     <string name="detail_first">Won on %1$s</string>
     <string name="detail_count">You own %1$d (%2$d shiny)</string>
     <string name="detail_value">Sell value: %1$d coins</string>
@@ -461,4 +461,9 @@
     <string name="bg_music_notif">Background music on</string>
     <string name="next_song">Next song</string>
     <string name="saving_image">One moment...</string>
+    <string name="sheets_title">A4 prize sheets</string>
+    <string name="sheets_desc">Creates A4 sheets with every prize (thumbnail and name) in Downloads/ClawMania_hojas.</string>
+    <string name="sheets_working">Creating sheets...</string>
+    <string name="sheets_done">%1$d sheets in Downloads/ClawMania_hojas</string>
+    <string name="sheets_error">Could not create the sheets</string>
 </resources>

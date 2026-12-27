@@ -133,8 +133,8 @@
     <string name="hud_wins">Premios: %1$d</string>
     <string name="grip_label">Agarre</string>
     <string name="grip_compassion">Bonus de compasión +%1$d%%</string>
-    <string name="power_time">Tiempo extra</string>
-    <string name="power_super">Súper agarre</string>
+    <string name="power_time">Tiempo</string>
+    <string name="power_super">Súper garra</string>
     <string name="power_magnet">Imán</string>
     <string name="power_shake">Sacudida</string>
     <string name="power_time_d">Añade 10 segundos al intento actual.</string>
@@ -207,7 +207,7 @@
     <string name="fusion_done">¡Fusión completada!</string>
     <string name="fusion_fail">No se ha podido fusionar</string>
     <string name="favorite">Favorito</string>
-    <string name="viewer_hint">Toca para que te salude. Arrastra para girar un poco.</string>
+    <string name="viewer_hint">Toca para que te salude. Arrastra despacio para girarlo o desliza para pasar a otro.</string>
     <string name="detail_first">Conseguido el %1$s</string>
     <string name="detail_count">Tienes %1$d (%2$d brillantes)</string>
     <string name="detail_value">Valor de venta: %1$d monedas</string>
@@ -478,4 +478,9 @@
     <string name="bg_music_notif">Música de fondo activada</string>
     <string name="next_song">Siguiente canción</string>
     <string name="saving_image">Un momento...</string>
+    <string name="sheets_title">Hojas A4 de premios</string>
+    <string name="sheets_desc">Genera hojas A4 con todos los premios (miniatura y nombre) en Descargas/ClawMania_hojas.</string>
+    <string name="sheets_working">Generando hojas...</string>
+    <string name="sheets_done">%1$d hojas en Descargas/ClawMania_hojas</string>
+    <string name="sheets_error">No se pudieron generar las hojas</string>
 </resources>

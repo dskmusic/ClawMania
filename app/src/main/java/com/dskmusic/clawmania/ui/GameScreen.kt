@@ -36,6 +36,8 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
@@ -49,6 +51,7 @@ import androidx.compose.material.icons.filled.ArrowDropDown
 import androidx.compose.material.icons.filled.CameraAlt
 import androidx.compose.material.icons.filled.CenterFocusStrong
 import androidx.compose.material.icons.filled.Share
+import androidx.compose.material.icons.filled.ShoppingCart
 import androidx.compose.material.icons.filled.Shuffle
 import androidx.compose.material.icons.filled.Pause
 import androidx.compose.material.icons.filled.Timer
@@ -155,12 +158,16 @@ fun GameScreen(nav: Nav, vm: GameViewModel) {
     // guardar la vista actual de la maquina (fondo negro + atribucion) en Descargas
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
+    var preview by remember { mutableStateOf<Pair<android.graphics.Bitmap, Boolean>?>(null) }
     fun shot(share: Boolean) {
         val e = eng; val c = cam
         if (e == null || c == null || cvSize.width <= 0) return
-        Toast.makeText(context, R.string.saving_image, Toast.LENGTH_SHORT).show()
         c.yaw = yaw; c.pitch = pitch
-        val bmp = renderMachineShot(e, c, SceneOpts(s.quality > 0, reduce, s.colorblind, time), cvSize.width, cvSize.height)
+        preview = renderMachineShot(e, c, SceneOpts(s.quality > 0, reduce, s.colorblind, time), cvSize.width, cvSize.height) to share
+    }
+    // la accion real se hace al confirmar la vista previa
+    fun doShot(bmp: android.graphics.Bitmap, share: Boolean) {
+        Toast.makeText(context, R.string.saving_image, Toast.LENGTH_SHORT).show()
         scope.launch(Dispatchers.IO) {
             if (share) {
                 val title = context.getString(R.string.share)
@@ -171,8 +178,10 @@ fun GameScreen(nav: Nav, vm: GameViewModel) {
             }
         }
     }
+    var permBmp by remember { mutableStateOf<android.graphics.Bitmap?>(null) }   // captura esperando el permiso (Android 8-9)
     val storagePerm = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
-        if (granted) shot(false) else Toast.makeText(context, R.string.image_error, Toast.LENGTH_SHORT).show()
+        val b = permBmp; permBmp = null
+        if (granted && b != null) doShot(b, false) else Toast.makeText(context, R.string.image_error, Toast.LENGTH_SHORT).show()
     }
     val machineColors = remember(vm.machine) { vm.machine?.let { listOf(parseColor(it.neon), Color.White, parseColor(it.cab), Color(0xFFFFEB3B)) } ?: listOf(Color.White) }
 
@@ -251,10 +260,7 @@ fun GameScreen(nav: Nav, vm: GameViewModel) {
                     Icon(Icons.Filled.CenterFocusStrong, stringResource(R.string.reset_view), tint = Color.White.copy(alpha = 0.75f))
                 }
                 // guardar la imagen de la maquina en Descargas
-                IconButton({
-                    if (Build.VERSION.SDK_INT < 29 && ContextCompat.checkSelfPermission(context, Manifest.permission.WRITE_EXTERNAL_STORAGE) != PackageManager.PERMISSION_GRANTED) storagePerm.launch(Manifest.permission.WRITE_EXTERNAL_STORAGE)
-                    else shot(false)
-                }, Modifier.align(Alignment.BottomEnd).padding(4.dp)) {
+                IconButton({ shot(false) }, Modifier.align(Alignment.BottomEnd).padding(4.dp)) {
                     Icon(Icons.Filled.CameraAlt, stringResource(R.string.save_image), tint = Color.White.copy(alpha = 0.75f))
                 }
                 // compartir la imagen de la maquina (esquina inferior izquierda)
@@ -270,7 +276,7 @@ fun GameScreen(nav: Nav, vm: GameViewModel) {
                 // tutorial de la partida: tarjeta sobre la maquina, sin tocar la botonera de abajo (no hay saltos al terminar)
             }
             // ---------------- controles
-            Controls(vm, jx.floatValue, jy.floatValue, onJoy = { x, y -> jx.floatValue = x; jy.floatValue = y; pushInput() })
+            Controls(vm, nav, jx.floatValue, jy.floatValue, onJoy = { x, y -> jx.floatValue = x; jy.floatValue = y; pushInput() })
         }
         if (vm.tutorialStep in 0..3) Box(Modifier.fillMaxSize().statusBarsPadding().padding(top = 6.dp, start = 14.dp, end = 14.dp), contentAlignment = Alignment.TopCenter) { TutorialBubble(vm, Modifier.fillMaxWidth()) }   // arriba del todo: deja ver la garra
         if (vm.tutorialStep >= 4) Box(Modifier.fillMaxSize().background(Color.Black.copy(alpha = 0.6f)).clickable(indication = null, interactionSource = remember { androidx.compose.foundation.interaction.MutableInteractionSource() }) {}.padding(24.dp), contentAlignment = Alignment.Center) {
@@ -278,6 +284,17 @@ fun GameScreen(nav: Nav, vm: GameViewModel) {
         }
         val rec = vm.celebration
         if (rec != null) CelebrationOverlay(rec, onDismiss = { vm.dismissCelebration() })
+    }
+
+    preview?.let { (bmp, share) ->
+        vm.paused = true
+        ImagePreviewDialog(bmp, onCancel = { preview = null }, onConfirm = {
+            preview = null
+            // el permiso (solo Android 8-9) se pide aqui, al guardar, no antes de la vista previa
+            if (!share && Build.VERSION.SDK_INT < 29 && ContextCompat.checkSelfPermission(context, Manifest.permission.WRITE_EXTERNAL_STORAGE) != PackageManager.PERMISSION_GRANTED) {
+                permBmp = bmp; storagePerm.launch(Manifest.permission.WRITE_EXTERNAL_STORAGE)
+            } else doShot(bmp, share)
+        })
     }
 
     if (shuffleDlg) {
@@ -353,7 +370,7 @@ private fun GripBar(vm: GameViewModel, modifier: Modifier) {
 
 // ============================================================================ controles
 @Composable
-private fun ColumnScope.Controls(vm: GameViewModel, jx: Float, jy: Float, onJoy: (Float, Float) -> Unit) {
+private fun ColumnScope.Controls(vm: GameViewModel, nav: Nav, jx: Float, jy: Float, onJoy: (Float, Float) -> Unit) {
     val s = ClawManiaApp.settings
     val left = s.leftHanded
     val h = vm.hud
@@ -366,7 +383,7 @@ private fun ColumnScope.Controls(vm: GameViewModel, jx: Float, jy: Float, onJoy:
             .padding(horizontal = 14.dp, vertical = 10.dp),
         verticalArrangement = Arrangement.SpaceBetween,
     ) {
-        PowerRow(vm) { info = it }
+        PowerRow(vm, nav) { info = it }
         Row(Modifier.fillMaxWidth().weight(1f), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
             val stick: @Composable () -> Unit = {
                 if (s.controlType == 0) Joystick(onJoy) else DPad(onJoy)
@@ -403,16 +420,18 @@ private fun PowerInfo(kind: String) {
 }
 
 @Composable
-private fun PowerRow(vm: GameViewModel, onInfo: (String?) -> Unit) {
+private fun PowerRow(vm: GameViewModel, nav: Nav, onInfo: (String?) -> Unit) {
     val kinds = listOf("time" to R.string.power_time, "super" to R.string.power_super, "magnet" to R.string.power_magnet, "shake" to R.string.power_shake)
-    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceEvenly) {
+    // al volver de la tienda (se reentra en esta pantalla) se recargan las cantidades; la partida vive en el ViewModel
+    LaunchedEffect(Unit) { vm.refreshPowers() }
+    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(4.dp)) {
         for ((k, label) in kinds) {
             val n = vm.powers[k] ?: 0
             val enabled = n > 0 && vm.hud.phase == Phase.IDLE
             val name = stringResource(label)
             val cs = MaterialTheme.colorScheme
             Box(
-                Modifier.width(74.dp).clip(RoundedCornerShape(18.dp))
+                Modifier.weight(1f).clip(RoundedCornerShape(18.dp))
                     .background(if (enabled) cs.primaryContainer else cs.surfaceVariant.copy(alpha = 0.6f))
                     .border(1.dp, if (enabled) cs.primary.copy(alpha = 0.6f) else Color.White.copy(alpha = 0.06f), RoundedCornerShape(18.dp))
                     .pointerInput(k, enabled) {
@@ -425,7 +444,7 @@ private fun PowerRow(vm: GameViewModel, onInfo: (String?) -> Unit) {
                     .semantics { contentDescription = "$name: $n" },
                 contentAlignment = Alignment.Center,
             ) {
-                Column(Modifier.padding(horizontal = 4.dp, vertical = 7.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                Column(Modifier.padding(horizontal = 2.dp, vertical = 7.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                     PowerIcon(k, 26.dp, if (enabled) cs.onPrimaryContainer else cs.onSurfaceVariant.copy(alpha = 0.5f))
                     Text(name, fontSize = 10.sp, maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis, color = if (enabled) cs.onPrimaryContainer else cs.onSurfaceVariant.copy(alpha = 0.6f))
                 }
@@ -433,6 +452,25 @@ private fun PowerRow(vm: GameViewModel, onInfo: (String?) -> Unit) {
                     Modifier.align(Alignment.TopEnd).padding(4.dp).size(20.dp).clip(CircleShape).background(if (n > 0) cs.primary else cs.surfaceContainerHighest),
                     contentAlignment = Alignment.Center,
                 ) { Text("$n", fontSize = 11.sp, fontWeight = FontWeight.Bold, color = if (n > 0) cs.onPrimary else cs.onSurfaceVariant) }
+            }
+        }
+        run {
+            val cs = MaterialTheme.colorScheme
+            val enabled = vm.hud.phase == Phase.IDLE && !vm.over
+            val name = stringResource(R.string.shop)
+            Box(
+                Modifier.weight(1f).clip(RoundedCornerShape(18.dp))
+                    .background(if (enabled) cs.tertiaryContainer else cs.surfaceVariant.copy(alpha = 0.6f))
+                    .border(1.dp, if (enabled) cs.tertiary.copy(alpha = 0.7f) else Color.White.copy(alpha = 0.06f), RoundedCornerShape(18.dp))
+                    .clickable(enabled = enabled) { nav.push(Screen.Shop) }
+                    .semantics { contentDescription = name },
+                contentAlignment = Alignment.Center,
+            ) {
+                val tint = if (enabled) cs.onTertiaryContainer else cs.onSurfaceVariant.copy(alpha = 0.5f)
+                Column(Modifier.padding(horizontal = 2.dp, vertical = 7.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                    Icon(Icons.Filled.ShoppingCart, null, Modifier.size(26.dp), tint = tint)
+                    Text(name, fontSize = 10.sp, maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis, color = tint)
+                }
             }
         }
     }
@@ -571,6 +609,8 @@ private fun TutorialBubble(vm: GameViewModel, modifier: Modifier) {
 private fun CelebrationOverlay(rec: com.dskmusic.clawmania.game.WinRecord, onDismiss: () -> Unit) {
     val ctx = LocalContext.current
     val p = rec.prize
+    var imgPrev by remember { mutableStateOf<PrizePreview?>(null) }
+    imgPrev?.let { PrizePreviewDialog(it) { imgPrev = null } }
     val pop by animateFloatAsState(1f, spring(Spring.DampingRatioLowBouncy, Spring.StiffnessLow), label = "pop")
     var appear by remember { mutableStateOf(false) }
     LaunchedEffect(Unit) { appear = true }
@@ -605,7 +645,7 @@ private fun CelebrationOverlay(rec: com.dskmusic.clawmania.game.WinRecord, onDis
             }
             if (rec.reward.levelUps > 0) Text(stringResource(R.string.level_up, rec.reward.newLevel), color = Color(0xFFFFEB3B), fontWeight = FontWeight.Black, fontSize = 20.sp)
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                TextButton({ com.dskmusic.clawmania.art.ShareImage.sharePrize(ctx, p, rec.shiny) }) { Text(stringResource(R.string.share), color = Color.White) }
+                TextButton({ imgPrev = PrizePreview(com.dskmusic.clawmania.art.ShareImage.prizeBitmap(ctx, p, rec.shiny), true, p.name) }) { Text(stringResource(R.string.share), color = Color.White) }
                 Button(onDismiss) { Text(stringResource(R.string.continue_btn)) }
             }
         }

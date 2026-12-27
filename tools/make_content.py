@@ -380,6 +380,9 @@ def main():
     from extra_prizes import generate
     PRIZES.extend(generate(list(PRIZES)))
     assert len(PRIZES) == 500, len(PRIZES)
+    import shape_overrides   # formas nuevas dibujadas por datos (tools/prize_shapes)
+    for p in PRIZES:
+        shape_overrides.apply(p)
     names = [p['name_en'] for p in PRIZES]
     nes = [p['name_es'] for p in PRIZES]
     dup = {n for n in names if names.count(n) > 1} | {n for n in nes if nes.count(n) > 1}
@@ -392,7 +395,7 @@ def main():
         assert len(p["col"]) == 3 and p["shape"], p["id"]
         if p["shape"] == "pixel":
             rows = p["px"].split("/")
-            assert len(rows) == 8 and all(len(r) == 8 for r in rows), p["id"]
+            assert all(len(r) == len(rows) for r in rows), p["id"]
     for p in PRIZES:
         p["name_es"] = accent(p["name_es"]); p["desc_es"] = accent(p["desc_es"])
     for m in MACHINES:
