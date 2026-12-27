@@ -9,11 +9,20 @@ import android.graphics.Typeface
 import android.os.Build
 import android.os.Environment
 import android.provider.MediaStore
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import com.dskmusic.clawmania.R
 import com.dskmusic.clawmania.content.Content
 import com.dskmusic.clawmania.content.Prize
+import com.dskmusic.clawmania.ui.Toaster
 import java.io.File
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 /**
  * Hojas de contacto A4 (1654x2339 px = 200 dpi) con todos los premios del catalogo: miniatura + nombre + id/forma.
@@ -25,10 +34,27 @@ object ContactSheet {
     private const val COLS = 5
     private const val ROWS = 5
 
-    fun export(ctx: Context): Int {
+    /** Hojas hechas y total mientras se exporta; null si no hay exportacion en marcha. */
+    var progress by mutableStateOf<Pair<Int, Int>?>(null)
+        private set
+
+    /** Exporta en segundo plano (sigue aunque se salga de la pantalla) y avisa al terminar. Llamar desde el hilo principal. */
+    fun start(ctx: Context) {
+        if (progress != null) return
+        progress = 0 to 0
+        CoroutineScope(Dispatchers.Main).launch {
+            val n = withContext(Dispatchers.Default) { runCatching { export(ctx) }.getOrDefault(-1) }
+            progress = null
+            Toaster.show(if (n > 0) ctx.getString(R.string.sheets_done, n) else ctx.getString(R.string.sheets_error))
+        }
+    }
+
+    private fun export(ctx: Context): Int {
         val prizes = Content.prizes.filter { !it.custom }
         val groups = prizes.groupBy { it.collection }
         var n = 0
+        val total = groups.values.sumOf { (it.size + COLS * ROWS - 1) / (COLS * ROWS) }
+        progress = 0 to total
         val sub = "ClawMania_hojas/" + java.text.SimpleDateFormat("yyyyMMdd_HHmm", java.util.Locale.US).format(java.util.Date())   // carpeta nueva por ejecucion: no se mezclan ni se renombran
         for ((col, list) in groups) for ((i, chunk) in list.chunked(COLS * ROWS).withIndex()) {
             n++
@@ -36,6 +62,7 @@ object ContactSheet {
             val bmp = sheet(ctx, title, n, chunk)
             save(ctx, sub, "hoja_%02d_%s.png".format(n, col), bmp)
             bmp.recycle()
+            progress = n to total
         }
         return n
     }

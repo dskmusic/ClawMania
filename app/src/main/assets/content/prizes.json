@@ -4779,19 +4779,17 @@
   "id": "music_14",
   "c": "music",
   "r": 0,
-  "shape": "noteface",
+  "shape": "cassette",
   "col": [
    "#CE93D8",
    "#F3E5F5",
    "#6A1B9A"
   ],
-  "f": [
-   "x_double"
-  ],
+  "f": [],
   "size": 0.96,
   "w": 0.85,
-  "name_es": "Corchea Bailona",
-  "name_en": "Dancing Eighth",
+  "name_es": "Casete Bailón",
+  "name_en": "Dancing Cassette",
   "desc_es": "Su mundo gira en torno a la música.",
   "desc_en": "Its world revolves around music.",
   "base": "ball"

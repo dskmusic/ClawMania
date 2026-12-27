@@ -57,6 +57,12 @@ object PhotoCache {
     fun clear() { synchronized(map) { map.clear() } }
 }
 
+/** Instante para imagenes fijas (exportar/guardar): el parpadeo nunca empieza antes de 0.3 s, asi que los ojos siempre salen abiertos. */
+const val STILL_T = 0.25f
+
+/** Formas que se salen del circulo unidad: la luz de sala se agranda para no oscurecer sus extremos. */
+private val WIDE_SHAPES = setOf("dino", "sea", "beast", "sausagedog", "hopper", "mantis", "scorpion", "spider", "butterfly", "bird", "noteface", "bone", "saucer")
+
 private fun Color.lt(f: Float) = lerp(this, Color.White, f)
 private fun Color.dk(f: Float) = lerp(this, Color.Black, f)
 
@@ -104,7 +110,9 @@ fun DrawScope.drawPrize(
             }
         }
         if (hq) {
-            withTransform({ rotate(-deg, Offset.Zero); scale(rad, rad, Offset.Zero) }) { lighting(p.custom) }
+            // siluetas alargadas: la luz abarca todo el animal (con radio 1 la cabeza y la cola caian en la tinta del borde y salian grises)
+            val lr = if (p.shape in WIDE_SHAPES) rad * 1.6f else rad
+            withTransform({ rotate(-deg, Offset.Zero); scale(lr, lr, Offset.Zero) }) { lighting(p.custom) }
             drawContext.canvas.restore()
         }
         if (shiny) sparkles(rad, t)

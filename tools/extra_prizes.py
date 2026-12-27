@@ -93,7 +93,7 @@ dino|crown gloss eyes smile tail spikes|FFD54F FFF8E1 FF8F00|Rex Dorado|Golden R
 dino|wings gloss eyes smile tail spikes|5C6BC0 B39DDB FFEB3B|Dino Cósmico|Cosmic Dino
 """,
 "music": """
-ball|note eyes smile|CE93D8 F3E5F5 6A1B9A|Corchea Bailona|Dancing Eighth
+ball|note eyes smile|CE93D8 F3E5F5 6A1B9A|Casete Bailón|Dancing Cassette
 disc|drumhead eyes smile|EF5350 FFCDD2 B71C1C|Bombo Pum|Boom Drum
 ball|headphones eyes smile|29B6F6 B3E5FC 01579B|Casco Beat|Beat Headphones
 box|keys knobs|ECEFF1 FF4081 263238|Pianito Mini|Mini Keys

@@ -67,7 +67,7 @@ object ShareImage {
         val bmp = renderBitmap(1080, 1440) {
             drawRect(Brush.verticalGradient(listOf(Color(0xFF2A1450), Color(0xFF0E0820))))
             drawCircle(Brush.radialGradient(listOf(rc.copy(alpha = 0.5f), Color.Transparent), Offset(540f, 600f), 560f), 560f, Offset(540f, 600f))
-            drawPrize(p, 540f, 600f, 330f, 0f, shiny, 0.6f, 0f, 0f, true, false)
+            drawPrize(p, 540f, 600f, 330f, 0f, shiny, STILL_T, 0f, 0f, true, false)
         }
         text(bmp, p.name, 540f, 1115f, 84f, android.graphics.Color.WHITE)
         footer(ctx, bmp, 1270f)

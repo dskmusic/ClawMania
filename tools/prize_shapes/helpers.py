@@ -72,3 +72,54 @@ def sh(name, body, y=None, s=0.75, x=0.0, top=(), ck=True, crown_at=None):
     if y is not None: t += smile(x, y, s) + (cheeks(x, y, s) if ck else [])
     if crown_at: t += crown(*crown_at) + halo(crown_at[0], crown_at[1] - 0.2 * crown_at[2], crown_at[2])
     shape(name, list(body), t, face=(x, y or 0, s), eyes=0 if y is None else 2)
+
+# ---------------------------------------------------------------- animales de una sola silueta (cola + cuerpo + cuello)
+def spine(pts, per=4):
+    """muestrea una columna [(x, y, radio)...] de cola a cabeza -> [(x, y, r, nx, ny)]; la normal apunta al vientre si se mira a la derecha"""
+    c = []
+    for i in range(len(pts) - 1):
+        p0, p1, p2, p3 = pts[max(i - 1, 0)], pts[i], pts[i + 1], pts[min(i + 2, len(pts) - 1)]
+        for j in range(per + (i == len(pts) - 2)):
+            t = j / per
+            c.append([0.5 * (2 * b + (d - a) * t + (2 * a - 5 * b + 4 * d - e) * t * t + (3 * b - a - 3 * d + e) * t ** 3) for a, b, d, e in zip(p0, p1, p2, p3)])
+    out = []
+    for i, (x, y, r) in enumerate(c):
+        a, b = c[max(i - 1, 0)], c[min(i + 1, len(c) - 1)]
+        dx, dy = b[0] - a[0], b[1] - a[1]; m = math.hypot(dx, dy)
+        out.append((x, y, max(r, 0.01), -dy / m, dx / m))
+    return out
+
+def tube(pts):
+    """silueta de grosor variable a lo largo de la columna, con puntas redondeadas"""
+    s = spine(pts); (x0, y0, r0, ax, ay), (x1, y1, r1, bx, by) = s[0], s[-1]
+    back = [(x - nx * r, y - ny * r) for x, y, r, nx, ny in s]; front = [(x + nx * r, y + ny * r) for x, y, r, nx, ny in s]
+    cap = lambda x, y, r, nx, ny, d: [(x + d * (ny * math.sin(a) - nx * math.cos(a)) * r, y + d * (-nx * math.sin(a) - ny * math.cos(a)) * r) for a in (math.pi * i / 6 for i in range(1, 6))]
+    return smooth(back + cap(x1, y1, r1, bx, by, 1) + front[::-1] + cap(x0, y0, r0, ax, ay, -1))
+
+def band(pts, a, b, k=0.5, edge=0.93, side=1):
+    """franja pegada al borde (side 1 = vientre, -1 = lomo) entre las fracciones a y b de la columna: nunca se sale del cuerpo"""
+    s = spine(pts, 6); s = s[int(a * (len(s) - 1)):int(b * (len(s) - 1)) + 1]; n = len(s) - 1
+    at = lambda e: [(x + side * nx * r * f, y + side * ny * r * f) for i, (x, y, r, nx, ny) in enumerate(s) for f in [edge - e * 2 * k * math.sin(math.pi * i / n) ** 0.6]]
+    return smooth(at(0) + at(1)[-2:0:-1])
+
+def along(pts, u, side=-1, f=1.0):
+    """punto del borde en la fraccion u y su normal hacia fuera"""
+    s = spine(pts, 10); x, y, r, nx, ny = s[round(u * (len(s) - 1))]
+    return x + side * nx * r * f, y + side * ny * r * f, side * nx, side * ny
+
+def uni(*ps):
+    """varias piezas en un solo trazado: comparten sombreado y no se ven las juntas (todas en sentido horario o se harian agujeros)"""
+    for p in ps:
+        q = [v[-2:] for k, v in p.c if v]
+        assert sum(q[i - 1][0] * q[i][1] - q[i][0] * q[i - 1][1] for i in range(len(q))) > 0, "pieza en sentido antihorario"
+    return Pth([c for p in ps for c in p.c])
+
+def put(ls, x, y, s=1.0, flip=1):
+    """coloca un grupo de capas dibujado en coordenadas propias (cabezas) en (x, y) con escala s"""
+    out = []
+    for l in _flat([ls]):
+        l = dict(l); l["sw"] = l["sw"] * s
+        if l["path"] is not None: l["path"] = l["path"].tf(x, y, s * flip, s)
+        if l["op"] == "c": l["v"] = [x + l["v"][0] * s * flip, y + l["v"][1] * s, l["v"][2] * s]
+        out.append(l)
+    return out

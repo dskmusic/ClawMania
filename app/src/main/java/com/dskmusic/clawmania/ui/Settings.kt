@@ -123,13 +123,7 @@ fun SettingsScreen(nav: Nav, gvm: GameViewModel) {
                 Section("Debug")
                 OutlinedButton({ scope.launch { ClawManiaApp.repo.addCoins(5000) } }, Modifier.fillMaxWidth()) { Text("+5000") }
                 OutlinedButton({ scope.launch { Content.machines.forEach { ClawManiaApp.repo.setStat("mu:${it.id}", 1) }; ClawManiaApp.repo.addStat("xp", 20000) } }, Modifier.fillMaxWidth()) { Text("Unlock all + XP") }
-                OutlinedButton({
-                    scope.launch {
-                        Toaster.show("Generando hojas...")
-                        val n = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) { runCatching { com.dskmusic.clawmania.art.ContactSheet.export(ctx) }.getOrDefault(-1) }
-                        Toaster.show(if (n > 0) "$n hojas en Descargas/ClawMania_hojas" else "Error al generar las hojas")
-                    }
-                }, Modifier.fillMaxWidth()) { Text("Hojas A4 de premios") }
+                OutlinedButton({ com.dskmusic.clawmania.art.ContactSheet.start(ctx) }, Modifier.fillMaxWidth()) { Text("Hojas A4 de premios") }
             }
         }
     }

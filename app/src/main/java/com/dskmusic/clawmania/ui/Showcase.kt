@@ -243,7 +243,7 @@ private fun DrawScope.drawShowcase(prizes: Map<Int, Prize?>, bg: Int, shelf: Int
         for (c in 0 until COLS) {
             val p = prizes[r * COLS + c] ?: continue
             drawOval(Color.Black.copy(alpha = 0.3f), Offset(colW * (c + 0.5f) - rowH * 0.2f, shelfY - 8f), androidx.compose.ui.geometry.Size(rowH * 0.4f, 14f))
-            drawPrize(p, colW * (c + 0.5f), shelfY - rowH * 0.36f, rowH * 0.34f, 0f, false, 0.5f, 0f, 0f, true, false)
+            drawPrize(p, colW * (c + 0.5f), shelfY - rowH * 0.36f, rowH * 0.34f, 0f, false, com.dskmusic.clawmania.art.STILL_T, 0f, 0f, true, false)
         }
     }
 }

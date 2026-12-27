@@ -124,7 +124,7 @@ class Particles {
     }
 }
 
-class SceneOpts(val hq: Boolean, val reduceMotion: Boolean, val colorblind: Boolean, val time: Float)
+class SceneOpts(val hq: Boolean, val reduceMotion: Boolean, val colorblind: Boolean, val time: Float, val still: Boolean = false)
 
 private data class Item(val depth: Float, val draw: () -> Unit)
 
@@ -426,7 +426,7 @@ fun DrawScope.drawMachine(eng: Engine, cam: Cam, o: SceneOpts, plainBg: Boolean 
         val sx = cam.out[0]; val sy = cam.out[1]; val s = cam.out[2]; val dep = cam.out[3]
         items += Item(if (b === heldPrize) dHead + 2f else dep) {
             val rr = b.r * s
-            drawPrize(b.prize, sx, sy, rr, b.roll, b.shiny, o.time + b.id, cam.yaw, 0f, o.hq, o.colorblind)
+            drawPrize(b.prize, sx, sy, rr, b.roll, b.shiny, if (o.still) com.dskmusic.clawmania.art.STILL_T else o.time + b.id, cam.yaw, 0f, o.hq, o.colorblind)
         }
     }
     items += Item(dHead - 12f) { drawClawBack(eng, cam, neon, cab) }

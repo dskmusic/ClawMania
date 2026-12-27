@@ -99,6 +99,7 @@ private object ColFilters {
     var onlyOwned by mutableStateOf(false)
     var onlyFav by mutableStateOf(false)
     val grid = androidx.compose.foundation.lazy.grid.LazyGridState()
+    val tabs = androidx.compose.foundation.lazy.LazyListState()   // las pestanas siguen donde estaban al volver de una ficha
     var owned: List<OwnedPrize> = emptyList()   // ultimo valor conocido: al volver, la lista sale ya ordenada y filtrada
     var ids: List<String> = emptyList()         // fichas entre las que se puede deslizar
     var focus: String? = null                   // premio que se esta viendo: el catalogo vuelve a el
@@ -179,7 +180,7 @@ fun CollectionScreen(nav: Nav) {
                         }
                     }
                 }
-                LazyRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                LazyRow(state = ColFilters.tabs, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                     item { FilterChip(onlyOwned, { onlyOwned = !onlyOwned }, { Text(stringResource(R.string.f_owned), maxLines = 1) }) }
                     item { FilterChip(onlyFav, { onlyFav = !onlyFav }, { Text(stringResource(R.string.f_fav), maxLines = 1) }) }
                     item { FilterChip(col.isEmpty(), { col = "" }, { Text(stringResource(R.string.f_all), maxLines = 1) }) }

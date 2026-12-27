@@ -163,7 +163,7 @@ fun GameScreen(nav: Nav, vm: GameViewModel) {
         val e = eng; val c = cam
         if (e == null || c == null || cvSize.width <= 0) return
         c.yaw = yaw; c.pitch = pitch
-        preview = renderMachineShot(e, c, SceneOpts(s.quality > 0, reduce, s.colorblind, time), cvSize.width, cvSize.height) to share
+        preview = renderMachineShot(e, c, SceneOpts(s.quality > 0, reduce, s.colorblind, time, still = true), cvSize.width, cvSize.height) to share
     }
     // la accion real se hace al confirmar la vista previa
     fun doShot(bmp: android.graphics.Bitmap, share: Boolean) {
