@@ -88,6 +88,9 @@ sealed interface Screen {
     data object Result : Screen
     data object Collection : Screen
     data class Detail(val id: String) : Screen
+    class MachinePrizes(val machine: MachineDef) : Screen {
+        val grid = androidx.compose.foundation.lazy.grid.LazyGridState()   // conserva la posicion al volver de una ficha
+    }
     data object Showcase : Screen
     data object Shop : Screen
     data object Missions : Screen
@@ -280,6 +283,7 @@ private fun ScreenHost(nav: Nav, gvm: GameViewModel, activity: MainActivity, mod
                     Screen.Result -> ResultScreen(nav, gvm)
                     Screen.Collection -> CollectionScreen(nav)
                     is Screen.Detail -> PrizeDetailScreen(nav, screen.id)
+                    is Screen.MachinePrizes -> com.dskmusic.clawmania.ui.MachinePrizesScreen(nav, screen)
                     Screen.Showcase -> ShowcaseScreen(nav)
                     Screen.Shop -> ShopScreen(nav)
                     Screen.Missions -> MissionsScreen(nav)

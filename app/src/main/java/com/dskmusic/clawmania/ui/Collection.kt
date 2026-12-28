@@ -215,6 +215,54 @@ fun CollectionScreen(nav: Nav) {
     }
 }
 
+/** Premios de una maquina: los conseguidos y, en silueta, los que faltan. */
+@Composable
+fun MachinePrizesScreen(nav: Nav, screen: Screen.MachinePrizes) {
+    // sin datos todavia no se pinta la rejilla: se quedaria anclada en "te faltan" al llegar los conseguidos
+    val loaded by ClawManiaApp.db.owned().observeAll().collectAsState(ColFilters.owned.ifEmpty { null })
+    val owned = loaded ?: run { ScreenScaffold(screen.machine.name, onBack = { nav.pop() }) {}; return }
+    androidx.compose.runtime.SideEffect { if (owned.isNotEmpty()) ColFilters.owned = owned }
+    val ownedMap = remember(owned) { owned.associateBy { it.prizeId } }
+    val all = remember { Content.prizesIn(screen.machine).sortedBy { it.rarity } }
+    val (got, missing) = all.partition { it.id in ownedMap }
+    fun open(p: Prize) {
+        ColFilters.ids = (got + missing).filter { it.id == p.id || it.id in ownedMap }.map { it.id }
+        ColFilters.focus = p.id
+        nav.push(Screen.Detail(p.id))
+    }
+    // al volver de una ficha deslizada, la rejilla (que conserva su posicion) va al ultimo premio visto si no se ve
+    androidx.compose.runtime.LaunchedEffect(Unit) {
+        val id = ColFilters.focus ?: return@LaunchedEffect
+        ColFilters.focus = null
+        val info = androidx.compose.runtime.snapshotFlow { screen.grid.layoutInfo }.first { it.visibleItemsInfo.isNotEmpty() }
+        if (info.visibleItemsInfo.none { it.key == id }) {
+            val g = got.indexOfFirst { it.id == id }
+            val m = missing.indexOfFirst { it.id == id }
+            val i = if (g >= 0) 1 + g else if (m >= 0) (if (got.isEmpty()) 0 else got.size + 1) + 1 + m else return@LaunchedEffect
+            screen.grid.scrollToItem(i, -info.viewportSize.height / 3)
+        }
+    }
+    ScreenScaffold(screen.machine.name, onBack = { nav.pop() }) {
+        Column(Modifier.fillMaxSize()) {
+            Row(Modifier.padding(horizontal = 16.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                Text(stringResource(R.string.coll_progress, got.size, all.size), style = MaterialTheme.typography.titleSmall)
+                LinearProgressIndicator(progress = { got.size.toFloat() / all.size.coerceAtLeast(1) }, Modifier.weight(1f).height(8.dp).clip(RoundedCornerShape(4.dp)))
+                Text("${got.size * 100 / all.size.coerceAtLeast(1)}%", style = MaterialTheme.typography.titleSmall)
+            }
+            LazyVerticalGrid(GridCells.Adaptive(104.dp), Modifier.weight(1f), screen.grid, contentPadding = androidx.compose.foundation.layout.PaddingValues(12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                listOf(R.string.prizes_got to got, R.string.prizes_missing to missing).forEach { (title, l) ->
+                    if (l.isNotEmpty()) {
+                        item(key = title, span = { androidx.compose.foundation.lazy.grid.GridItemSpan(maxLineSpan) }) {
+                            Text(stringResource(title, l.size), style = MaterialTheme.typography.titleSmall)
+                        }
+                        items(l, key = { it.id }) { p -> PrizeCell(p, ownedMap[p.id]) { open(p) } }
+                    }
+                }
+            }
+        }
+    }
+}
+
 @Composable
 private fun PrizeCell(p: Prize, o: OwnedPrize?, onClick: () -> Unit) {
     val has = o != null
@@ -268,7 +316,7 @@ fun PrizeDetailScreen(nav: Nav, startId: String) {
     val ctx = LocalContext.current
     val owned by ClawManiaApp.db.owned().observeAll().collectAsState(ColFilters.owned)
     // desde el catalogo se desliza por todo lo conseguido del filtro activo; desde el resultado de una partida, solo esa ficha
-    val fromCatalog = remember { Screen.Collection in nav.stack }
+    val fromCatalog = remember { nav.stack.any { it is Screen.Collection || it is Screen.MachinePrizes } }
     val ids = remember { (if (fromCatalog) ColFilters.ids else listOf(startId)).filter { Content.prize(it) != null } }
     if (ids.isEmpty()) { ScreenScaffold("", { nav.pop() }) {}; return }
     val pager = androidx.compose.foundation.pager.rememberPagerState(ids.indexOf(if (fromCatalog) ColFilters.focus else startId).coerceAtLeast(0)) { ids.size }

@@ -466,4 +466,7 @@
     <string name="sheets_working">Creating sheets...</string>
     <string name="sheets_done">%1$d sheets in Downloads/ClawMania_hojas</string>
     <string name="sheets_error">Could not create the sheets</string>
+    <string name="machine_prizes">Prizes obtained: %1$d%%. See list</string>
+    <string name="prizes_got">Obtained (%1$d)</string>
+    <string name="prizes_missing">Missing (%1$d)</string>
 </resources>

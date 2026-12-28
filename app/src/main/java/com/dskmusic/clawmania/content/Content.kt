@@ -131,6 +131,10 @@ object Content {
     fun collection(id: String) = collections.firstOrNull { it.id == id }
     fun machine(id: String) = machines.firstOrNull { it.id == id }
     fun prizesOf(col: String) = prizes.filter { it.collection == col }
+    /** Premios distintos que pueden salir en una maquina (mismo criterio que la partida). */
+    fun prizesIn(m: MachineDef): List<Prize> =
+        if (m.items.isNotEmpty()) m.items.mapNotNull { prize(it.id) }.distinctBy { it.id }
+        else prizes.filter { it.collection in m.cols }
     val customPrizes: List<Prize> get() = synchronized(customById) { customById.values.toList() }
 }
 

@@ -483,4 +483,7 @@
     <string name="sheets_working">Generando hojas...</string>
     <string name="sheets_done">%1$d hojas en Descargas/ClawMania_hojas</string>
     <string name="sheets_error">No se pudieron generar las hojas</string>
+    <string name="machine_prizes">Premios conseguidos: %1$d%%. Ver listado</string>
+    <string name="prizes_got">Conseguidos (%1$d)</string>
+    <string name="prizes_missing">Te faltan (%1$d)</string>
 </resources>

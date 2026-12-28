@@ -50,6 +50,11 @@ import androidx.compose.ui.unit.dp
 import com.dskmusic.clawmania.ClawManiaApp
 import com.dskmusic.clawmania.Nav
 import com.dskmusic.clawmania.R
+import com.dskmusic.clawmania.Screen
+import androidx.compose.material.icons.filled.EmojiEvents
+import androidx.compose.material.icons.filled.Star
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import com.dskmusic.clawmania.content.Content
 import com.dskmusic.clawmania.content.MachineDef
 import com.dskmusic.clawmania.content.Prize
@@ -72,6 +77,10 @@ fun samplePrizes(m: MachineDef): List<Prize> {
     return (0..3).mapNotNull { r -> pool.firstOrNull { it.rarity == r } }
 }
 
+/** Estado de la seleccion mientras se mira el listado de premios de una maquina. */
+private class SelectKeep(val selId: String, val mode: Int, val claw: Int, val index: Int, val offset: Int)
+private var selectKeep: SelectKeep? = null
+
 @Composable
 fun MachineSelectScreen(nav: Nav, gvm: GameViewModel) {
     val repo = ClawManiaApp.repo
@@ -83,9 +92,12 @@ fun MachineSelectScreen(nav: Nav, gvm: GameViewModel) {
     val xp = stats["xp"] ?: 0L
     val coins = stats["coins"] ?: 0L
     val level = Econ.levelFor(xp)
-    var mode by remember { mutableIntStateOf(s.lastMode.coerceIn(0, 3)) }
-    var selId by remember { mutableStateOf(s.lastMachine) }
-    var claw by remember { mutableIntStateOf(s.lastClaw) }
+    val keep = remember { selectKeep.also { selectKeep = null } }
+    var mode by remember { mutableIntStateOf(keep?.mode ?: s.lastMode.coerceIn(0, 3)) }
+    var selId by remember { mutableStateOf(keep?.selId ?: s.lastMachine) }
+    var claw by remember { mutableIntStateOf(keep?.claw ?: s.lastClaw) }
+    val owned by ClawManiaApp.db.owned().observeAll().collectAsState(null)
+    val ownedIds = remember(owned) { owned?.mapTo(HashSet()) { it.prizeId } }
     val all = Content.machines + customs
     val sel = all.firstOrNull { it.id == selId } ?: Content.machines.firstOrNull()
     val unlocked = sel != null && repo.machineUnlocked(sel, stats)
@@ -94,8 +106,9 @@ fun MachineSelectScreen(nav: Nav, gvm: GameViewModel) {
     if (stats.isNotEmpty() && !clawOwned(claw)) claw = 3
 
     // al entrar, la maquina seleccionada se centra en la lista con autoscroll (la primera y la ultima no pueden centrarse: quedan en su borde)
-    val listState = androidx.compose.foundation.lazy.rememberLazyListState()
+    val listState = androidx.compose.foundation.lazy.rememberLazyListState(keep?.index ?: 0, keep?.offset ?: 0)
     androidx.compose.runtime.LaunchedEffect(all.size) {
+        if (keep != null) return@LaunchedEffect   // al volver del listado de premios se queda donde estaba
         val idx = all.indexOfFirst { it.id == selId }
         if (idx <= 0 || idx >= all.lastIndex) return@LaunchedEffect
         fun off(): Int? {
@@ -117,6 +130,12 @@ fun MachineSelectScreen(nav: Nav, gvm: GameViewModel) {
                 items(all, key = { it.id }) { m ->
                     MachineCard(m, selected = m.id == selId, locked = !repo.machineUnlocked(m, stats), level = level, coins = coins,
                         onClick = { selId = m.id },
+                        percent = ownedIds?.let { ids -> Content.prizesIn(m).takeIf { it.isNotEmpty() }?.let { l -> l.count { it.id in ids } * 100 / l.size } },
+                        onPrizes = {
+                            ClawManiaApp.audio.sfx("button")
+                            selectKeep = SelectKeep(selId, mode, claw, listState.firstVisibleItemIndex, listState.firstVisibleItemScrollOffset)
+                            nav.push(Screen.MachinePrizes(m))
+                        },
                         onUnlock = {
                             scope.launch {
                                 if (repo.unlockMachine(m)) { ClawManiaApp.audio.sfx("coin"); Toaster.show(ctx.getString(R.string.unlocked_machine, m.name), Icons.Filled.PlayArrow) }
@@ -160,7 +179,7 @@ fun MachineSelectScreen(nav: Nav, gvm: GameViewModel) {
 }
 
 @Composable
-private fun MachineCard(m: MachineDef, selected: Boolean, locked: Boolean, level: Int, coins: Long, onClick: () -> Unit, onUnlock: () -> Unit) {
+private fun MachineCard(m: MachineDef, selected: Boolean, locked: Boolean, level: Int, coins: Long, onClick: () -> Unit, percent: Int?, onPrizes: () -> Unit, onUnlock: () -> Unit) {
     val neon = com.dskmusic.clawmania.content.parseColor(m.neon)
     Card(
         Modifier.fillMaxWidth().clip(RoundedCornerShape(26.dp)).clickable(onClick = onClick).border(if (selected) 3.dp else 2.dp, if (selected) neon else neon.copy(alpha = 0.3f), RoundedCornerShape(26.dp)),
@@ -172,6 +191,17 @@ private fun MachineCard(m: MachineDef, selected: Boolean, locked: Boolean, level
                 Text(m.name, style = MaterialTheme.typography.titleMedium, modifier = Modifier.weight(1f), maxLines = 1)
                 if (m.custom) Text(stringResource(R.string.custom_tag), style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.tertiary)
                 if (locked) Icon(Icons.Filled.Lock, stringResource(R.string.locked), Modifier.size(20.dp))
+                if (percent != null) {
+                    val desc = stringResource(R.string.machine_prizes, percent)
+                    Row(
+                        Modifier.clip(CircleShape).background(neon.copy(alpha = 0.2f)).border(1.5.dp, neon, CircleShape)
+                            .clickable(onClick = onPrizes).semantics { contentDescription = desc }.padding(horizontal = 12.dp, vertical = 8.dp),
+                        verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp),
+                    ) {
+                        Icon(if (percent == 100) Icons.Filled.Star else Icons.Filled.EmojiEvents, null, Modifier.size(16.dp))
+                        Text("$percent%", style = MaterialTheme.typography.labelLarge, maxLines = 1)
+                    }
+                }
             }
             if (m.desc.isNotBlank()) Text(m.desc, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) { samplePrizes(m).forEach { PrizeThumb(it, 58.dp, locked = locked && false) } }
