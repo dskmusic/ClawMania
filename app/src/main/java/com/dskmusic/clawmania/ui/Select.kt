@@ -98,7 +98,7 @@ fun MachineSelectScreen(nav: Nav, gvm: GameViewModel) {
     var claw by remember { mutableIntStateOf(keep?.claw ?: s.lastClaw) }
     val owned by ClawManiaApp.db.owned().observeAll().collectAsState(null)
     val ownedIds = remember(owned) { owned?.mapTo(HashSet()) { it.prizeId } }
-    val all = Content.machines + customs
+    val all = Content.machines.sortedBy { it.level } + customs   // las propias, al final
     val sel = all.firstOrNull { it.id == selId } ?: Content.machines.firstOrNull()
     val unlocked = sel != null && repo.machineUnlocked(sel, stats)
     val ctx = androidx.compose.ui.platform.LocalContext.current

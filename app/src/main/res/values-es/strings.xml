@@ -201,6 +201,7 @@
     <string name="sort_name">Por nombre</string>
     <string name="sort_rarity">Por rareza</string>
     <string name="sort_recent">Más recientes</string>
+    <string name="sort_count">Por cantidad</string>
     <string name="fusion">Fusión</string>
     <string name="fusion_info">Fusiona %1$d premios repetidos de una rareza para conseguir uno de la rareza siguiente.</string>
     <string name="fuse">Fusionar</string>

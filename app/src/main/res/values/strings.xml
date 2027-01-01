@@ -191,6 +191,7 @@
     <string name="sort_name">By name</string>
     <string name="sort_rarity">By rarity</string>
     <string name="sort_recent">Most recent</string>
+    <string name="sort_count">By quantity</string>
     <string name="fusion">Fusion</string>
     <string name="fusion_info">Fuse %1$d duplicate prizes of one rarity to get one of the next rarity.</string>
     <string name="fuse">Fuse</string>

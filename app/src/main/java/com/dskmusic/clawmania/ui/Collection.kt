@@ -116,7 +116,7 @@ fun CollectionScreen(nav: Nav) {
     val ctx = LocalContext.current
     var query by ColFilters::query
     var col by ColFilters::col          // "" = todas
-    var sort by ColFilters::sort       // 0 coleccion, 1 nombre, 2 rareza, 3 reciente
+    var sort by ColFilters::sort       // 0 coleccion, 1 nombre, 2 rareza, 3 reciente, 4 cantidad
     var onlyOwned by ColFilters::onlyOwned
     var onlyFav by ColFilters::onlyFav
     var sortMenu by remember { mutableStateOf(false) }
@@ -140,6 +140,7 @@ fun CollectionScreen(nav: Nav) {
             1 -> l.sortedBy { it.name.lowercase() }
             2 -> l.sortedByDescending { it.rarity }
             3 -> l.sortedByDescending { ownedMap[it.id]?.lastAt ?: 0L }
+            4 -> l.sortedByDescending { ownedMap[it.id]?.count ?: 0 }
             else -> l
         }.toList()
     }
@@ -157,7 +158,7 @@ fun CollectionScreen(nav: Nav) {
         ColFilters.focus = p.id
         nav.push(Screen.Detail(p.id))
     }
-    val sortLabels = listOf(R.string.sort_default, R.string.sort_name, R.string.sort_rarity, R.string.sort_recent)
+    val sortLabels = listOf(R.string.sort_default, R.string.sort_name, R.string.sort_rarity, R.string.sort_recent, R.string.sort_count)
 
     ScreenScaffold(stringResource(R.string.collection), onBack = { nav.pop() }, actions = {
         IconButton({ fuseDlg = true }) { Icon(Icons.Filled.SwapHoriz, stringResource(R.string.fusion)) }
@@ -275,8 +276,8 @@ private fun PrizeCell(p: Prize, o: OwnedPrize?, onClick: () -> Unit) {
         Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
             PrizeThumb(p, 88.dp, Modifier.sharedKey("prize-${p.id}"), shiny = (o?.shiny ?: 0) > 0, locked = !has)
             Box(Modifier.align(Alignment.TopStart).padding(2.dp)) { RarityIcon(p.rarity, 14.dp) }
-            if (o?.favorite == true) Icon(Icons.Filled.Favorite, null, Modifier.align(Alignment.TopEnd).size(16.dp), tint = Color(0xFFFF4081))
-            if ((o?.count ?: 0) > 1) Text("x${o?.count}", Modifier.align(Alignment.BottomEnd).background(Color.Black.copy(alpha = 0.55f), RoundedCornerShape(8.dp)).padding(horizontal = 5.dp), color = Color.White, style = MaterialTheme.typography.labelSmall)
+            if (o?.favorite == true) Icon(Icons.Filled.Favorite, null, Modifier.align(Alignment.BottomEnd).size(16.dp), tint = Color(0xFFFF4081))
+            if (has) Text("x${o?.count}", Modifier.align(Alignment.TopEnd).background(Color.Black.copy(alpha = 0.55f), RoundedCornerShape(8.dp)).padding(horizontal = 5.dp), color = Color.White, style = MaterialTheme.typography.labelSmall)
         }
         Text(name, style = MaterialTheme.typography.labelSmall, maxLines = 1, textAlign = TextAlign.Center)
     }
